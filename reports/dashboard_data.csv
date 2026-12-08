@@ -1,0 +1,1685 @@
+created_at,category,amount_clean,status,stage_reached,reminder_group,hours_delivery_to_release,paid_within_48h,amount_band,fee_pct,acquisition_channel,county
+2026-06-04,Translation,43100.0,Released,Approved,Reminder,22.176388888888887,1,Large,1.6102088167053366,Partner,Nyeri
+2026-06-06,Marketing,7400.0,Released,Approved,Reminder,98.59527777777778,0,Medium,1.8783783783783783,Partner,Nyeri
+2026-06-06,Unknown,5050.0,Released,Approved,Reminder,38.12277777777778,1,Medium,2.4554455445544554,Partner,Nairobi
+2026-06-07,Software,40900.0,Released,Approved,Reminder,107.40555555555555,0,Large,1.60880195599022,Search,Nairobi
+2026-06-10,Translation,15450.0,Released,Approved,Reminder,14.445,1,Large,1.7993527508090614,Community,Mombasa
+2026-06-12,Design,1000.0,Cancelled,Created,Reminder,,0,Small,9.3,Partner,Mombasa
+2026-06-13,Writing,4300.0,Refunded,Delivered,No reminder,,0,Medium,2.2325581395348837,Search,Mombasa
+2026-06-13,Marketing,2200.0,Released,Approved,No reminder,82.83416666666666,0,Medium,3.227272727272727,Referral,Nakuru
+2026-06-13,Design,500.0,Cancelled,Created,No reminder,,0,Small,15.4,Partner,Nyeri
+2026-06-14,Marketing,7100.0,Released,Approved,No reminder,127.58111111111111,0,Medium,2.112676056338028,Partner,Nyeri
+2026-06-15,Writing,3300.0,Released,Approved,Reminder,54.34638888888889,0,Medium,2.666666666666667,Referral,Kisumu
+2026-06-16,Writing,1200.0,Cancelled,Created,Reminder,,0,Small,7.083333333333333,Referral,Kisumu
+2026-06-16,Unknown,2550.0,Released,Approved,Reminder,34.23,1,Medium,2.9019607843137254,Referral,Nairobi
+2026-06-17,Software,700.0,Refunded,Delivered,No reminder,,0,Small,13.857142857142858,Partner,Mombasa
+2026-06-18,Software,4200.0,Refunded,Funded,No reminder,,0,Medium,2.619047619047619,Referral,Nairobi
+2026-06-18,Software,2350.0,Cancelled,Created,No reminder,,0,Medium,3.5319148936170213,Referral,Nairobi
+2026-06-18,Design,5850.0,Released,Approved,Reminder,26.77888888888889,1,Medium,1.8803418803418803,Referral,Nairobi
+2026-06-18,Design,1300.0,Cancelled,Created,No reminder,,0,Small,7.230769230769231,Community,Nairobi
+2026-06-19,Design,1100.0,Released,Approved,Reminder,30.240555555555556,1,Small,8.0,Referral,Kisumu
+2026-06-19,Marketing,2800.0,Refunded,Funded,No reminder,,0,Medium,2.7857142857142856,Community,Kisumu
+2026-06-20,Marketing,1650.0,Released,Approved,No reminder,44.718333333333334,1,Small,5.212121212121213,Community,Nakuru
+2026-06-20,Writing,2550.0,Released,Approved,No reminder,103.13472222222222,0,Medium,3.6470588235294117,Referral,Nairobi
+2026-06-21,Writing,500.0,Released,Approved,No reminder,72.8625,0,Small,15.0,Referral,Eldoret
+2026-06-21,Translation,1600.0,Released,Approved,Reminder,71.66388888888889,0,Small,6.0625,Partner,Machakos
+2026-06-21,Software,6500.0,Released,Approved,No reminder,129.72583333333333,0,Medium,2.1999999999999997,Referral,Nairobi
+2026-06-21,Software,11300.0,Released,Approved,No reminder,135.70083333333332,0,Large,1.7699115044247788,Social,Nairobi
+2026-06-22,Writing,18500.0,Released,Approved,No reminder,26.24222222222222,1,Large,1.648648648648649,Community,Nakuru
+2026-06-22,Design,800.0,Released,Approved,No reminder,38.71,1,Small,10.375,Referral,Kisumu
+2026-06-23,Software,3000.0,Cancelled,Created,Reminder,,0,Medium,2.933333333333333,Partner,Mombasa
+2026-06-24,Writing,2700.0,Cancelled,Created,Reminder,,0,Medium,2.888888888888889,Referral,Nakuru
+2026-06-24,Writing,3200.0,Refunded,Delivered,No reminder,,0,Medium,2.75,Referral,Nairobi
+2026-06-24,Video,500.0,Refunded,Delivered,No reminder,,0,Small,16.6,Referral,Nairobi
+2026-06-25,Writing,3150.0,Refunded,Accepted,No reminder,,0,Medium,2.412698412698413,Referral,Unknown
+2026-06-26,Translation,3350.0,Released,Approved,Reminder,72.13805555555555,0,Medium,2.3880597014925375,Community,Kisumu
+2026-06-27,Translation,68750.0,Refunded,Accepted,No reminder,,0,Large,1.5476363636363637,Partner,Machakos
+2026-06-28,Marketing,1300.0,Released,Approved,Reminder,80.80916666666667,0,Small,7.000000000000001,Referral,Nairobi
+2026-06-29,Marketing,5600.0,Cancelled,Created,Reminder,,0,Medium,2.0535714285714284,Community,Kisumu
+2026-06-30,Writing,5150.0,Released,Approved,Reminder,10.356944444444444,1,Medium,2.3300970873786406,Referral,Nairobi
+2026-06-30,Video,13700.0,Cancelled,Created,No reminder,,0,Large,1.8029197080291972,Referral,Kisii
+2026-07-01,Marketing,1600.0,Released,Approved,Reminder,36.29361111111111,1,Small,5.3125,Community,Kisumu
+2026-07-01,Writing,5150.0,Cancelled,Created,Reminder,,0,Medium,2.116504854368932,Referral,Kisii
+2026-07-01,Design,4150.0,Released,Approved,No reminder,80.1125,0,Medium,2.2650602409638556,Referral,Unknown
+2026-07-02,Video,500.0,Released,Approved,Reminder,22.06222222222222,1,Small,13.4,Referral,Nakuru
+2026-07-02,Translation,6000.0,Cancelled,Created,Reminder,,0,Medium,1.95,Community,Machakos
+2026-07-02,Software,1600.0,Released,Approved,Reminder,13.587222222222222,1,Small,5.125,Referral,Kisii
+2026-07-02,Software,3300.0,Released,Approved,Reminder,9.295555555555556,1,Medium,2.8181818181818183,Referral,Nakuru
+2026-07-02,Translation,1650.0,Refunded,Funded,No reminder,,0,Small,6.121212121212121,Referral,Kisii
+2026-07-02,Marketing,15750.0,Cancelled,Created,Reminder,,0,Large,1.7904761904761906,Referral,Kisii
+2026-07-02,Design,6900.0,Cancelled,Created,Reminder,,0,Medium,1.9855072463768115,Social,Nairobi
+2026-07-03,Video,2850.0,Cancelled,Created,No reminder,,0,Medium,3.0877192982456143,Community,Kisumu
+2026-07-03,Writing,4000.0,Released,Approved,No reminder,13.4975,1,Medium,2.55,Referral,Nakuru
+2026-07-04,Software,2300.0,Cancelled,Created,Reminder,,0,Medium,3.3478260869565215,Community,Mombasa
+2026-07-05,Design,1300.0,Released,Approved,Reminder,49.01277777777778,0,Small,6.3076923076923075,Community,Kisumu
+2026-07-05,Software,1050.0,Refunded,Accepted,Reminder,,0,Small,8.095238095238095,Referral,Nyeri
+2026-07-05,Writing,13800.0,Released,Approved,No reminder,95.12277777777778,0,Large,1.8333333333333333,Referral,Kisumu
+2026-07-05,Design,9550.0,Refunded,Funded,No reminder,,0,Medium,1.8429319371727748,Referral,Mombasa
+2026-07-05,Software,2350.0,Released,Approved,Reminder,10.510277777777778,1,Medium,3.829787234042553,Referral,Machakos
+2026-07-06,Software,2550.0,Released,Approved,No reminder,211.56666666666666,0,Medium,3.607843137254902,Referral,Kisii
+2026-07-06,Video,5550.0,Cancelled,Created,Reminder,,0,Medium,2.0720720720720722,Referral,Nairobi
+2026-07-07,Design,4850.0,Cancelled,Created,Reminder,,0,Medium,2.2268041237113403,Partner,Mombasa
+2026-07-07,Software,2400.0,Released,Approved,Reminder,51.33222222222222,0,Medium,3.166666666666667,Search,Mombasa
+2026-07-07,Design,1000.0,Released,Approved,No reminder,29.053333333333335,1,Small,8.0,Referral,Nairobi
+2026-07-08,Translation,61950.0,Refunded,Delivered,No reminder,,0,Large,1.5641646489104117,Partner,Machakos
+2026-07-08,Software,6450.0,Released,Approved,Reminder,,0,Medium,2.1550387596899223,Partner,Machakos
+2026-07-08,Marketing,9200.0,Cancelled,Created,Reminder,,0,Medium,1.923913043478261,Referral,Nyeri
+2026-07-09,Software,8750.0,Released,Approved,No reminder,172.71444444444444,0,Medium,1.7142857142857144,Referral,Unknown
+2026-07-09,Writing,2350.0,Released,Approved,Reminder,44.98833333333334,1,Medium,4.212765957446808,Referral,Nakuru
+2026-07-09,Software,11300.0,Released,Approved,Reminder,17.564166666666665,1,Large,1.7964601769911503,Referral,Nakuru
+2026-07-09,Software,1150.0,Released,Approved,No reminder,66.6875,0,Small,7.304347826086957,Referral,Nairobi
+2026-07-10,Marketing,1400.0,Released,Approved,No reminder,227.8372222222222,0,Small,6.2857142857142865,Referral,Mombasa
+2026-07-10,Software,3450.0,Cancelled,Created,No reminder,,0,Medium,2.4927536231884058,Social,Mombasa
+2026-07-10,Software,1800.0,Released,Approved,No reminder,75.46777777777778,0,Small,4.166666666666666,Referral,Kisumu
+2026-07-10,Marketing,10450.0,Cancelled,Created,No reminder,,0,Large,1.7799043062200957,Partner,Mombasa
+2026-07-11,Marketing,9750.0,Released,Approved,Reminder,75.16277777777778,0,Medium,1.8769230769230771,Partner,Mombasa
+2026-07-11,Marketing,8500.0,Released,Approved,No reminder,57.06583333333333,0,Medium,2.1882352941176473,Referral,Kisii
+2026-07-11,Video,4050.0,Released,Approved,Reminder,15.655277777777778,1,Medium,2.5925925925925926,Referral,Machakos
+2026-07-11,Writing,1250.0,Released,Approved,Reminder,94.46388888888889,0,Small,7.04,Social,Mombasa
+2026-07-12,Design,6050.0,Cancelled,Created,Reminder,,0,Medium,1.8016528925619835,Referral,Kisumu
+2026-07-12,Other,3250.0,Cancelled,Created,No reminder,,0,Medium,2.8000000000000003,Referral,Eldoret
+2026-07-12,Translation,13050.0,Cancelled,Created,No reminder,,0,Large,1.6858237547892718,Referral,Kisii
+2026-07-12,Translation,2350.0,Released,Approved,No reminder,15.325,1,Medium,3.6595744680851063,Referral,Nakuru
+2026-07-12,Other,2000.0,Refunded,Accepted,No reminder,,0,Medium,4.75,Partner,Nairobi
+2026-07-12,Writing,28300.0,Released,Approved,Reminder,43.918055555555554,1,Large,1.5901060070671376,Community,Kisumu
+2026-07-12,Software,3200.0,Cancelled,Created,No reminder,,0,Medium,2.75,Community,Kisumu
+2026-07-13,Software,3900.0,Refunded,Delivered,No reminder,,0,Medium,2.7435897435897436,Social,Nairobi
+2026-07-13,Writing,2050.0,Refunded,Funded,Reminder,,0,Medium,4.2439024390243905,Community,Machakos
+2026-07-13,Design,650.0,Cancelled,Created,No reminder,,0,Small,10.923076923076923,Referral,Nakuru
+2026-07-13,Design,5650.0,Released,Approved,No reminder,27.94972222222222,1,Medium,2.4247787610619467,Community,Mombasa
+2026-07-13,Marketing,850.0,Refunded,Funded,No reminder,,0,Small,9.411764705882353,Search,Nairobi
+2026-07-13,Design,2350.0,Released,Approved,No reminder,165.09222222222223,0,Medium,3.1063829787234045,Partner,Mombasa
+2026-07-13,Writing,9250.0,Released,Approved,No reminder,49.62416666666667,0,Medium,1.8702702702702703,Social,Nairobi
+2026-07-14,Other,3250.0,Released,Approved,Reminder,74.38888888888889,0,Medium,2.523076923076923,Referral,Nairobi
+2026-07-14,Software,3450.0,Released,Approved,Reminder,23.679444444444446,1,Medium,2.869565217391304,Referral,Eldoret
+2026-07-14,Design,16750.0,Released,Approved,Reminder,50.819722222222225,0,Large,1.7671641791044777,Referral,Nairobi
+2026-07-14,Design,22800.0,Refunded,Delivered,No reminder,,0,Large,1.6491228070175439,Referral,Eldoret
+2026-07-14,Writing,46050.0,Refunded,Funded,Reminder,,0,Large,1.5678610206297503,Social,Kisii
+2026-07-14,Other,4850.0,Released,Approved,No reminder,82.57388888888889,0,Medium,2.268041237113402,Referral,Nairobi
+2026-07-14,Unknown,4850.0,Refunded,Funded,No reminder,,0,Medium,2.618556701030928,Referral,Kisumu
+2026-07-14,Software,5950.0,Released,Approved,No reminder,38.856944444444444,1,Medium,2.2184873949579833,Community,Kisumu
+2026-07-15,Other,4100.0,Cancelled,Created,Reminder,,0,Medium,2.3658536585365852,Referral,Kisumu
+2026-07-15,Marketing,5050.0,Refunded,Accepted,No reminder,,0,Medium,2.2376237623762374,Referral,Kisumu
+2026-07-15,Marketing,8850.0,Refunded,Accepted,Reminder,,0,Medium,1.9096045197740112,Community,Machakos
+2026-07-15,Other,3550.0,Refunded,Delivered,No reminder,,0,Medium,1.971830985915493,Referral,Kisii
+2026-07-15,Software,12650.0,Released,Approved,Reminder,36.034444444444446,1,Large,1.7391304347826086,Referral,Nakuru
+2026-07-15,Software,1250.0,Released,Approved,Reminder,64.63666666666667,0,Small,6.4799999999999995,Partner,Nairobi
+2026-07-16,Design,71250.0,Released,Approved,Reminder,67.1325,0,Large,1.5564912280701755,Referral,Machakos
+2026-07-16,Video,8650.0,Released,Approved,Reminder,49.16111111111111,0,Medium,1.861271676300578,Referral,Nairobi
+2026-07-16,Writing,4300.0,Released,Approved,Reminder,35.63194444444444,1,Medium,2.697674418604651,Partner,Nairobi
+2026-07-16,Writing,4400.0,Released,Approved,No reminder,132.43333333333334,0,Medium,2.3636363636363638,Community,Nairobi
+2026-07-16,Translation,750.0,Cancelled,Created,Reminder,,0,Small,9.466666666666667,Referral,Kisii
+2026-07-17,Marketing,6850.0,Released,Approved,Reminder,56.08694444444444,0,Medium,2.1021897810218975,,
+2026-07-17,Software,5500.0,Released,Approved,Reminder,35.848055555555554,1,Medium,2.1454545454545455,Referral,Nakuru
+2026-07-17,Software,8700.0,Refunded,Funded,No reminder,,0,Medium,1.9080459770114941,Partner,Nairobi
+2026-07-17,Writing,4300.0,Released,Approved,No reminder,34.7575,1,Medium,2.255813953488372,Partner,Nairobi
+2026-07-17,Software,56350.0,Released,Approved,No reminder,78.08611111111111,0,Large,1.5581188997338065,Referral,Machakos
+2026-07-17,Design,10400.0,Released,Approved,Reminder,37.8725,1,Large,1.7307692307692308,Social,Kisii
+2026-07-17,Marketing,4500.0,Cancelled,Created,No reminder,,0,Medium,2.577777777777778,Partner,Nairobi
+2026-07-18,Writing,1650.0,Released,Approved,Reminder,90.15055555555556,0,Small,5.151515151515151,Community,Nyeri
+2026-07-18,Writing,7400.0,Cancelled,Created,Reminder,,0,Medium,1.9459459459459458,Referral,Machakos
+2026-07-18,Video,2300.0,Released,Approved,No reminder,67.71138888888889,0,Medium,3.4347826086956523,Community,Nairobi
+2026-07-18,Design,4050.0,Released,Approved,Reminder,28.298333333333332,1,Medium,2.345679012345679,Partner,Nairobi
+2026-07-18,Design,1800.0,Refunded,Delivered,Reminder,,0,Small,5.5,Referral,Nakuru
+2026-07-18,Software,850.0,Refunded,Funded,Reminder,,0,Small,9.88235294117647,Partner,Nairobi
+2026-07-19,Other,1900.0,Cancelled,Created,Reminder,,0,Small,3.8421052631578947,Community,Nakuru
+2026-07-19,Translation,15000.0,Released,Approved,Reminder,17.02027777777778,1,Large,1.7466666666666666,Referral,Nairobi
+2026-07-19,Design,5050.0,Cancelled,Created,No reminder,,0,Medium,2.118811881188119,Partner,Machakos
+2026-07-19,Marketing,5250.0,Cancelled,Created,Reminder,,0,Medium,2.0,Community,Nakuru
+2026-07-19,Writing,25200.0,Released,Approved,No reminder,194.4911111111111,0,Large,1.599206349206349,Referral,Kisii
+2026-07-20,Video,10150.0,Refunded,Delivered,No reminder,,0,Large,1.8325123152709362,Community,Nairobi
+2026-07-20,Translation,17450.0,Released,Approved,No reminder,55.23555555555556,0,Large,1.7421203438395416,Referral,Machakos
+2026-07-20,Design,2300.0,Cancelled,Created,Reminder,,0,Medium,3.3478260869565215,Referral,Nairobi
+2026-07-21,Writing,4550.0,Released,Approved,No reminder,17.91861111111111,1,Medium,2.175824175824176,Community,Nairobi
+2026-07-21,Design,4150.0,Released,Approved,Reminder,35.89277777777778,1,Medium,2.337349397590361,Partner,Machakos
+2026-07-21,Marketing,5000.0,Refunded,Accepted,Reminder,,0,Medium,2.02,Social,Nairobi
+2026-07-21,Video,2950.0,Refunded,Funded,No reminder,,0,Medium,2.6779661016949152,Social,Kisii
+2026-07-21,Software,1900.0,Released,Approved,No reminder,71.64222222222222,0,Small,4.368421052631579,Referral,Nakuru
+2026-07-21,Video,1700.0,Released,Approved,Reminder,51.53861111111111,0,Small,4.941176470588235,Referral,Machakos
+2026-07-21,Marketing,43650.0,Cancelled,Created,Reminder,,0,Large,1.5349369988545245,Referral,Nairobi
+2026-07-22,Software,5000.0,Released,Approved,No reminder,41.87722222222222,1,Medium,2.22,Partner,Kisii
+2026-07-22,Video,11300.0,Released,Approved,No reminder,35.21222222222222,1,Large,1.8407079646017697,Social,Nakuru
+2026-07-22,Other,2400.0,Refunded,Accepted,Reminder,,0,Medium,3.5000000000000004,Referral,Nairobi
+2026-07-22,Design,3950.0,Cancelled,Created,Reminder,,0,Medium,2.860759493670886,Referral,Nairobi
+2026-07-22,Design,5750.0,Released,Approved,No reminder,84.60777777777778,0,Medium,2.0,Partner,Nairobi
+2026-07-22,Software,3100.0,Released,Approved,No reminder,67.33833333333334,0,Medium,2.870967741935484,Community,Nairobi
+2026-07-22,Video,8750.0,Refunded,Accepted,Reminder,,0,Medium,1.8971428571428572,Referral,Eldoret
+2026-07-22,Writing,1550.0,Refunded,Accepted,No reminder,,0,Small,5.870967741935484,Social,Nairobi
+2026-07-22,Software,2900.0,Released,Approved,Reminder,27.765555555555554,1,Medium,3.206896551724138,Community,Kisumu
+2026-07-23,Writing,31900.0,Cancelled,Created,No reminder,,0,Large,1.6081504702194358,Partner,Nairobi
+2026-07-23,Marketing,3400.0,Released,Approved,No reminder,48.00944444444445,0,Medium,2.5,Referral,Kisumu
+2026-07-23,Software,8550.0,Cancelled,Created,No reminder,,0,Medium,1.8596491228070178,Referral,Nairobi
+2026-07-23,Writing,7500.0,Refunded,Funded,Reminder,,0,Medium,1.8399999999999999,Community,Mombasa
+2026-07-23,Translation,3000.0,Refunded,Funded,No reminder,,0,Medium,2.4,Social,Mombasa
+2026-07-23,Marketing,4650.0,Released,Approved,No reminder,51.71,0,Medium,2.3225806451612905,Partner,Nakuru
+2026-07-23,Writing,7150.0,Released,Approved,No reminder,64.44916666666667,0,Medium,1.916083916083916,Referral,Kisii
+2026-07-23,Translation,1450.0,Cancelled,Created,No reminder,,0,Small,6.413793103448276,Referral,Nairobi
+2026-07-24,Design,500.0,Released,Approved,No reminder,76.05833333333334,0,Small,16.400000000000002,Referral,Nairobi
+2026-07-24,Translation,7400.0,Released,Approved,No reminder,80.15305555555555,0,Medium,1.9594594594594597,Partner,Mombasa
+2026-07-24,Design,4800.0,Refunded,Funded,Reminder,,0,Medium,2.25,Partner,Mombasa
+2026-07-24,Software,15400.0,Cancelled,Created,Reminder,,0,Large,1.7012987012987015,Referral,Kisumu
+2026-07-25,Marketing,4250.0,Refunded,Accepted,Reminder,,0,Medium,2.164705882352941,Referral,Eldoret
+2026-07-25,Design,9350.0,Cancelled,Created,Reminder,,0,Medium,1.7647058823529411,Referral,Machakos
+2026-07-25,Translation,950.0,Released,Approved,Reminder,104.39361111111111,0,Small,9.263157894736842,Partner,Nairobi
+2026-07-25,Software,2750.0,Released,Approved,No reminder,114.06166666666667,0,Medium,3.3454545454545452,Referral,Nairobi
+2026-07-25,Video,3800.0,Cancelled,Created,Reminder,,0,Medium,2.4210526315789473,Partner,Mombasa
+2026-07-25,Translation,,Released,Approved,No reminder,107.60444444444444,0,Unknown,,Partner,Mombasa
+2026-07-25,Translation,5000.0,Released,Approved,No reminder,48.291666666666664,0,Medium,2.22,Community,Nairobi
+2026-07-26,Video,26700.0,Released,Approved,No reminder,156.06222222222223,0,Large,1.6217228464419475,Social,Kisumu
+2026-07-26,Other,17400.0,Released,Approved,No reminder,25.093611111111112,1,Large,1.7586206896551726,Social,Nakuru
+2026-07-26,Writing,3150.0,Released,Approved,No reminder,7.971388888888889,1,Medium,2.0634920634920633,Partner,Nairobi
+2026-07-26,Software,2050.0,Refunded,Delivered,No reminder,,0,Medium,4.195121951219512,Social,Nakuru
+2026-07-26,Translation,5000.0,Released,Approved,Reminder,20.891666666666666,1,Medium,2.3800000000000003,Referral,Nairobi
+2026-07-26,Writing,14050.0,Released,Approved,Reminder,76.98777777777778,0,Large,1.8647686832740213,Community,Mombasa
+2026-07-26,Software,9000.0,Released,Approved,No reminder,16.424722222222222,1,Medium,1.8888888888888888,Referral,Nairobi
+2026-07-26,Design,7850.0,Released,Approved,Reminder,25.180555555555557,1,Medium,1.8343949044585985,Community,Mombasa
+2026-07-27,Video,13250.0,Released,Approved,Reminder,25.852777777777778,1,Large,1.6679245283018869,Referral,Kisumu
+2026-07-27,Design,20250.0,Released,Approved,No reminder,59.30222222222222,0,Large,1.6592592592592592,Referral,Nairobi
+2026-07-27,Software,7900.0,Released,Approved,No reminder,55.83583333333333,0,Medium,1.7468354430379747,Partner,Eldoret
+2026-07-27,Video,10450.0,Released,Approved,No reminder,97.34611111111111,0,Large,1.9138755980861244,Community,Nairobi
+2026-07-27,Software,13200.0,Cancelled,Created,No reminder,,0,Large,1.7651515151515151,Referral,Eldoret
+2026-07-27,Design,750.0,Refunded,Delivered,No reminder,,0,Small,12.933333333333334,Community,Kisii
+2026-07-27,Design,4350.0,Cancelled,Created,Reminder,,0,Medium,2.022988505747126,Community,Kisumu
+2026-07-27,Writing,3000.0,Released,Approved,Reminder,9.735555555555555,1,Medium,2.7,Referral,Kisii
+2026-07-27,Marketing,1250.0,Cancelled,Created,No reminder,,0,Small,7.199999999999999,Community,Mombasa
+2026-07-27,Software,19200.0,Released,Approved,No reminder,33.089166666666664,1,Large,1.640625,Community,Nairobi
+2026-07-27,Marketing,26300.0,Cancelled,Created,No reminder,,0,Large,1.623574144486692,Community,Kisumu
+2026-07-27,Translation,10700.0,Released,Approved,No reminder,27.598055555555554,1,Large,1.9345794392523363,Community,Nakuru
+2026-07-28,Writing,6150.0,Released,Approved,Reminder,25.350555555555555,1,Medium,2.3577235772357725,Referral,Nakuru
+2026-07-28,Writing,3050.0,Released,Approved,Reminder,31.205277777777777,1,Medium,2.8852459016393444,Partner,Nairobi
+2026-07-28,Video,5800.0,Released,Approved,Reminder,36.51222222222222,1,Medium,2.2758620689655173,Referral,Nakuru
+2026-07-28,Translation,3750.0,Released,Approved,Reminder,71.80583333333334,0,Medium,2.2933333333333334,Social,Nakuru
+2026-07-28,Other,2150.0,Released,Approved,Reminder,10.820555555555556,1,Medium,3.6744186046511627,Social,Kisii
+2026-07-28,Writing,25050.0,Released,Approved,No reminder,79.205,0,Large,1.6087824351297404,Community,Machakos
+2026-07-28,Design,7300.0,Refunded,Funded,Reminder,,0,Medium,2.0821917808219177,Referral,Nakuru
+2026-07-28,Software,12350.0,Released,Approved,No reminder,147.20888888888888,0,Large,1.9109311740890689,Referral,Nakuru
+2026-07-28,Software,12350.0,Released,Approved,No reminder,138.62916666666666,0,Large,1.8704453441295548,Partner,Nyeri
+2026-07-28,Marketing,6100.0,Released,Approved,Reminder,64.8275,0,Medium,2.0655737704918034,Referral,Nairobi
+2026-07-28,Writing,10300.0,Refunded,Funded,No reminder,,0,Large,1.883495145631068,Partner,Kisumu
+2026-07-28,Design,2850.0,Released,Approved,Reminder,4.618055555555555,1,Medium,2.982456140350877,Community,Nairobi
+2026-07-28,Writing,2200.0,Released,Approved,Reminder,34.928333333333335,1,Medium,4.136363636363637,Referral,Nairobi
+2026-07-28,Writing,5350.0,Released,Approved,Reminder,105.58027777777778,0,Medium,2.0373831775700935,Referral,Kisii
+2026-07-28,Marketing,1450.0,Released,Approved,Reminder,43.93944444444445,1,Small,5.379310344827586,Community,Nyeri
+2026-07-29,Software,2550.0,Cancelled,Created,No reminder,,0,Medium,3.4117647058823533,Referral,Nairobi
+2026-07-29,Video,27700.0,Released,Approved,No reminder,31.624444444444446,1,Large,1.6570397111913358,Partner,Nairobi
+2026-07-29,Marketing,1200.0,Refunded,Funded,No reminder,,0,Small,7.5,Partner,Kisumu
+2026-07-29,Other,16850.0,Cancelled,Created,Reminder,,0,Large,1.744807121661721,Referral,Eldoret
+2026-07-29,Marketing,7650.0,Released,Approved,No reminder,35.78722222222222,1,Medium,1.8823529411764703,Partner,Nairobi
+2026-07-29,Writing,2000.0,Released,Approved,Reminder,52.55833333333333,0,Medium,3.8,Referral,Nyeri
+2026-07-29,Other,3200.0,Released,Approved,No reminder,37.27972222222222,1,Medium,2.6875,Community,Kisii
+2026-07-29,Software,8100.0,Cancelled,Created,No reminder,,0,Medium,1.9382716049382713,Partner,Nairobi
+2026-07-29,Writing,4050.0,Cancelled,Created,Reminder,,0,Medium,2.54320987654321,Referral,Machakos
+2026-07-30,Marketing,33900.0,Released,Approved,No reminder,64.51083333333334,0,Large,1.6283185840707963,Social,Kisii
+2026-07-30,Marketing,2350.0,Refunded,Funded,No reminder,,0,Medium,3.0638297872340425,Community,Nairobi
+2026-07-30,Translation,7050.0,Released,Approved,Reminder,7.745,1,Medium,1.9432624113475176,Referral,Kisumu
+2026-07-30,Software,6100.0,Released,Approved,Reminder,40.52027777777778,1,Medium,1.8688524590163933,Partner,Nairobi
+2026-07-30,Other,4950.0,Refunded,Accepted,No reminder,,0,Medium,2.0,Partner,Nakuru
+2026-07-31,Translation,10350.0,Released,Approved,Reminder,41.335277777777776,1,Large,1.884057971014493,Social,Nairobi
+2026-07-31,Design,8600.0,Released,Approved,No reminder,35.3975,1,Medium,1.9186046511627908,Community,Nakuru
+2026-07-31,Video,17700.0,Released,Approved,Reminder,13.668055555555556,1,Large,1.7457627118644066,Referral,Eldoret
+2026-07-31,Software,1750.0,Released,Approved,No reminder,23.82638888888889,1,Small,4.8,Partner,Nairobi
+2026-08-01,Unknown,3950.0,Cancelled,Created,No reminder,,0,Medium,2.278481012658228,Referral,Mombasa
+2026-08-01,Writing,1850.0,Released,Approved,Reminder,31.84777777777778,1,Small,4.648648648648648,Search,Mombasa
+2026-08-01,Writing,3850.0,Released,Approved,No reminder,214.70777777777778,0,Medium,2.4155844155844157,Referral,Nakuru
+2026-08-01,Video,3850.0,Released,Approved,Reminder,53.52777777777778,0,Medium,2.5974025974025974,Referral,Nakuru
+2026-08-01,Software,19400.0,Released,Approved,No reminder,125.75555555555556,0,Large,1.6855670103092784,Social,Mombasa
+2026-08-01,Writing,2700.0,Released,Approved,No reminder,53.06194444444444,0,Medium,3.111111111111111,Referral,Nairobi
+2026-08-01,Software,1400.0,Cancelled,Created,Reminder,,0,Small,6.142857142857143,Referral,Nairobi
+2026-08-01,Other,7900.0,Released,Approved,Reminder,59.687222222222225,0,Medium,1.9493670886075949,Community,Kisumu
+2026-08-02,Writing,6800.0,Cancelled,Created,No reminder,,0,Medium,1.9264705882352942,Community,Kisumu
+2026-08-02,Writing,21300.0,Released,Approved,Reminder,45.88611111111111,1,Large,1.7089201877934272,Referral,Nakuru
+2026-08-02,Software,8550.0,Released,Approved,Reminder,61.522777777777776,0,Medium,1.9883040935672516,Partner,Nakuru
+2026-08-02,Software,1900.0,Released,Approved,No reminder,68.59333333333333,0,Small,4.842105263157895,Social,Nairobi
+2026-08-02,Design,1150.0,Released,Approved,Reminder,77.29583333333333,0,Small,7.478260869565218,Partner,Nairobi
+2026-08-02,Translation,1550.0,Refunded,Accepted,Reminder,,0,Small,5.806451612903226,Referral,Nairobi
+2026-08-02,Video,4450.0,Released,Approved,No reminder,34.24388888888889,1,Medium,2.202247191011236,Community,Nairobi
+2026-08-02,Software,3650.0,Released,Approved,No reminder,54.79555555555555,0,Medium,2.0273972602739727,Referral,Nakuru
+2026-08-02,Design,9150.0,Cancelled,Created,No reminder,,0,Medium,1.9781420765027324,Referral,Machakos
+2026-08-02,Software,700.0,Released,Approved,No reminder,73.04805555555555,0,Small,11.857142857142858,Partner,Nairobi
+2026-08-03,Writing,4450.0,Cancelled,Created,Reminder,,0,Medium,2.337078651685393,Referral,Nakuru
+2026-08-03,Writing,3550.0,Cancelled,Created,No reminder,,0,Medium,2.535211267605634,Referral,Nakuru
+2026-08-03,Software,3050.0,Refunded,Delivered,No reminder,,0,Medium,2.622950819672131,Partner,Mombasa
+2026-08-03,Software,71150.0,Released,Approved,Reminder,22.21,1,Large,1.561489810260014,Community,Kisumu
+2026-08-04,Writing,17350.0,Released,Approved,Reminder,17.169444444444444,1,Large,1.7348703170028816,Community,Nyeri
+2026-08-04,Software,1050.0,Released,Approved,Reminder,10.443333333333333,1,Small,7.238095238095238,Partner,Mombasa
+2026-08-04,Writing,5150.0,Released,Approved,No reminder,196.81222222222223,0,Medium,2.1359223300970873,Referral,Nairobi
+2026-08-04,Writing,11450.0,Refunded,Accepted,Reminder,,0,Large,1.851528384279476,Referral,Nairobi
+2026-08-04,Marketing,49250.0,Released,Approved,No reminder,91.09611111111111,0,Large,1.5512690355329948,Community,Nairobi
+2026-08-04,Software,17100.0,Refunded,Delivered,No reminder,,0,Large,1.6666666666666667,Community,Nairobi
+2026-08-04,Software,7050.0,Released,Approved,No reminder,30.53638888888889,1,Medium,2.0141843971631204,Referral,Nairobi
+2026-08-04,Software,20900.0,Released,Approved,No reminder,80.68305555555555,0,Large,1.6985645933014353,Community,Nairobi
+2026-08-04,Video,1300.0,Cancelled,Created,Reminder,,0,Small,6.076923076923077,Referral,Nairobi
+2026-08-04,Design,14650.0,Cancelled,Created,No reminder,,0,Large,1.7542662116040955,Community,Nairobi
+2026-08-04,Writing,6500.0,Refunded,Funded,Reminder,,0,Medium,1.9384615384615385,Referral,Nakuru
+2026-08-05,Software,1150.0,Released,Approved,Reminder,35.91722222222222,1,Small,7.739130434782608,Search,Mombasa
+2026-08-05,Design,650.0,Released,Approved,No reminder,46.74722222222222,1,Small,12.461538461538462,Referral,Nairobi
+2026-08-05,Writing,4950.0,Released,Approved,Reminder,20.856944444444444,1,Medium,1.898989898989899,Partner,Eldoret
+2026-08-05,Marketing,20750.0,Refunded,Delivered,No reminder,,0,Large,1.6289156626506023,Social,Nakuru
+2026-08-05,Translation,1100.0,Released,Approved,No reminder,11.645,1,Small,8.181818181818182,Social,Mombasa
+2026-08-06,Software,2400.0,Released,Approved,No reminder,100.71222222222222,0,Medium,4.041666666666666,Partner,Machakos
+2026-08-06,Marketing,6200.0,Refunded,Accepted,No reminder,,0,Medium,2.0,Community,Mombasa
+2026-08-06,Writing,850.0,Refunded,Funded,Reminder,,0,Small,9.294117647058824,Partner,Machakos
+2026-08-06,Writing,3650.0,Refunded,Accepted,No reminder,,0,Medium,2.5753424657534247,Partner,Mombasa
+2026-08-07,Writing,2750.0,Released,Approved,Reminder,22.06277777777778,1,Medium,3.018181818181818,Social,Nairobi
+2026-08-07,Translation,26400.0,Refunded,Delivered,No reminder,,0,Large,1.628787878787879,Partner,Nairobi
+2026-08-07,Writing,13800.0,Released,Approved,No reminder,13.2925,1,Large,1.6956521739130437,Referral,Machakos
+2026-08-07,Writing,2500.0,Released,Approved,Reminder,14.783055555555556,1,Medium,3.7199999999999998,Referral,Nakuru
+2026-08-08,Video,1400.0,Released,Approved,No reminder,23.61861111111111,1,Small,6.214285714285714,Referral,Nakuru
+2026-08-08,Software,5350.0,Refunded,Delivered,Reminder,,0,Medium,2.336448598130841,Search,Mombasa
+2026-08-08,Other,21400.0,Refunded,Delivered,No reminder,,0,Large,1.7289719626168223,Community,Nakuru
+2026-08-08,Writing,1700.0,Refunded,Funded,No reminder,,0,Small,4.764705882352941,Referral,Nairobi
+2026-08-08,Design,12550.0,Refunded,Delivered,Reminder,,0,Large,1.7689243027888446,Partner,Kisii
+2026-08-08,Software,10650.0,Released,Approved,Reminder,132.39111111111112,0,Large,1.8779342723004695,Partner,Kisii
+2026-08-08,Software,3050.0,Refunded,Funded,No reminder,,0,Medium,3.2131147540983602,Referral,Nakuru
+2026-08-08,Translation,4950.0,Refunded,Accepted,No reminder,,0,Medium,2.0606060606060606,Search,Mombasa
+2026-08-09,Marketing,9300.0,Released,Approved,No reminder,26.493055555555557,1,Medium,1.7311827956989247,Community,Nairobi
+2026-08-09,Translation,500.0,Refunded,Accepted,No reminder,,0,Small,14.399999999999999,Referral,Nairobi
+2026-08-09,Design,1000.0,Released,Approved,No reminder,147.52722222222224,0,Small,8.5,Partner,Nairobi
+2026-08-09,Software,9350.0,Refunded,Funded,Reminder,,0,Medium,1.7112299465240641,Referral,Kisumu
+2026-08-10,Video,19200.0,Released,Approved,Reminder,37.38333333333333,1,Large,1.6510416666666665,Referral,Nairobi
+2026-08-10,Software,12450.0,Refunded,Accepted,Reminder,,0,Large,1.7269076305220885,Social,Nairobi
+2026-08-10,Writing,850.0,Released,Approved,Reminder,9.018611111111111,1,Small,10.23529411764706,Community,Mombasa
+2026-08-10,Software,7250.0,Released,Approved,Reminder,40.62277777777778,1,Medium,2.1241379310344826,Referral,Nairobi
+2026-08-10,Video,105500.0,Cancelled,Created,No reminder,,0,Large,1.5364928909952607,Referral,Kisumu
+2026-08-10,Design,1650.0,Refunded,Funded,Reminder,,0,Small,5.393939393939394,Community,Nairobi
+2026-08-10,Translation,500.0,Released,Approved,No reminder,91.59833333333333,0,Small,19.6,Community,Nairobi
+2026-08-11,Video,1750.0,Released,Approved,Reminder,17.643333333333334,1,Small,5.257142857142857,Partner,Eldoret
+2026-08-11,Design,9400.0,Released,Approved,Reminder,28.034166666666668,1,Medium,1.8510638297872342,Community,Nyeri
+2026-08-11,Marketing,5850.0,Released,Approved,No reminder,44.55111111111111,1,Medium,2.2222222222222223,Referral,Kisumu
+2026-08-11,Other,17550.0,Refunded,Accepted,Reminder,,0,Large,1.6239316239316242,Partner,Nyeri
+2026-08-11,Writing,24500.0,Refunded,Accepted,Reminder,,0,Large,1.6816326530612244,Referral,Kisumu
+2026-08-11,Marketing,6700.0,Cancelled,Created,No reminder,,0,Medium,2.074626865671642,Referral,Nakuru
+2026-08-11,Design,7400.0,Refunded,Delivered,Reminder,,0,Medium,1.9864864864864864,Referral,Kisii
+2026-08-11,Unknown,3700.0,Refunded,Accepted,No reminder,,0,Medium,2.6216216216216215,Referral,Mombasa
+2026-08-11,Software,5850.0,Released,Approved,Reminder,57.475833333333334,0,Medium,2.3418803418803416,Community,Mombasa
+2026-08-11,Video,1650.0,Refunded,Funded,No reminder,,0,Small,4.909090909090909,Social,Nakuru
+2026-08-11,Video,9500.0,Cancelled,Created,No reminder,,0,Medium,1.936842105263158,Search,Nairobi
+2026-08-11,Design,52050.0,Cancelled,Created,Reminder,,0,Large,1.5658021133525455,Community,Nakuru
+2026-08-11,Marketing,1300.0,Cancelled,Created,No reminder,,0,Small,6.3076923076923075,Social,Nairobi
+2026-08-12,Writing,4950.0,Refunded,Accepted,No reminder,,0,Medium,2.101010101010101,Referral,Nairobi
+2026-08-12,Software,9200.0,Released,Approved,No reminder,10.355,1,Medium,1.815217391304348,Partner,Nairobi
+2026-08-12,Video,9650.0,Cancelled,Created,No reminder,,0,Medium,1.844559585492228,Community,Nairobi
+2026-08-12,Software,2300.0,Cancelled,Created,Reminder,,0,Medium,3.869565217391304,Social,Nairobi
+2026-08-12,Writing,9700.0,Released,Approved,Reminder,73.66472222222222,0,Medium,1.845360824742268,Search,Nairobi
+2026-08-12,Writing,4950.0,Cancelled,Created,No reminder,,0,Medium,2.1616161616161618,Social,Nairobi
+2026-08-13,Design,2550.0,Released,Approved,No reminder,171.70555555555555,0,Medium,3.1372549019607843,Community,Nyeri
+2026-08-13,Writing,3200.0,Refunded,Delivered,Reminder,,0,Medium,2.4375,Community,Nairobi
+2026-08-13,Software,4650.0,Cancelled,Created,No reminder,,0,Medium,1.956989247311828,Community,Machakos
+2026-08-13,Writing,11100.0,Released,Approved,Reminder,55.04222222222222,0,Large,1.792792792792793,Partner,Kisii
+2026-08-13,Video,5750.0,Released,Approved,Reminder,7.533611111111111,1,Medium,2.1565217391304348,Partner,Nairobi
+2026-08-14,Writing,3550.0,Released,Approved,Reminder,119.12361111111112,0,Medium,2.591549295774648,Search,Mombasa
+2026-08-14,Design,7100.0,Released,Approved,No reminder,135.42805555555555,0,Medium,2.0,Search,Mombasa
+2026-08-14,Other,1000.0,Released,Approved,Reminder,17.433333333333334,1,Small,7.9,Partner,Machakos
+2026-08-14,Software,17800.0,Released,Approved,No reminder,17.616666666666667,1,Large,1.707865168539326,Partner,Nairobi
+2026-08-14,Translation,8350.0,Cancelled,Created,Reminder,,0,Medium,1.9880239520958083,Referral,Nakuru
+2026-08-14,Design,1750.0,Released,Approved,Reminder,8.716388888888888,1,Small,4.628571428571428,Community,Mombasa
+2026-08-14,Software,4650.0,Refunded,Funded,Reminder,,0,Medium,2.258064516129032,Referral,Mombasa
+2026-08-14,Video,14550.0,Released,Approved,Reminder,52.79055555555556,0,Large,1.7594501718213058,Partner,Nairobi
+2026-08-14,Marketing,900.0,Refunded,Accepted,No reminder,,0,Small,9.222222222222221,Referral,Kisumu
+2026-08-15,Other,11500.0,Released,Approved,No reminder,127.95027777777777,0,Large,1.8434782608695652,Partner,Nyeri
+2026-08-15,Software,19350.0,Released,Approved,Reminder,22.616944444444446,1,Large,1.6589147286821704,Partner,Nairobi
+2026-08-15,Video,4750.0,Released,Approved,No reminder,40.34027777777778,1,Medium,2.568421052631579,Referral,Nairobi
+2026-08-15,Writing,2150.0,Refunded,Funded,Reminder,,0,Medium,3.953488372093023,Community,Nairobi
+2026-08-15,Marketing,9450.0,Refunded,Funded,Reminder,,0,Medium,2.074074074074074,Search,Mombasa
+2026-08-15,Software,20400.0,Released,Approved,Reminder,13.950277777777778,1,Large,1.6764705882352942,Referral,Mombasa
+2026-08-15,Design,5000.0,Released,Approved,No reminder,17.20138888888889,1,Medium,2.0,Referral,Kisumu
+2026-08-15,Translation,1850.0,Released,Approved,Reminder,38.76,1,Small,4.972972972972973,Partner,Mombasa
+2026-08-15,Software,500.0,Released,Approved,No reminder,,0,Small,17.2,Referral,Eldoret
+2026-08-16,Writing,22500.0,Cancelled,Created,Reminder,,0,Large,1.6533333333333333,Community,Kisumu
+2026-08-16,Writing,1500.0,Released,Approved,Reminder,27.385555555555555,1,Small,4.8,Partner,Mombasa
+2026-08-16,Software,6750.0,Released,Approved,Reminder,12.10388888888889,1,Medium,1.9851851851851854,Referral,Nakuru
+2026-08-16,Software,500.0,Refunded,Accepted,Reminder,,0,Small,15.6,Partner,Kisii
+2026-08-16,Video,32250.0,Released,Approved,Reminder,5.546666666666667,1,Large,1.5875968992248062,Community,Nairobi
+2026-08-17,Writing,1900.0,Released,Approved,No reminder,40.03638888888889,1,Small,5.052631578947368,Partner,Nairobi
+2026-08-17,Software,3800.0,Refunded,Delivered,Reminder,,0,Medium,2.1842105263157894,Partner,Machakos
+2026-08-17,Video,47350.0,Cancelled,Created,No reminder,,0,Large,1.5881731784582895,Referral,Nairobi
+2026-08-17,Marketing,1400.0,Released,Approved,Reminder,50.96888888888889,0,Small,6.857142857142858,Referral,Nakuru
+2026-08-17,Software,5850.0,Cancelled,Created,Reminder,,0,Medium,1.9658119658119657,Community,Nyeri
+2026-08-17,Translation,8950.0,Released,Approved,Reminder,31.800555555555555,1,Medium,2.033519553072626,Partner,Nairobi
+2026-08-18,Other,3750.0,Refunded,Funded,No reminder,,0,Medium,2.4266666666666667,Referral,Nairobi
+2026-08-18,Marketing,11450.0,Released,Approved,Reminder,34.26083333333333,1,Large,1.8602620087336246,Referral,Eldoret
+2026-08-18,Translation,1650.0,Released,Approved,No reminder,110.90166666666667,0,Small,5.575757575757575,Partner,Eldoret
+2026-08-18,Software,3700.0,Released,Approved,No reminder,83.69583333333334,0,Medium,2.3513513513513513,Partner,Nairobi
+2026-08-18,Software,42150.0,Cancelled,Created,Reminder,,0,Large,1.5587188612099643,Partner,Nairobi
+2026-08-18,Writing,30950.0,Cancelled,Created,Reminder,,0,Large,1.6607431340872374,Partner,Nairobi
+2026-08-19,Software,2800.0,Refunded,Delivered,No reminder,,0,Medium,2.6785714285714284,Referral,Nakuru
+2026-08-19,Translation,11500.0,Released,Approved,Reminder,41.21,1,Large,1.8173913043478263,Community,Nairobi
+2026-08-19,Software,1800.0,Released,Approved,Reminder,33.995,1,Small,5.555555555555555,Referral,Mombasa
+2026-08-19,Writing,3600.0,Released,Approved,No reminder,109.48166666666667,0,Medium,2.111111111111111,Search,Nairobi
+2026-08-19,Software,3600.0,Released,Approved,No reminder,33.55166666666667,1,Medium,2.75,Community,Nairobi
+2026-08-19,Marketing,4000.0,Refunded,Delivered,No reminder,,0,Medium,2.5749999999999997,Community,Nairobi
+2026-08-19,Marketing,30250.0,Released,Approved,No reminder,43.467777777777776,1,Large,1.6165289256198347,Community,Nairobi
+2026-08-19,Other,2450.0,Released,Approved,No reminder,21.342222222222222,1,Medium,3.4693877551020407,Community,Machakos
+2026-08-20,Video,3400.0,Released,Approved,No reminder,47.44083333333333,1,Medium,2.4705882352941173,Referral,Machakos
+2026-08-20,Marketing,5200.0,Cancelled,Created,Reminder,,0,Medium,2.1538461538461537,Referral,Eldoret
+2026-08-20,Software,5100.0,Cancelled,Created,No reminder,,0,Medium,2.1372549019607843,Community,Nakuru
+2026-08-20,Software,3500.0,Refunded,Funded,No reminder,,0,Medium,2.6285714285714286,Referral,Mombasa
+2026-08-20,Marketing,14800.0,Refunded,Delivered,No reminder,,0,Large,1.6756756756756757,Community,Nairobi
+2026-08-20,Other,7000.0,Refunded,Accepted,Reminder,,0,Medium,2.085714285714286,Social,Nairobi
+2026-08-21,Translation,3600.0,Cancelled,Created,No reminder,,0,Medium,2.9166666666666665,Referral,Machakos
+2026-08-21,Video,1850.0,Refunded,Funded,No reminder,,0,Small,4.8108108108108105,Referral,Kisumu
+2026-08-21,Design,19100.0,Refunded,Delivered,Reminder,,0,Large,1.6596858638743457,Community,Nairobi
+2026-08-21,Writing,7450.0,Released,Approved,No reminder,166.09333333333333,0,Medium,1.8926174496644295,Community,Nairobi
+2026-08-21,Writing,1450.0,Refunded,Accepted,Reminder,,0,Small,6.413793103448276,Social,Machakos
+2026-08-21,Marketing,6550.0,Refunded,Accepted,Reminder,,0,Medium,2.030534351145038,Partner,Machakos
+2026-08-21,Marketing,26250.0,Cancelled,Created,No reminder,,0,Large,1.6038095238095236,Community,Nairobi
+2026-08-21,Design,6550.0,Cancelled,Created,No reminder,,0,Medium,2.2595419847328246,Social,Nakuru
+2026-08-22,Software,3250.0,Refunded,Accepted,No reminder,,0,Medium,2.246153846153846,Referral,Kisumu
+2026-08-22,Marketing,31000.0,Released,Approved,No reminder,139.4177777777778,0,Large,1.5741935483870966,Partner,Nairobi
+2026-08-22,Translation,6150.0,Cancelled,Created,Reminder,,0,Medium,1.9024390243902438,Community,Mombasa
+2026-08-22,Marketing,1350.0,Released,Approved,Reminder,13.2475,1,Small,6.0,Social,Nairobi
+2026-08-22,Writing,18950.0,Cancelled,Created,No reminder,,0,Large,1.5989445910290236,Partner,Mombasa
+2026-08-22,Writing,15750.0,Released,Approved,No reminder,59.93222222222222,0,Large,1.746031746031746,Referral,Eldoret
+2026-08-22,Software,6400.0,Cancelled,Created,No reminder,,0,Medium,1.859375,Community,Nairobi
+2026-08-22,Writing,5100.0,Refunded,Accepted,Reminder,,0,Medium,2.03921568627451,Social,Nairobi
+2026-08-22,Writing,4250.0,Released,Approved,Reminder,160.79,0,Medium,2.564705882352941,Referral,Kisumu
+2026-08-22,Software,2150.0,Cancelled,Created,No reminder,,0,Medium,3.2093023255813953,Referral,Nairobi
+2026-08-22,Software,51200.0,Released,Approved,Reminder,173.02972222222223,0,Large,1.5625,Partner,Nairobi
+2026-08-23,Design,5200.0,Refunded,Accepted,No reminder,,0,Medium,2.019230769230769,Community,Nakuru
+2026-08-23,Writing,2700.0,Cancelled,Created,Reminder,,0,Medium,2.814814814814815,Community,Nairobi
+2026-08-23,Other,5950.0,Released,Approved,Reminder,80.83666666666667,0,Medium,2.0504201680672267,Referral,Nairobi
+2026-08-23,Marketing,1750.0,Released,Approved,Reminder,67.12944444444445,0,Small,4.457142857142857,Search,Nairobi
+2026-08-23,Design,1100.0,Cancelled,Created,Reminder,,0,Small,7.000000000000001,Community,Nakuru
+2026-08-23,Translation,18950.0,Cancelled,Created,Reminder,,0,Large,1.7467018469656992,Referral,Mombasa
+2026-08-23,Translation,17400.0,Released,Approved,Reminder,86.44916666666667,0,Large,1.7298850574712643,Partner,Nyeri
+2026-08-23,Video,1400.0,Released,Approved,Reminder,54.13444444444445,0,Small,5.928571428571429,Partner,Nairobi
+2026-08-23,Software,1250.0,Released,Approved,Reminder,12.52138888888889,1,Small,6.5600000000000005,Community,Nairobi
+2026-08-23,Video,950.0,Released,Approved,Reminder,43.45055555555555,1,Small,9.789473684210526,Social,Nairobi
+2026-08-23,Design,2150.0,Released,Approved,Reminder,53.91277777777778,0,Medium,4.6976744186046515,Referral,Nakuru
+2026-08-24,Design,16400.0,Released,Approved,Reminder,8.60361111111111,1,Large,1.7256097560975612,Referral,Kisumu
+2026-08-24,Translation,2600.0,Released,Approved,Reminder,61.28472222222222,0,Medium,3.1153846153846154,Partner,Mombasa
+2026-08-24,Other,500.0,Released,Approved,No reminder,27.72,1,Small,19.0,Referral,Nairobi
+2026-08-24,Design,5900.0,Refunded,Funded,No reminder,,0,Medium,2.152542372881356,Referral,Kisumu
+2026-08-25,Marketing,3200.0,Cancelled,Created,No reminder,,0,Medium,2.90625,Social,Mombasa
+2026-08-25,Writing,5800.0,Refunded,Delivered,No reminder,,0,Medium,1.9655172413793103,Search,Nairobi
+2026-08-25,Design,8450.0,Released,Approved,No reminder,44.38166666666667,1,Medium,1.8106508875739644,Referral,Eldoret
+2026-08-25,Design,2050.0,Cancelled,Created,No reminder,,0,Medium,4.341463414634146,Referral,Nakuru
+2026-08-25,Unknown,84050.0,Refunded,Funded,Reminder,,0,Large,1.5419393218322428,Referral,Nairobi
+2026-08-25,Writing,7950.0,Released,Approved,Reminder,19.628055555555555,1,Medium,1.7358490566037734,Partner,Eldoret
+2026-08-25,Writing,16350.0,Released,Approved,Reminder,7.793611111111111,1,Large,1.7492354740061162,Referral,Machakos
+2026-08-25,Other,20350.0,Refunded,Accepted,Reminder,,0,Large,1.7002457002457,Community,Nairobi
+2026-08-25,Writing,6850.0,Cancelled,Created,Reminder,,0,Medium,2.0583941605839415,Social,Machakos
+2026-08-25,Writing,1100.0,Refunded,Delivered,Reminder,,0,Small,7.000000000000001,Referral,Machakos
+2026-08-25,Video,4500.0,Released,Approved,Reminder,6.898055555555556,1,Medium,2.2666666666666666,Social,Mombasa
+2026-08-25,Writing,1800.0,Refunded,Accepted,No reminder,,0,Small,5.111111111111112,Referral,Kisumu
+2026-08-25,Design,1950.0,Released,Approved,No reminder,105.15138888888889,0,Small,3.3333333333333335,Partner,Mombasa
+2026-08-26,Writing,2650.0,Released,Approved,No reminder,30.094166666666666,1,Medium,2.7924528301886795,Social,Kisii
+2026-08-26,Software,4950.0,Released,Approved,Reminder,21.079722222222223,1,Medium,2.242424242424242,Community,Mombasa
+2026-08-26,Translation,14500.0,Cancelled,Created,No reminder,,0,Large,1.6689655172413793,Referral,Nairobi
+2026-08-26,Design,11950.0,Cancelled,Created,No reminder,,0,Large,1.891213389121339,Referral,Nairobi
+2026-08-26,Design,3750.0,Refunded,Accepted,No reminder,,0,Medium,2.373333333333333,Referral,Kisii
+2026-08-26,Writing,6700.0,Cancelled,Created,Reminder,,0,Medium,1.8805970149253732,Community,Nakuru
+2026-08-26,Design,4900.0,Released,Approved,Reminder,46.4575,1,Medium,2.2244897959183674,Referral,Nairobi
+2026-08-26,Translation,4300.0,Refunded,Delivered,No reminder,,0,Medium,2.302325581395349,Social,Mombasa
+2026-08-27,Design,7600.0,Refunded,Funded,No reminder,,0,Medium,1.881578947368421,Referral,Machakos
+2026-08-27,Other,500.0,Released,Approved,No reminder,175.41694444444445,0,Small,18.0,Referral,Nakuru
+2026-08-27,Writing,6050.0,Released,Approved,No reminder,139.7602777777778,0,Medium,2.1322314049586777,Referral,Nakuru
+2026-08-27,Marketing,2450.0,Refunded,Delivered,Reminder,,0,Medium,3.5510204081632657,Referral,Nairobi
+2026-08-27,Writing,2750.0,Released,Approved,No reminder,128.2175,0,Medium,2.909090909090909,Partner,Nairobi
+2026-08-27,Writing,36500.0,Released,Approved,Reminder,31.7425,1,Large,1.6328767123287673,Community,Nairobi
+2026-08-28,Translation,5800.0,Released,Approved,No reminder,198.205,0,Medium,1.810344827586207,Partner,Mombasa
+2026-08-28,Writing,1350.0,Cancelled,Created,Reminder,,0,Small,6.518518518518518,Partner,Eldoret
+2026-08-28,Video,21250.0,Released,Approved,No reminder,136.16055555555556,0,Large,1.6423529411764706,Partner,Mombasa
+2026-08-28,Translation,3350.0,Released,Approved,Reminder,23.023333333333333,1,Medium,2.8059701492537314,Referral,Nairobi
+2026-08-28,Translation,1650.0,Released,Approved,Reminder,200.76416666666665,0,Small,5.03030303030303,Referral,Nairobi
+2026-08-28,Marketing,1250.0,Cancelled,Created,No reminder,,0,Small,6.4,Referral,Kisumu
+2026-08-28,Software,11500.0,Cancelled,Created,No reminder,,0,Large,1.7304347826086957,Partner,Nairobi
+2026-08-28,Translation,2450.0,Released,Approved,Reminder,115.58027777777778,0,Medium,3.1020408163265305,Community,Nairobi
+2026-08-28,Writing,3000.0,Released,Approved,Reminder,14.625555555555556,1,Medium,2.5,Community,Nyeri
+2026-08-29,Writing,800.0,Released,Approved,No reminder,246.94,0,Small,11.0,Community,Nairobi
+2026-08-29,Software,800.0,Released,Approved,Reminder,39.05166666666667,1,Small,10.75,Search,Nairobi
+2026-08-29,Unknown,5000.0,Cancelled,Created,No reminder,,0,Medium,2.1,Partner,Nyeri
+2026-08-29,Video,4650.0,Refunded,Funded,No reminder,,0,Medium,2.086021505376344,Referral,Nakuru
+2026-08-29,Translation,50950.0,Released,Approved,Reminder,22.03388888888889,1,Large,1.536800785083415,Social,Machakos
+2026-08-29,Video,6800.0,Released,Approved,Reminder,,0,Medium,1.9411764705882355,Referral,Nairobi
+2026-08-29,Marketing,2300.0,Released,Approved,No reminder,35.81777777777778,1,Medium,3.739130434782609,Partner,Machakos
+2026-08-29,Writing,15950.0,Cancelled,Created,Reminder,,0,Large,1.6802507836990597,Search,Nairobi
+2026-08-29,Video,6250.0,Released,Approved,Reminder,8.640833333333333,1,Medium,2.128,Social,Kisumu
+2026-08-30,Design,9950.0,Released,Approved,No reminder,44.905833333333334,1,Medium,1.8994974874371862,Search,Nairobi
+2026-08-30,Marketing,5700.0,Refunded,Accepted,Reminder,,0,Medium,2.368421052631579,Partner,Eldoret
+2026-08-30,Video,2300.0,Refunded,Accepted,No reminder,,0,Medium,4.217391304347826,Partner,Nairobi
+2026-08-31,Writing,2100.0,Cancelled,Created,Reminder,,0,Medium,4.523809523809524,Community,Machakos
+2026-08-31,Unknown,2000.0,Cancelled,Created,Reminder,,0,Medium,3.6999999999999997,Social,Mombasa
+2026-08-31,Design,14850.0,Refunded,Delivered,Reminder,,0,Large,1.7643097643097645,Social,Nairobi
+2026-08-31,Software,2150.0,Released,Approved,Reminder,48.525,0,Medium,4.279069767441861,Partner,Mombasa
+2026-08-31,Design,7650.0,Released,Approved,Reminder,29.760833333333334,1,Medium,2.0522875816993467,Referral,Kisumu
+2026-09-01,Software,1950.0,Refunded,Accepted,No reminder,,0,Small,4.717948717948718,Referral,Nairobi
+2026-09-01,Video,2800.0,Released,Approved,Reminder,30.496944444444445,1,Medium,3.357142857142857,Social,Mombasa
+2026-09-01,Writing,3300.0,Released,Approved,Reminder,52.59,0,Medium,2.393939393939394,Referral,Nairobi
+2026-09-01,Writing,4050.0,Released,Approved,Reminder,48.028888888888886,0,Medium,2.3950617283950617,Search,Nairobi
+2026-09-01,Design,7250.0,Refunded,Delivered,No reminder,,0,Medium,1.9724137931034482,Community,Nakuru
+2026-09-01,Software,3500.0,Cancelled,Created,Reminder,,0,Medium,2.4,Social,Kisumu
+2026-09-01,Design,14300.0,Released,Approved,Reminder,12.370277777777778,1,Large,1.7622377622377623,Referral,Nakuru
+2026-09-01,Other,1800.0,Released,Approved,No reminder,43.846944444444446,1,Small,5.111111111111112,Referral,Nairobi
+2026-09-02,Translation,2500.0,Refunded,Funded,Reminder,,0,Medium,3.2800000000000002,Social,Kisumu
+2026-09-02,Marketing,4700.0,Released,Approved,Reminder,68.36972222222222,0,Medium,2.25531914893617,Community,Nairobi
+2026-09-02,Video,2050.0,Released,Approved,No reminder,20.35972222222222,1,Medium,4.146341463414634,Social,Mombasa
+2026-09-02,Software,1800.0,Cancelled,Created,No reminder,,0,Small,5.055555555555555,Referral,Kisumu
+2026-09-02,Writing,3350.0,Released,Approved,No reminder,170.5611111111111,0,Medium,2.5373134328358207,Community,Kisumu
+2026-09-02,Software,63500.0,Released,Approved,Reminder,53.96,0,Large,1.5307086614173229,Partner,Nairobi
+2026-09-02,Software,52600.0,Released,Approved,No reminder,125.49527777777777,0,Large,1.5798479087452473,Partner,Mombasa
+2026-09-02,Other,4800.0,Released,Approved,No reminder,32.305,1,Medium,2.3125,Partner,Nyeri
+2026-09-02,Translation,19400.0,Released,Approved,Reminder,18.121111111111112,1,Large,1.6391752577319587,Partner,Mombasa
+2026-09-03,Translation,20750.0,Released,Approved,Reminder,59.03472222222222,0,Large,1.6674698795180722,Referral,Kisumu
+2026-09-03,Software,4350.0,Released,Approved,Reminder,22.148888888888887,1,Medium,2.2298850574712645,Referral,Mombasa
+2026-09-03,Software,12100.0,Released,Approved,No reminder,72.22777777777777,0,Large,1.8264462809917354,Referral,Nakuru
+2026-09-03,Writing,18950.0,Refunded,Delivered,No reminder,,0,Large,1.6569920844327175,Community,Eldoret
+2026-09-03,Video,1950.0,Cancelled,Created,No reminder,,0,Small,4.358974358974359,Community,Machakos
+2026-09-03,Software,41050.0,Cancelled,Created,Reminder,,0,Large,1.6004872107186356,Referral,Kisii
+2026-09-03,Other,4750.0,Refunded,Funded,Reminder,,0,Medium,2.5052631578947366,Partner,Mombasa
+2026-09-03,Software,8000.0,Released,Approved,Reminder,81.4811111111111,0,Medium,1.875,Referral,Eldoret
+2026-09-03,Other,8300.0,Cancelled,Created,No reminder,,0,Medium,2.060240963855422,Community,Nairobi
+2026-09-03,Writing,4750.0,Released,Approved,No reminder,9.284444444444444,1,Medium,2.189473684210526,Search,Mombasa
+2026-09-03,Design,3100.0,Cancelled,Created,No reminder,,0,Medium,2.5806451612903225,Referral,Nairobi
+2026-09-04,Other,7150.0,Refunded,Accepted,Reminder,,0,Medium,2.027972027972028,Social,Kisii
+2026-09-04,Marketing,36150.0,Cancelled,Created,No reminder,,0,Large,1.5822959889349932,Referral,Mombasa
+2026-09-04,Marketing,11650.0,Refunded,Delivered,No reminder,,0,Large,1.6824034334763946,,
+2026-09-04,Design,7100.0,Released,Approved,Reminder,,0,Medium,2.0422535211267605,Partner,Nakuru
+2026-09-04,Translation,9450.0,Released,Approved,Reminder,27.951944444444443,1,Medium,1.7883597883597884,Community,Machakos
+2026-09-04,Other,1900.0,Refunded,Delivered,Reminder,,0,Small,4.473684210526316,Partner,Machakos
+2026-09-04,Other,44900.0,Cancelled,Created,No reminder,,0,Large,1.576837416481069,Community,Nairobi
+2026-09-04,Translation,49200.0,Released,Approved,No reminder,148.92583333333334,0,Large,1.5650406504065042,Community,Nairobi
+2026-09-04,Marketing,7700.0,Cancelled,Created,No reminder,,0,Medium,1.961038961038961,Community,Nakuru
+2026-09-05,Software,13800.0,Released,Approved,No reminder,62.965833333333336,0,Large,1.8695652173913044,Community,Nairobi
+2026-09-05,Writing,6600.0,Refunded,Delivered,No reminder,,0,Medium,1.7272727272727273,Social,Mombasa
+2026-09-05,Translation,66850.0,Cancelled,Created,No reminder,,0,Large,1.5407629020194464,Referral,Mombasa
+2026-09-05,Design,9800.0,Refunded,Accepted,No reminder,,0,Medium,1.969387755102041,Referral,Nairobi
+2026-09-05,Translation,29500.0,Released,Approved,No reminder,18.573611111111113,1,Large,1.6271186440677967,Referral,Nairobi
+2026-09-05,Other,2150.0,Cancelled,Created,No reminder,,0,Medium,4.232558139534884,Referral,Nairobi
+2026-09-05,Writing,4900.0,Refunded,Delivered,Reminder,,0,Medium,1.9183673469387756,Community,Nairobi
+2026-09-05,Video,1000.0,Released,Approved,No reminder,121.53416666666666,0,Small,8.6,Referral,Nairobi
+2026-09-05,Software,850.0,Refunded,Accepted,Reminder,,0,Small,9.647058823529411,Referral,Nairobi
+2026-09-06,Software,19950.0,Refunded,Delivered,Reminder,,0,Large,1.694235588972431,Referral,Mombasa
+2026-09-06,Software,14650.0,Cancelled,Created,Reminder,,0,Large,1.6860068259385665,Referral,Kisumu
+2026-09-06,Design,14800.0,Released,Approved,Reminder,105.82583333333334,0,Large,1.7297297297297298,Partner,Machakos
+2026-09-06,Design,28750.0,Released,Approved,Reminder,30.071666666666665,1,Large,1.6139130434782607,Referral,Eldoret
+2026-09-06,Other,5450.0,Released,Approved,Reminder,85.25277777777778,0,Medium,2.0183486238532113,Referral,Machakos
+2026-09-06,Design,4350.0,Refunded,Delivered,No reminder,,0,Medium,2.32183908045977,Referral,Nakuru
+2026-09-06,Other,1400.0,Refunded,Accepted,No reminder,,0,Small,6.0,Community,Nairobi
+2026-09-06,Writing,3150.0,Cancelled,Created,No reminder,,0,Medium,2.761904761904762,Partner,Nairobi
+2026-09-06,Marketing,4550.0,Released,Approved,Reminder,91.98222222222222,0,Medium,2.043956043956044,Referral,Kisii
+2026-09-06,Writing,5550.0,Cancelled,Created,No reminder,,0,Medium,2.2342342342342345,Partner,Mombasa
+2026-09-07,Marketing,34700.0,Refunded,Funded,Reminder,,0,Large,1.680115273775216,Community,Nairobi
+2026-09-07,Software,7200.0,Refunded,Delivered,Reminder,,0,Medium,1.9305555555555556,Referral,Nairobi
+2026-09-07,Other,3600.0,Refunded,Delivered,Reminder,,0,Medium,2.888888888888889,Search,Nairobi
+2026-09-07,Writing,5200.0,Released,Approved,No reminder,41.84583333333333,1,Medium,2.5384615384615383,Referral,Mombasa
+2026-09-07,Other,800.0,Released,Approved,No reminder,42.74944444444444,1,Small,10.75,Referral,Kisumu
+2026-09-07,Design,25500.0,Released,Approved,Reminder,58.594722222222224,0,Large,1.63921568627451,Social,Mombasa
+2026-09-07,Translation,4550.0,Released,Approved,No reminder,152.31277777777777,0,Medium,2.3296703296703294,Social,Unknown
+2026-09-08,Software,4500.0,Refunded,Accepted,Reminder,,0,Medium,2.577777777777778,Referral,Kisumu
+2026-09-08,Writing,12250.0,Refunded,Accepted,No reminder,,0,Large,1.8040816326530613,Referral,Machakos
+2026-09-08,Design,1500.0,Refunded,Funded,No reminder,,0,Small,5.466666666666667,Referral,Kisumu
+2026-09-08,Software,1100.0,Released,Approved,Reminder,29.363611111111112,1,Small,7.727272727272727,Referral,Nairobi
+2026-09-08,Translation,26950.0,Released,Approved,No reminder,126.385,0,Large,1.614100185528757,Referral,Mombasa
+2026-09-08,Writing,6250.0,Cancelled,Created,Reminder,,0,Medium,2.0,Referral,Kisii
+2026-09-08,Translation,3350.0,Cancelled,Created,No reminder,,0,Medium,2.626865671641791,Social,Mombasa
+2026-09-08,Marketing,8950.0,Cancelled,Created,No reminder,,0,Medium,1.9553072625698324,Referral,Eldoret
+2026-09-08,Translation,700.0,Released,Approved,Reminder,13.075,1,Small,11.857142857142858,Referral,Nairobi
+2026-09-08,Writing,13650.0,Refunded,Funded,Reminder,,0,Large,1.7582417582417582,Referral,Mombasa
+2026-09-08,Marketing,4850.0,Refunded,Accepted,No reminder,,0,Medium,2.1443298969072164,Referral,Nairobi
+2026-09-08,Writing,2850.0,Released,Approved,No reminder,67.92083333333333,0,Medium,2.8421052631578947,Referral,Kisumu
+2026-09-09,Design,5100.0,Released,Approved,No reminder,50.82861111111111,0,Medium,2.196078431372549,Referral,Nairobi
+2026-09-09,Writing,13550.0,Refunded,Accepted,Reminder,,0,Large,1.6531365313653137,Partner,Nairobi
+2026-09-09,Writing,500.0,Released,Approved,No reminder,40.334722222222226,1,Small,19.6,Referral,Nairobi
+2026-09-09,Writing,9500.0,Released,Approved,No reminder,40.160555555555554,1,Medium,1.9263157894736844,Referral,Nairobi
+2026-09-09,Writing,7450.0,Cancelled,Created,Reminder,,0,Medium,1.7583892617449663,Partner,Nairobi
+2026-09-09,Writing,9800.0,Released,Approved,Reminder,62.721111111111114,0,Medium,1.9591836734693877,Referral,Nyeri
+2026-09-09,Design,950.0,Released,Approved,No reminder,36.740833333333335,1,Small,9.894736842105264,Community,Eldoret
+2026-09-09,Translation,1500.0,Cancelled,Created,Reminder,,0,Small,4.6,Referral,Kisii
+2026-09-09,Writing,4000.0,Refunded,Accepted,Reminder,,0,Medium,2.225,Referral,Kisumu
+2026-09-09,Writing,8000.0,Released,Approved,Reminder,8.460277777777778,1,Medium,1.9,Referral,Mombasa
+2026-09-09,Design,1100.0,Cancelled,Created,Reminder,,0,Small,6.909090909090909,Community,Nyeri
+2026-09-09,Video,4600.0,Released,Approved,No reminder,38.844722222222224,1,Medium,2.239130434782609,Community,Nakuru
+2026-09-10,Translation,5750.0,Refunded,Accepted,Reminder,,0,Medium,2.0,Social,Mombasa
+2026-09-10,Design,3550.0,Refunded,Funded,No reminder,,0,Medium,2.563380281690141,Referral,Nyeri
+2026-09-10,Software,5900.0,Released,Approved,Reminder,33.90277777777778,1,Medium,2.152542372881356,Community,Nakuru
+2026-09-10,Other,3550.0,Released,Approved,No reminder,58.681666666666665,0,Medium,2.563380281690141,Community,Nairobi
+2026-09-10,Writing,1000.0,Refunded,Accepted,No reminder,,0,Small,8.799999999999999,Community,Nakuru
+2026-09-10,Design,600.0,Refunded,Funded,No reminder,,0,Small,14.166666666666666,Referral,Mombasa
+2026-09-10,Software,2150.0,Released,Approved,No reminder,31.230833333333333,1,Medium,4.651162790697675,Referral,Eldoret
+2026-09-10,Design,13800.0,Cancelled,Created,No reminder,,0,Large,1.7101449275362317,Social,Unknown
+2026-09-11,Video,1400.0,Released,Approved,Reminder,46.51916666666666,1,Small,4.785714285714286,Partner,Nairobi
+2026-09-11,Writing,11250.0,Released,Approved,Reminder,121.2675,0,Large,1.8488888888888888,Referral,Nakuru
+2026-09-11,Software,8850.0,Refunded,Delivered,No reminder,,0,Medium,1.8757062146892656,Partner,Mombasa
+2026-09-11,Video,1950.0,Cancelled,Created,No reminder,,0,Small,4.615384615384616,Referral,Kisumu
+2026-09-11,Marketing,22450.0,Released,Approved,No reminder,61.61805555555556,0,Large,1.6614699331848553,Referral,Nairobi
+2026-09-11,Marketing,8000.0,Released,Approved,Reminder,45.191944444444445,1,Medium,1.7999999999999998,Social,Mombasa
+2026-09-11,Design,9350.0,Released,Approved,Reminder,34.2,1,Medium,1.786096256684492,Search,Nairobi
+2026-09-11,Writing,6150.0,Cancelled,Created,No reminder,,0,Medium,2.2601626016260163,Referral,Mombasa
+2026-09-11,Translation,10000.0,Released,Approved,Reminder,32.48138888888889,1,Large,1.83,Community,Nyeri
+2026-09-11,Software,5450.0,Released,Approved,No reminder,,0,Medium,2.0183486238532113,Referral,Nairobi
+2026-09-11,Translation,12400.0,Released,Approved,Reminder,15.964722222222223,1,Large,1.7903225806451613,Referral,Eldoret
+2026-09-11,Software,13050.0,Refunded,Funded,Reminder,,0,Large,1.7318007662835249,Community,Eldoret
+2026-09-12,Video,2500.0,Released,Approved,Reminder,10.446944444444444,1,Medium,3.7199999999999998,Community,Nairobi
+2026-09-12,Design,6450.0,Released,Approved,Reminder,48.04833333333333,0,Medium,2.201550387596899,Referral,Nairobi
+2026-09-12,Software,8200.0,Refunded,Funded,Reminder,,0,Medium,2.0365853658536586,Referral,Nairobi
+2026-09-12,Design,3100.0,Released,Approved,Reminder,46.76,1,Medium,2.7096774193548385,Search,Nairobi
+2026-09-12,Writing,7000.0,Released,Approved,No reminder,33.43638888888889,1,Medium,1.9857142857142858,Partner,Nairobi
+2026-09-12,Translation,3850.0,Cancelled,Created,No reminder,,0,Medium,1.9220779220779223,Referral,Kisumu
+2026-09-12,Video,18200.0,Refunded,Delivered,Reminder,,0,Large,1.7857142857142856,Search,Nairobi
+2026-09-13,Video,18350.0,Released,Approved,No reminder,130.97916666666666,0,Large,1.673024523160763,Referral,Kisumu
+2026-09-13,Design,3250.0,Released,Approved,Reminder,61.724444444444444,0,Medium,2.4,Community,Kisumu
+2026-09-13,Writing,16250.0,Cancelled,Created,No reminder,,0,Large,1.7723076923076926,Search,Nyeri
+2026-09-13,Writing,12800.0,Released,Approved,Reminder,6.536111111111111,1,Large,1.828125,Search,Nairobi
+2026-09-13,Software,1550.0,Released,Approved,No reminder,107.22638888888889,0,Small,5.161290322580645,Social,Mombasa
+2026-09-13,Software,1250.0,Refunded,Funded,No reminder,,0,Small,6.800000000000001,Referral,Nairobi
+2026-09-13,Software,2100.0,Released,Approved,Reminder,25.34638888888889,1,Medium,4.190476190476191,Search,Mombasa
+2026-09-13,Marketing,1000.0,Cancelled,Created,No reminder,,0,Small,9.700000000000001,Referral,Machakos
+2026-09-13,Writing,2650.0,Released,Approved,Reminder,44.696666666666665,1,Medium,3.3207547169811322,Referral,Mombasa
+2026-09-13,Video,7100.0,Refunded,Accepted,Reminder,,0,Medium,1.8732394366197183,Referral,Kisii
+2026-09-13,Software,7750.0,Released,Approved,Reminder,8.390833333333333,1,Medium,1.8580645161290321,Referral,Nairobi
+2026-09-13,Software,5700.0,Released,Approved,Reminder,30.634166666666665,1,Medium,1.9122807017543861,Social,Mombasa
+2026-09-13,Writing,30900.0,Released,Approved,No reminder,68.44166666666666,0,Large,1.6181229773462782,Partner,Nyeri
+2026-09-13,Design,50000.0,Released,Approved,No reminder,19.98777777777778,1,Large,0.178,Community,Nakuru
+2026-09-14,Other,4600.0,Cancelled,Created,No reminder,,0,Medium,2.3260869565217392,Referral,Mombasa
+2026-09-14,Software,1000.0,Refunded,Funded,No reminder,,0,Small,9.5,Partner,Nairobi
+2026-09-14,Video,4200.0,Released,Approved,No reminder,32.6375,1,Medium,2.1904761904761907,Referral,Kisumu
+2026-09-14,Translation,5500.0,Released,Approved,No reminder,109.9675,0,Medium,2.2545454545454544,Community,Mombasa
+2026-09-14,Software,5800.0,Released,Approved,Reminder,102.31805555555556,0,Medium,2.0689655172413794,Community,Kisii
+2026-09-14,Design,9400.0,Cancelled,Created,No reminder,,0,Medium,1.9148936170212765,Partner,Nairobi
+2026-09-14,Software,28000.0,Released,Approved,No reminder,43.85194444444444,1,Large,1.5857142857142859,Referral,Nairobi
+2026-09-14,Writing,1500.0,Released,Approved,Reminder,13.74611111111111,1,Small,4.733333333333333,Search,Mombasa
+2026-09-14,Software,9300.0,Released,Approved,No reminder,92.76944444444445,0,Medium,1.870967741935484,Referral,Eldoret
+2026-09-14,Marketing,5400.0,Refunded,Accepted,No reminder,,0,Medium,2.185185185185185,Community,Nairobi
+2026-09-15,Software,19550.0,Released,Approved,No reminder,53.48777777777778,0,Large,1.7033248081841434,Community,Nakuru
+2026-09-15,Marketing,3300.0,Refunded,Funded,No reminder,,0,Medium,2.272727272727273,Referral,Nairobi
+2026-09-15,Video,1250.0,Released,Approved,No reminder,62.99111111111111,0,Small,7.04,Partner,Nairobi
+2026-09-15,Marketing,3550.0,Refunded,Funded,Reminder,,0,Medium,2.647887323943662,Referral,Nairobi
+2026-09-15,Software,11300.0,Refunded,Delivered,No reminder,,0,Large,1.8053097345132743,Referral,Nairobi
+2026-09-15,Writing,1100.0,Released,Approved,No reminder,79.3275,0,Small,7.090909090909091,Referral,Nairobi
+2026-09-15,Other,6600.0,Cancelled,Created,No reminder,,0,Medium,2.166666666666667,Partner,Machakos
+2026-09-15,Marketing,2750.0,Released,Approved,No reminder,51.18222222222222,0,Medium,3.563636363636364,Referral,Nairobi
+2026-09-15,Marketing,19800.0,Cancelled,Created,No reminder,,0,Large,1.6565656565656566,Community,Nairobi
+2026-09-15,Other,15400.0,Released,Approved,No reminder,125.53444444444445,0,Large,1.7077922077922076,Search,Nairobi
+2026-09-15,Video,7850.0,Cancelled,Created,No reminder,,0,Medium,1.9617834394904456,Referral,Nairobi
+2026-09-16,Design,1200.0,Refunded,Accepted,No reminder,,0,Small,7.666666666666666,Search,Mombasa
+2026-09-16,Translation,5700.0,Released,Approved,No reminder,64.78027777777778,0,Medium,1.9824561403508771,Referral,Kisumu
+2026-09-16,Writing,500.0,Released,Approved,No reminder,161.16083333333333,0,Small,15.6,Search,Mombasa
+2026-09-16,Writing,4950.0,Cancelled,Created,No reminder,,0,Medium,2.1414141414141414,Community,Nairobi
+2026-09-16,Software,4050.0,Released,Approved,No reminder,139.53472222222223,0,Medium,2.3950617283950617,Community,Eldoret
+2026-09-16,Software,2350.0,Released,Approved,No reminder,126.905,0,Medium,3.361702127659574,Referral,Nairobi
+2026-09-16,Design,3200.0,Released,Approved,Reminder,73.16805555555555,0,Medium,2.8125,Community,Nakuru
+2026-09-16,Writing,9550.0,Cancelled,Created,Reminder,,0,Medium,1.7277486910994764,Community,Nairobi
+2026-09-16,Marketing,2500.0,Released,Approved,Reminder,37.155833333333334,1,Medium,4.32,Referral,Nairobi
+2026-09-16,Translation,850.0,Released,Approved,No reminder,146.11055555555555,0,Small,9.411764705882353,Community,Nairobi
+2026-09-16,Design,9250.0,Released,Approved,No reminder,141.96666666666667,0,Medium,1.891891891891892,Referral,Nairobi
+2026-09-17,Video,500.0,Released,Approved,Reminder,66.0525,0,Small,17.599999999999998,Referral,Nairobi
+2026-09-17,Video,4500.0,Refunded,Delivered,No reminder,,0,Medium,2.155555555555556,Partner,Nakuru
+2026-09-17,Other,7200.0,Refunded,Accepted,Reminder,,0,Medium,1.9444444444444444,Community,Nairobi
+2026-09-17,Marketing,1800.0,Released,Approved,Reminder,31.951944444444443,1,Small,4.277777777777778,Partner,Eldoret
+2026-09-17,Other,2650.0,Released,Approved,Reminder,264.9947222222222,0,Medium,2.9811320754716983,Partner,Mombasa
+2026-09-17,Software,89800.0,Released,Approved,Reminder,107.53277777777778,0,Large,1.5389755011135857,Referral,Nairobi
+2026-09-17,Software,2750.0,Refunded,Funded,Reminder,,0,Medium,3.3090909090909086,Partner,Nairobi
+2026-09-17,Video,17700.0,Released,Approved,Reminder,35.63583333333333,1,Large,1.7401129943502827,Search,Nairobi
+2026-09-17,Design,4600.0,Cancelled,Created,No reminder,,0,Medium,2.391304347826087,Community,Nairobi
+2026-09-17,Software,2650.0,Cancelled,Created,Reminder,,0,Medium,3.1320754716981134,Partner,Nakuru
+2026-09-17,Design,6500.0,Released,Approved,No reminder,82.22722222222222,0,Medium,2.1846153846153844,Partner,Nairobi
+2026-09-17,Other,8050.0,Refunded,Delivered,No reminder,,0,Medium,1.9627329192546585,Community,Nairobi
+2026-09-18,Design,7950.0,Released,Approved,No reminder,45.61666666666667,1,Medium,2.138364779874214,Community,Machakos
+2026-09-18,Software,6100.0,Released,Approved,No reminder,107.89583333333333,0,Medium,2.0655737704918034,Search,Nairobi
+2026-09-18,Writing,7800.0,Cancelled,Created,No reminder,,0,Medium,2.1794871794871793,Partner,Nakuru
+2026-09-18,Marketing,7850.0,Released,Approved,Reminder,5.533333333333333,1,Medium,2.0764331210191083,Referral,Nairobi
+2026-09-18,Design,10000.0,Refunded,Accepted,Reminder,,0,Large,1.87,Referral,Nairobi
+2026-09-18,Design,5900.0,Cancelled,Created,No reminder,,0,Medium,2.0,Referral,Nairobi
+2026-09-18,Marketing,15450.0,Cancelled,Created,Reminder,,0,Large,1.7346278317152102,Community,Nairobi
+2026-09-19,Other,6500.0,Released,Approved,Reminder,43.04361111111111,1,Medium,2.169230769230769,Referral,Nakuru
+2026-09-19,Design,29050.0,Released,Approved,No reminder,36.04694444444444,1,Large,1.5903614457831325,Referral,Nairobi
+2026-09-19,Software,1950.0,Cancelled,Created,No reminder,,0,Small,3.743589743589744,Partner,Mombasa
+2026-09-19,Other,950.0,Cancelled,Created,No reminder,,0,Small,9.789473684210526,Referral,Kisumu
+2026-09-19,Translation,9450.0,Refunded,Funded,No reminder,,0,Medium,1.7354497354497356,Community,Machakos
+2026-09-19,Design,2550.0,Refunded,Delivered,No reminder,,0,Medium,3.215686274509804,Referral,Nakuru
+2026-09-19,Marketing,1700.0,Cancelled,Created,No reminder,,0,Small,4.0588235294117645,Community,Nakuru
+2026-09-19,Writing,32350.0,Refunded,Accepted,No reminder,,0,Large,1.6136012364760433,Referral,Nairobi
+2026-09-19,Design,10550.0,Released,Approved,Reminder,62.08027777777778,0,Large,1.9052132701421802,Referral,Nairobi
+2026-09-19,Design,17450.0,Cancelled,Created,No reminder,,0,Large,1.6561604584527219,Search,Machakos
+2026-09-19,Translation,1200.0,Released,Approved,No reminder,82.9225,0,Small,7.249999999999999,Referral,Kisii
+2026-09-20,Writing,2600.0,Released,Approved,Reminder,160.42833333333334,0,Medium,3.5769230769230766,Partner,Machakos
+2026-09-20,Marketing,12150.0,Released,Approved,No reminder,120.83555555555556,0,Large,1.786008230452675,Search,Nakuru
+2026-09-20,Design,17600.0,Released,Approved,No reminder,154.28583333333333,0,Large,1.7045454545454544,Referral,Nairobi
+2026-09-20,Design,4550.0,Released,Approved,No reminder,27.599722222222223,1,Medium,2.10989010989011,Partner,Eldoret
+2026-09-20,Software,3750.0,Released,Approved,Reminder,13.851666666666667,1,Medium,2.56,Referral,Nakuru
+2026-09-20,Video,3150.0,Released,Approved,No reminder,64.57527777777777,0,Medium,2.9523809523809526,Referral,Nairobi
+2026-09-20,Translation,1000.0,Refunded,Funded,No reminder,,0,Small,7.8,Partner,Nyeri
+2026-09-20,Translation,17550.0,Refunded,Accepted,No reminder,,0,Large,1.7435897435897436,Search,Nairobi
+2026-09-20,Translation,3650.0,Released,Approved,Reminder,31.887777777777778,1,Medium,2.4657534246575343,Referral,Nairobi
+2026-09-20,Writing,7800.0,Cancelled,Created,Reminder,,0,Medium,1.8205128205128203,Referral,Nairobi
+2026-09-20,Other,900.0,Cancelled,Created,Reminder,,0,Small,9.88888888888889,Referral,Kisumu
+2026-09-20,Other,850.0,Cancelled,Created,Reminder,,0,Small,11.647058823529411,Social,Mombasa
+2026-09-20,Other,2900.0,Cancelled,Created,No reminder,,0,Medium,2.4827586206896552,Partner,Eldoret
+2026-09-20,Video,2250.0,Released,Approved,Reminder,27.7825,1,Medium,4.0,Referral,Mombasa
+2026-09-21,Video,500.0,Released,Approved,No reminder,31.51,1,Small,18.4,Referral,Nairobi
+2026-09-21,Marketing,6750.0,Refunded,Accepted,No reminder,,0,Medium,1.9851851851851854,Partner,Kisii
+2026-09-21,Video,2050.0,Released,Approved,No reminder,204.82555555555555,0,Medium,4.048780487804878,Partner,Machakos
+2026-09-21,Writing,3100.0,Refunded,Delivered,Reminder,,0,Medium,2.5806451612903225,Referral,Nyeri
+2026-09-21,Software,700.0,Refunded,Accepted,Reminder,,0,Small,10.428571428571429,Referral,Kisumu
+2026-09-21,Other,1050.0,Released,Approved,Reminder,16.72861111111111,1,Small,10.0,Partner,Kisii
+2026-09-21,Translation,6150.0,Refunded,Funded,No reminder,,0,Medium,2.2764227642276422,Partner,Nakuru
+2026-09-21,Writing,3350.0,Refunded,Accepted,No reminder,,0,Medium,2.626865671641791,Partner,Nakuru
+2026-09-21,Design,4450.0,Released,Approved,Reminder,28.158333333333335,1,Medium,2.134831460674157,Community,Nairobi
+2026-09-21,Design,900.0,Cancelled,Created,Reminder,,0,Small,10.0,Referral,Nakuru
+2026-09-21,Design,2450.0,Cancelled,Created,Reminder,,0,Medium,3.7959183673469385,Referral,Nyeri
+2026-09-21,Translation,9200.0,Released,Approved,Reminder,6.064722222222223,1,Medium,1.7065217391304348,Partner,Mombasa
+2026-09-21,Writing,6850.0,Released,Approved,Reminder,27.51222222222222,1,Medium,2.1313868613138687,Community,Mombasa
+2026-09-21,Software,600.0,Released,Approved,Reminder,19.211111111111112,1,Small,12.333333333333334,Search,Machakos
+2026-09-21,Writing,1850.0,Cancelled,Created,Reminder,,0,Small,4.702702702702703,Community,Kisumu
+2026-09-21,Writing,1700.0,Refunded,Delivered,No reminder,,0,Small,5.588235294117648,Referral,Kisumu
+2026-09-22,Marketing,16900.0,Cancelled,Created,Reminder,,0,Large,1.6745562130177514,Partner,Eldoret
+2026-09-22,Design,12150.0,Released,Approved,Reminder,64.00916666666667,0,Large,1.7613168724279835,Community,Nairobi
+2026-09-22,Writing,1000.0,Released,Approved,No reminder,29.2225,1,Small,8.200000000000001,Community,Nairobi
+2026-09-22,Marketing,7750.0,Cancelled,Created,Reminder,,0,Medium,2.038709677419355,Referral,Nairobi
+2026-09-22,Design,800.0,Refunded,Accepted,No reminder,,0,Small,10.375,Partner,Mombasa
+2026-09-22,Software,25800.0,Cancelled,Created,Reminder,,0,Large,1.6046511627906976,Community,Machakos
+2026-09-22,Writing,25600.0,Refunded,Delivered,Reminder,,0,Large,1.640625,Referral,Nakuru
+2026-09-22,Design,4300.0,Released,Approved,Reminder,53.909444444444446,0,Medium,2.3488372093023258,Referral,Nairobi
+2026-09-22,Translation,3000.0,Released,Approved,Reminder,37.59,1,Medium,3.2,Referral,Kisii
+2026-09-22,Other,13150.0,Released,Approved,Reminder,48.13361111111111,0,Large,1.6730038022813687,Community,Nairobi
+2026-09-22,Software,,Cancelled,Created,No reminder,,0,Unknown,,Community,Nairobi
+2026-09-22,Translation,6800.0,Released,Approved,No reminder,,0,Medium,1.9852941176470587,Partner,Nairobi
+2026-09-23,Design,12500.0,Cancelled,Created,Reminder,,0,Large,1.8319999999999999,Community,Nyeri
+2026-09-23,Design,10800.0,Released,Approved,Reminder,20.604444444444443,1,Large,1.8518518518518516,Referral,Nakuru
+2026-09-23,Design,1400.0,Released,Approved,Reminder,23.405555555555555,1,Small,5.142857142857142,Community,Nakuru
+2026-09-23,Marketing,9700.0,Released,Approved,Reminder,57.41583333333333,0,Medium,1.7422680412371134,Referral,Nairobi
+2026-09-23,Translation,1000.0,Released,Approved,No reminder,46.4925,1,Small,8.3,Partner,Nyeri
+2026-09-23,Software,2700.0,Refunded,Delivered,No reminder,,0,Medium,2.5925925925925926,Social,Kisii
+2026-09-23,Writing,5500.0,Released,Approved,No reminder,65.78277777777778,0,Medium,1.7636363636363637,Partner,Machakos
+2026-09-23,Writing,6500.0,Cancelled,Created,No reminder,,0,Medium,2.0923076923076924,Referral,Nairobi
+2026-09-23,Marketing,4800.0,Released,Approved,Reminder,87.29638888888888,0,Medium,1.9791666666666665,Community,Nairobi
+2026-09-23,Translation,3350.0,Released,Approved,Reminder,89.81972222222223,0,Medium,2.626865671641791,Community,Nairobi
+2026-09-23,Writing,29100.0,Cancelled,Created,Reminder,,0,Large,1.632302405498282,Referral,Mombasa
+2026-09-24,Writing,,Refunded,Delivered,No reminder,,0,Unknown,,Partner,Nairobi
+2026-09-24,Software,5950.0,Released,Approved,Reminder,16.295833333333334,1,Medium,1.9495798319327733,Community,Nairobi
+2026-09-24,Design,4800.0,Refunded,Accepted,No reminder,,0,Medium,1.9583333333333335,Referral,Mombasa
+2026-09-24,Writing,12700.0,Cancelled,Created,No reminder,,0,Large,1.7874015748031495,Search,Nairobi
+2026-09-24,Design,3950.0,Released,Approved,Reminder,55.66583333333333,0,Medium,2.3544303797468356,Referral,Nakuru
+2026-09-24,Writing,8750.0,Released,Approved,No reminder,68.05194444444444,0,Medium,1.92,Community,Eldoret
+2026-09-24,Design,52050.0,Refunded,Delivered,No reminder,,0,Large,1.5946205571565804,Community,Kisumu
+2026-09-24,Video,3300.0,Released,Approved,Reminder,32.92944444444444,1,Medium,2.484848484848485,Referral,Nyeri
+2026-09-24,Other,1900.0,Released,Approved,Reminder,3.5630555555555556,1,Small,4.421052631578947,Community,Nakuru
+2026-09-24,Writing,142650.0,Released,Approved,No reminder,91.65277777777777,0,Large,1.5289169295478444,Search,Mombasa
+2026-09-24,Marketing,5750.0,Released,Approved,No reminder,33.57416666666666,1,Medium,2.226086956521739,Referral,Nairobi
+2026-09-24,Software,7400.0,Released,Approved,Reminder,34.25944444444445,1,Medium,2.081081081081081,Social,Mombasa
+2026-09-24,Writing,5300.0,Cancelled,Created,No reminder,,0,Medium,2.4716981132075473,Community,Kisii
+2026-09-24,Design,10100.0,Released,Approved,Reminder,12.150833333333333,1,Large,1.8019801980198018,Referral,Kisumu
+2026-09-24,Design,51600.0,Released,Approved,No reminder,24.95916666666667,1,Large,1.5581395348837208,Partner,Eldoret
+2026-09-24,Marketing,15700.0,Released,Approved,Reminder,13.285833333333333,1,Large,1.7452229299363058,Referral,Machakos
+2026-09-24,Writing,29650.0,Released,Approved,Reminder,14.008333333333333,1,Large,1.6020236087689714,Partner,Nairobi
+2026-09-25,Writing,2150.0,Released,Approved,No reminder,99.61222222222223,0,Medium,3.9069767441860463,Social,Nairobi
+2026-09-25,Writing,650.0,Released,Approved,Reminder,81.075,0,Small,12.769230769230768,Referral,Kisumu
+2026-09-25,Marketing,2200.0,Released,Approved,Reminder,17.42361111111111,1,Medium,4.2727272727272725,Referral,Mombasa
+2026-09-25,Marketing,3100.0,Refunded,Funded,No reminder,,0,Medium,2.4193548387096775,Referral,Nakuru
+2026-09-25,Design,20600.0,Released,Approved,Reminder,27.712222222222223,1,Large,1.6213592233009708,Social,Nairobi
+2026-09-25,Marketing,34650.0,Refunded,Funded,Reminder,,0,Large,1.645021645021645,Referral,Kisii
+2026-09-25,Writing,8150.0,Released,Approved,Reminder,9.318888888888889,1,Medium,1.8282208588957054,Partner,Mombasa
+2026-09-25,Writing,4150.0,Released,Approved,No reminder,39.86361111111111,1,Medium,2.506024096385542,Referral,Nairobi
+2026-09-25,Other,1200.0,Released,Approved,Reminder,53.06638888888889,0,Small,6.416666666666666,Search,Nairobi
+2026-09-25,Translation,8950.0,Refunded,Funded,No reminder,,0,Medium,2.0558659217877095,Social,Nairobi
+2026-09-25,Software,4700.0,Released,Approved,Reminder,124.64861111111111,0,Medium,2.1914893617021276,Search,Mombasa
+2026-09-25,Software,18550.0,Released,Approved,Reminder,84.1975,0,Large,1.7304582210242585,Referral,Nakuru
+2026-09-26,Software,4400.0,Refunded,Accepted,No reminder,,0,Medium,1.840909090909091,Referral,Nakuru
+2026-09-26,Video,29400.0,Cancelled,Created,Reminder,,0,Large,1.683673469387755,Partner,Mombasa
+2026-09-26,Writing,13950.0,Released,Approved,Reminder,104.93777777777778,0,Large,1.7706093189964158,Community,Mombasa
+2026-09-26,Design,29100.0,Released,Approved,No reminder,20.213055555555556,1,Large,1.5704467353951888,Referral,Kisumu
+2026-09-26,Marketing,5250.0,Refunded,Accepted,Reminder,,0,Medium,2.1142857142857143,Partner,Nakuru
+2026-09-26,Writing,9900.0,Cancelled,Created,Reminder,,0,Medium,1.8282828282828283,Partner,Kisii
+2026-09-26,Translation,9250.0,Refunded,Accepted,No reminder,,0,Medium,1.9459459459459458,Search,Nyeri
+2026-09-26,Design,7950.0,Released,Approved,No reminder,153.83805555555554,0,Medium,1.9245283018867922,Community,Kisii
+2026-09-26,Other,1100.0,Released,Approved,Reminder,57.498333333333335,0,Small,6.8181818181818175,Referral,Nakuru
+2026-09-26,Marketing,5050.0,Released,Approved,Reminder,93.89333333333333,0,Medium,2.0792079207920793,Community,Nairobi
+2026-09-27,Software,3350.0,Cancelled,Created,No reminder,,0,Medium,1.9402985074626864,Referral,Kisumu
+2026-09-27,Design,5150.0,Released,Approved,No reminder,40.91722222222222,1,Medium,2.233009708737864,Community,Mombasa
+2026-09-27,Software,6150.0,Refunded,Delivered,No reminder,,0,Medium,2.2113821138211383,Community,Nairobi
+2026-09-27,Software,13050.0,Cancelled,Created,No reminder,,0,Large,1.885057471264368,Partner,Nairobi
+2026-09-27,Software,2600.0,Released,Approved,No reminder,,0,Medium,3.7307692307692304,Partner,Nairobi
+2026-09-27,Writing,19800.0,Released,Approved,No reminder,86.02305555555556,0,Large,1.6818181818181819,Community,Kisii
+2026-09-27,Design,38550.0,Refunded,Funded,Reminder,,0,Large,1.5797665369649807,Community,Nairobi
+2026-09-28,Design,500.0,Released,Approved,Reminder,8.992222222222223,1,Small,17.0,Referral,Nyeri
+2026-09-28,Software,20650.0,Released,Approved,No reminder,10.571666666666667,1,Large,1.6319612590799033,Partner,Mombasa
+2026-09-28,Design,12750.0,Cancelled,Created,No reminder,,0,Large,1.7490196078431373,Partner,Eldoret
+2026-09-28,Other,500.0,Released,Approved,Reminder,4.921111111111111,1,Small,17.8,Referral,Kisumu
+2026-09-28,Marketing,2500.0,Cancelled,Created,No reminder,,0,Medium,3.64,Partner,Machakos
+2026-09-28,Writing,8700.0,Refunded,Delivered,No reminder,,0,Medium,1.9310344827586208,Search,Nyeri
+2026-09-28,Translation,4250.0,Refunded,Funded,No reminder,,0,Medium,2.8941176470588235,Community,Nairobi
+2026-09-28,Marketing,8000.0,Released,Approved,No reminder,73.38083333333333,0,Medium,1.8624999999999998,Search,Machakos
+2026-09-28,Translation,2300.0,Refunded,Delivered,No reminder,,0,Medium,4.043478260869565,Partner,Nairobi
+2026-09-28,Unknown,5150.0,Refunded,Funded,Reminder,,0,Medium,2.1941747572815538,Social,Nairobi
+2026-09-29,Writing,2900.0,Cancelled,Created,Reminder,,0,Medium,2.8275862068965516,Community,Nairobi
+2026-09-29,Video,25100.0,Released,Approved,Reminder,17.8025,1,Large,1.605577689243028,Search,Nairobi
+2026-09-29,Design,2600.0,Cancelled,Created,Reminder,,0,Medium,3.346153846153846,Referral,Kisumu
+2026-09-29,Writing,1600.0,Released,Approved,No reminder,62.31611111111111,0,Small,4.625,Referral,Nairobi
+2026-09-29,Unknown,650.0,Released,Approved,Reminder,79.4888888888889,0,Small,11.076923076923077,Referral,Nakuru
+2026-09-29,Software,5850.0,Released,Approved,No reminder,70.34805555555556,0,Medium,2.1538461538461537,Partner,Kisii
+2026-09-29,Unknown,18100.0,Released,Approved,Reminder,22.413055555555555,1,Large,1.6850828729281768,Referral,Nairobi
+2026-09-29,Design,650.0,Cancelled,Created,No reminder,,0,Small,13.692307692307693,Referral,Nairobi
+2026-09-29,Translation,2050.0,Refunded,Funded,Reminder,,0,Medium,4.780487804878049,Partner,Nakuru
+2026-09-29,Video,7800.0,Released,Approved,No reminder,81.68166666666667,0,Medium,1.8205128205128203,Search,Kisii
+2026-09-29,Writing,3900.0,Released,Approved,No reminder,64.27333333333333,0,Medium,2.0256410256410255,Search,Kisii
+2026-09-29,Design,1450.0,Released,Approved,Reminder,41.87027777777778,1,Small,5.586206896551724,Referral,Nairobi
+2026-09-29,Writing,9800.0,Refunded,Delivered,Reminder,,0,Medium,1.826530612244898,Community,Machakos
+2026-09-29,Design,6800.0,Released,Approved,No reminder,8.586388888888889,1,Medium,2.0294117647058822,Community,Mombasa
+2026-09-29,Software,3300.0,Cancelled,Created,Reminder,,0,Medium,2.6060606060606064,Referral,Mombasa
+2026-09-29,Writing,7850.0,Released,Approved,No reminder,42.64694444444444,1,Medium,2.038216560509554,Community,Nairobi
+2026-09-29,Marketing,2350.0,Released,Approved,No reminder,60.71055555555556,0,Medium,3.361702127659574,Referral,Nairobi
+2026-09-29,Design,7550.0,Released,Approved,Reminder,13.75,1,Medium,1.8543046357615895,Referral,Kisii
+2026-09-30,Marketing,2850.0,Released,Approved,No reminder,23.155555555555555,1,Medium,2.8771929824561404,Partner,Nyeri
+2026-09-30,Translation,4650.0,Released,Approved,Reminder,79.63722222222222,0,Medium,2.3655913978494625,Referral,Nairobi
+2026-09-30,Translation,4400.0,Released,Approved,No reminder,42.61333333333334,1,Medium,2.159090909090909,Search,Nyeri
+2026-09-30,Marketing,4250.0,Released,Approved,Reminder,45.165277777777774,1,Medium,2.164705882352941,Community,Mombasa
+2026-09-30,Other,2050.0,Released,Approved,No reminder,113.21527777777777,0,Medium,3.951219512195122,Referral,Kisumu
+2026-09-30,Unknown,1700.0,Cancelled,Created,No reminder,,0,Small,4.823529411764706,Search,Machakos
+2026-09-30,Other,7700.0,Refunded,Accepted,Reminder,,0,Medium,1.9220779220779223,Community,Nakuru
+2026-09-30,Software,500.0,Released,Approved,Reminder,38.01833333333333,1,Small,17.4,Partner,Eldoret
+2026-09-30,Writing,4450.0,Refunded,Accepted,No reminder,,0,Medium,2.314606741573034,Search,Mombasa
+2026-09-30,Writing,2200.0,Released,Approved,No reminder,84.82972222222222,0,Medium,3.1818181818181817,Referral,Nakuru
+2026-09-30,Writing,2750.0,Released,Approved,No reminder,44.547222222222224,1,Medium,2.9454545454545453,Social,Nairobi
+2026-09-30,Marketing,4700.0,Released,Approved,Reminder,30.482222222222223,1,Medium,2.276595744680851,Community,Nyeri
+2026-09-30,Other,2900.0,Cancelled,Created,No reminder,,0,Medium,3.517241379310345,Referral,Eldoret
+2026-10-01,Software,1400.0,Cancelled,Created,Reminder,,0,Small,6.0,Search,Mombasa
+2026-10-01,Software,9700.0,Released,Approved,No reminder,129.45444444444445,0,Medium,1.824742268041237,Social,Nairobi
+2026-10-01,Software,9050.0,Released,Approved,No reminder,32.355,1,Medium,1.889502762430939,Referral,Nairobi
+2026-10-01,Translation,600.0,Refunded,Delivered,No reminder,,0,Small,14.833333333333334,Referral,Mombasa
+2026-10-01,Translation,2450.0,Refunded,Funded,Reminder,,0,Medium,3.63265306122449,Referral,Mombasa
+2026-10-01,Writing,2950.0,Cancelled,Created,No reminder,,0,Medium,2.6440677966101696,Referral,Nairobi
+2026-10-01,Writing,28550.0,Refunded,Funded,No reminder,,0,Large,1.6217162872154116,Referral,Nairobi
+2026-10-01,Writing,1800.0,Cancelled,Created,No reminder,,0,Small,4.388888888888888,Partner,Nairobi
+2026-10-02,Writing,6300.0,Cancelled,Created,Reminder,,0,Medium,1.9523809523809523,Community,Nakuru
+2026-10-02,Marketing,16100.0,Released,Approved,No reminder,40.304722222222225,1,Large,1.7577639751552794,Social,Nairobi
+2026-10-02,Video,2500.0,Released,Approved,Reminder,12.2625,1,Medium,3.5999999999999996,Referral,Kisumu
+2026-10-02,Writing,5600.0,Released,Approved,No reminder,75.76305555555555,0,Medium,2.4642857142857144,Community,Nairobi
+2026-10-02,Design,3200.0,Released,Approved,No reminder,129.76361111111112,0,Medium,2.84375,Partner,Nairobi
+2026-10-02,Marketing,18650.0,Released,Approved,Reminder,69.04222222222222,0,Large,1.6943699731903485,Community,Kisii
+2026-10-02,Translation,11800.0,Released,Approved,Reminder,45.416111111111114,1,Large,1.7203389830508473,Community,Nakuru
+2026-10-02,Writing,4850.0,Released,Approved,Reminder,86.36916666666667,0,Medium,2.350515463917526,Partner,Mombasa
+2026-10-02,Design,5600.0,Released,Approved,Reminder,11.279166666666667,1,Medium,2.3214285714285716,Referral,Nairobi
+2026-10-02,Design,50950.0,Released,Approved,No reminder,30.223055555555554,1,Large,1.5701668302257115,Partner,Nairobi
+2026-10-03,Software,1200.0,Released,Approved,Reminder,25.085,1,Small,7.416666666666667,Referral,Nairobi
+2026-10-03,Software,8500.0,Released,Approved,Reminder,28.546666666666667,1,Medium,1.7764705882352942,Referral,Kisumu
+2026-10-03,Software,8300.0,Released,Approved,Reminder,24.989166666666666,1,Medium,1.855421686746988,Social,Mombasa
+2026-10-03,Translation,23550.0,Cancelled,Created,No reminder,,0,Large,1.6687898089171975,Community,Kisumu
+2026-10-03,Marketing,9500.0,Released,Approved,Reminder,11.606111111111112,1,Medium,1.905263157894737,Partner,Kisii
+2026-10-03,Writing,5050.0,Released,Approved,Reminder,14.738333333333333,1,Medium,2.118811881188119,Referral,Nairobi
+2026-10-03,Writing,17400.0,Released,Approved,Reminder,22.35611111111111,1,Large,1.7011494252873565,Referral,Nakuru
+2026-10-03,Translation,1200.0,Cancelled,Created,Reminder,,0,Small,7.833333333333334,Community,Nairobi
+2026-10-04,Writing,2200.0,Cancelled,Created,Reminder,,0,Medium,4.090909090909091,Community,Nairobi
+2026-10-04,Software,15950.0,Refunded,Accepted,Reminder,,0,Large,1.6865203761755487,Referral,Kisumu
+2026-10-04,Marketing,3650.0,Cancelled,Created,Reminder,,0,Medium,2.493150684931507,Referral,Nairobi
+2026-10-04,Software,1400.0,Released,Approved,Reminder,86.49722222222222,0,Small,6.571428571428571,Referral,Kisumu
+2026-10-04,Design,3400.0,Refunded,Funded,No reminder,,0,Medium,2.3823529411764706,Social,Nairobi
+2026-10-04,Writing,1800.0,Cancelled,Created,Reminder,,0,Small,5.277777777777778,Partner,Eldoret
+2026-10-04,Other,8250.0,Cancelled,Created,Reminder,,0,Medium,2.0,Referral,Kisumu
+2026-10-04,Writing,10300.0,Released,Approved,No reminder,313.50805555555553,0,Large,1.7864077669902914,Partner,Nairobi
+2026-10-04,Writing,11600.0,Refunded,Funded,No reminder,,0,Large,1.7586206896551726,Referral,Kisumu
+2026-10-04,Software,1200.0,Released,Approved,Reminder,50.8775,0,Small,6.75,Referral,Nyeri
+2026-10-04,Writing,950.0,Cancelled,Created,No reminder,,0,Small,9.473684210526317,Referral,Nakuru
+2026-10-04,Design,1350.0,Released,Approved,Reminder,59.2825,0,Small,5.037037037037037,Referral,Mombasa
+2026-10-04,Writing,900.0,Refunded,Funded,No reminder,,0,Small,9.666666666666666,Referral,Kisumu
+2026-10-05,Writing,24100.0,Refunded,Funded,Reminder,,0,Large,1.6224066390041494,Referral,Nairobi
+2026-10-05,Other,9550.0,Released,Approved,Reminder,11.91,1,Medium,1.8429319371727748,Referral,Nairobi
+2026-10-05,Video,4350.0,Released,Approved,No reminder,176.95944444444444,0,Medium,2.2528735632183907,Partner,Nairobi
+2026-10-05,Marketing,14250.0,Cancelled,Created,No reminder,,0,Large,1.7052631578947368,Referral,Nairobi
+2026-10-05,Writing,6350.0,Cancelled,Created,Reminder,,0,Medium,1.9842519685039368,Referral,Nairobi
+2026-10-05,Marketing,4100.0,Released,Approved,No reminder,81.02833333333334,0,Medium,2.1219512195121952,Partner,Eldoret
+2026-10-05,Software,850.0,Refunded,Accepted,No reminder,,0,Small,9.176470588235293,Partner,Nairobi
+2026-10-05,Software,3700.0,Released,Approved,Reminder,42.29222222222222,1,Medium,2.5675675675675675,Partner,Eldoret
+2026-10-05,Video,,Released,Approved,Reminder,10.053055555555556,1,Unknown,,Community,Nakuru
+2026-10-05,Video,5600.0,Cancelled,Created,Reminder,,0,Medium,1.9107142857142858,Partner,Nairobi
+2026-10-06,Other,5950.0,Cancelled,Created,Reminder,,0,Medium,2.134453781512605,Search,Nairobi
+2026-10-06,Design,1100.0,Refunded,Funded,Reminder,,0,Small,6.909090909090909,Referral,Kisumu
+2026-10-06,Software,,Released,Approved,No reminder,124.1,0,Unknown,,Referral,Kisii
+2026-10-06,Software,1650.0,Refunded,Delivered,No reminder,,0,Small,5.696969696969697,Referral,Kisumu
+2026-10-06,Design,2150.0,Refunded,Delivered,No reminder,,0,Medium,4.4186046511627906,Partner,Nairobi
+2026-10-06,Translation,2650.0,Released,Approved,No reminder,46.30222222222222,1,Medium,2.9811320754716983,Partner,Nairobi
+2026-10-06,Writing,4950.0,Cancelled,Created,Reminder,,0,Medium,2.1212121212121215,Partner,Nairobi
+2026-10-06,Software,8250.0,Released,Approved,No reminder,48.04972222222222,0,Medium,1.9151515151515153,Referral,Kisumu
+2026-10-06,Unknown,15500.0,Cancelled,Created,No reminder,,0,Large,1.7806451612903225,Referral,Nairobi
+2026-10-06,Other,9300.0,Released,Approved,Reminder,59.093333333333334,0,Medium,1.9032258064516128,Referral,Kisii
+2026-10-06,Design,2650.0,Released,Approved,Reminder,96.59472222222222,0,Medium,3.3962264150943398,Referral,Mombasa
+2026-10-06,Unknown,10150.0,Refunded,Funded,Reminder,,0,Large,1.812807881773399,Partner,Eldoret
+2026-10-06,Design,6050.0,Released,Approved,Reminder,16.08416666666667,1,Medium,2.099173553719008,Referral,Kisii
+2026-10-06,Video,4450.0,Released,Approved,Reminder,47.82333333333333,1,Medium,2.157303370786517,Referral,Kisumu
+2026-10-06,Design,6550.0,Refunded,Delivered,Reminder,,0,Medium,1.9694656488549618,Referral,Nairobi
+2026-10-06,Other,12200.0,Cancelled,Created,No reminder,,0,Large,1.762295081967213,Community,Machakos
+2026-10-06,Translation,18200.0,Released,Approved,No reminder,28.485,1,Large,1.6043956043956045,Community,Nairobi
+2026-10-06,Video,12600.0,Refunded,Accepted,No reminder,,0,Large,1.8809523809523812,Social,Mombasa
+2026-10-07,Design,1550.0,Released,Approved,Reminder,15.438611111111111,1,Small,5.35483870967742,Partner,Nairobi
+2026-10-07,Design,6800.0,Cancelled,Created,Reminder,,0,Medium,2.014705882352941,Community,Nairobi
+2026-10-07,Other,15150.0,Released,Approved,No reminder,54.1825,0,Large,1.63036303630363,Community,Nairobi
+2026-10-07,Design,19550.0,Refunded,Delivered,No reminder,,0,Large,1.7391304347826086,Partner,Nyeri
+2026-10-07,Design,5800.0,Cancelled,Created,Reminder,,0,Medium,1.7931034482758619,Referral,Nakuru
+2026-10-07,Writing,900.0,Released,Approved,Reminder,27.049722222222222,1,Small,8.222222222222223,Search,Nyeri
+2026-10-07,Design,24100.0,Released,Approved,No reminder,99.30583333333334,0,Large,1.6307053941908713,Referral,Nakuru
+2026-10-07,Design,9350.0,Cancelled,Created,No reminder,,0,Medium,1.914438502673797,Community,Kisii
+2026-10-07,Other,2300.0,Released,Approved,No reminder,108.84027777777777,0,Medium,3.260869565217391,Referral,Nairobi
+2026-10-07,Marketing,29150.0,Released,Approved,No reminder,152.76388888888889,0,Large,1.6157804459691252,Referral,Nairobi
+2026-10-07,Translation,25700.0,Refunded,Accepted,No reminder,,0,Large,1.6653696498054475,Referral,Nairobi
+2026-10-07,Design,13050.0,Released,Approved,Reminder,51.94416666666667,0,Large,1.7701149425287357,Community,Nairobi
+2026-10-07,Translation,28850.0,Refunded,Funded,Reminder,,0,Large,1.608318890814558,Search,Nairobi
+2026-10-08,Marketing,4550.0,Cancelled,Created,Reminder,,0,Medium,2.4395604395604393,Community,Nairobi
+2026-10-08,Marketing,4450.0,Refunded,Accepted,No reminder,,0,Medium,2.539325842696629,Social,Machakos
+2026-10-08,Writing,1800.0,Refunded,Accepted,No reminder,,0,Small,5.388888888888889,Community,Nakuru
+2026-10-08,Writing,850.0,Released,Approved,Reminder,25.53388888888889,1,Small,9.411764705882353,Partner,Machakos
+2026-10-08,Writing,900.0,Released,Approved,Reminder,20.592777777777776,1,Small,7.555555555555555,Community,Nakuru
+2026-10-08,Video,15050.0,Released,Approved,No reminder,55.550555555555555,0,Large,1.7674418604651163,Referral,Mombasa
+2026-10-08,Software,6800.0,Cancelled,Created,No reminder,,0,Medium,1.8382352941176472,Social,Mombasa
+2026-10-08,Writing,1700.0,Released,Approved,No reminder,17.85,1,Small,4.588235294117647,Community,Machakos
+2026-10-08,Writing,2150.0,Refunded,Funded,Reminder,,0,Medium,4.325581395348837,Community,Machakos
+2026-10-08,Design,13750.0,Released,Approved,No reminder,59.179722222222225,0,Large,1.650909090909091,Partner,Nairobi
+2026-10-08,Writing,,Refunded,Accepted,Reminder,,0,Unknown,,Partner,Nairobi
+2026-10-08,Other,500.0,Refunded,Delivered,Reminder,,0,Small,14.6,Referral,Nairobi
+2026-10-08,Writing,5350.0,Released,Approved,Reminder,27.27027777777778,1,Medium,1.8691588785046727,Referral,Kisumu
+2026-10-08,Software,7450.0,Released,Approved,Reminder,51.02972222222222,0,Medium,2.013422818791946,Partner,Machakos
+2026-10-09,Writing,8650.0,Released,Approved,Reminder,52.52055555555555,0,Medium,1.884393063583815,Partner,Eldoret
+2026-10-09,Design,7350.0,Refunded,Funded,No reminder,,0,Medium,1.945578231292517,Partner,Nairobi
+2026-10-09,Translation,12300.0,Refunded,Funded,No reminder,,0,Large,1.731707317073171,Community,Nakuru
+2026-10-09,Design,,Released,Approved,No reminder,41.954166666666666,1,Unknown,,Referral,Kisumu
+2026-10-09,Design,1800.0,Refunded,Delivered,Reminder,,0,Small,4.666666666666667,Referral,Nairobi
+2026-10-09,Other,1450.0,Refunded,Funded,No reminder,,0,Small,5.379310344827586,Referral,Kisumu
+2026-10-09,Translation,5050.0,Cancelled,Created,No reminder,,0,Medium,1.9801980198019802,Community,Mombasa
+2026-10-10,Writing,56000.0,Cancelled,Created,Reminder,,0,Large,1.5607142857142857,Referral,Mombasa
+2026-10-10,Software,75400.0,Released,Approved,No reminder,105.3175,0,Large,1.5437665782493368,Search,Nakuru
+2026-10-10,Design,10150.0,Cancelled,Created,No reminder,,0,Large,1.9901477832512318,Community,Nairobi
+2026-10-10,Translation,5600.0,Released,Approved,No reminder,42.471666666666664,1,Medium,2.196428571428571,Partner,Nairobi
+2026-10-10,Design,5450.0,Refunded,Funded,No reminder,,0,Medium,2.0183486238532113,Partner,Nairobi
+2026-10-10,Design,4000.0,Cancelled,Created,Reminder,,0,Medium,2.25,Community,Machakos
+2026-10-10,Writing,32100.0,Released,Approved,Reminder,55.980555555555554,0,Large,1.5825545171339563,Referral,Nakuru
+2026-10-10,Writing,1000.0,Released,Approved,No reminder,88.68611111111112,0,Small,9.2,Referral,Mombasa
+2026-10-10,Writing,14700.0,Cancelled,Created,No reminder,,0,Large,1.7619047619047619,Search,Nairobi
+2026-10-10,Video,950.0,Released,Approved,No reminder,297.9938888888889,0,Small,7.684210526315789,Referral,Nakuru
+2026-10-10,Video,8500.0,Cancelled,Created,No reminder,,0,Medium,1.9411764705882355,Community,Nairobi
+2026-10-10,Other,1150.0,Refunded,Funded,Reminder,,0,Small,7.130434782608695,Partner,Nairobi
+2026-10-10,Writing,22200.0,Refunded,Accepted,No reminder,,0,Large,1.6621621621621623,Referral,Kisumu
+2026-10-11,Design,2700.0,Released,Approved,No reminder,73.00027777777778,0,Medium,3.3333333333333335,Search,Nairobi
+2026-10-11,Writing,550.0,Released,Approved,Reminder,38.3,1,Small,17.81818181818182,Referral,Nakuru
+2026-10-11,Writing,2550.0,Released,Approved,No reminder,32.17777777777778,1,Medium,2.8627450980392157,Search,Nakuru
+2026-10-11,Software,500.0,Released,Approved,No reminder,45.35583333333334,1,Small,19.0,Referral,Nairobi
+2026-10-11,Writing,1200.0,Cancelled,Created,Reminder,,0,Small,6.833333333333333,Community,Kisii
+2026-10-11,Writing,24100.0,Released,Approved,Reminder,12.327222222222222,1,Large,1.6307053941908713,Community,Nairobi
+2026-10-11,Software,3450.0,Released,Approved,No reminder,20.155,1,Medium,2.289855072463768,Referral,Nakuru
+2026-10-11,Design,37500.0,Cancelled,Created,No reminder,,0,Large,1.6266666666666665,Referral,Nakuru
+2026-10-11,Writing,3400.0,Released,Approved,Reminder,21.051111111111112,1,Medium,2.6470588235294117,Community,Nairobi
+2026-10-11,Marketing,1900.0,Released,Approved,No reminder,26.5375,1,Small,4.894736842105263,Partner,Nairobi
+2026-10-11,Marketing,5700.0,Refunded,Accepted,Reminder,,0,Medium,2.368421052631579,Referral,Nairobi
+2026-10-12,Translation,9250.0,Refunded,Accepted,No reminder,,0,Medium,1.8594594594594596,Referral,Nakuru
+2026-10-12,Marketing,4250.0,Refunded,Accepted,No reminder,,0,Medium,2.376470588235294,Social,Machakos
+2026-10-12,Software,700.0,Released,Approved,Reminder,18.099166666666665,1,Small,12.714285714285714,Referral,Kisumu
+2026-10-12,Design,2450.0,Refunded,Accepted,Reminder,,0,Medium,3.510204081632653,Search,Mombasa
+2026-10-12,Video,29900.0,Cancelled,Created,No reminder,,0,Large,1.5953177257525084,Partner,Nairobi
+2026-10-12,Software,8550.0,Released,Approved,No reminder,90.52111111111111,0,Medium,1.9415204678362572,Community,Machakos
+2026-10-12,Design,1650.0,Refunded,Funded,Reminder,,0,Small,5.333333333333334,Referral,Nairobi
+2026-10-12,Design,13250.0,Released,Approved,Reminder,12.226944444444445,1,Large,1.7660377358490564,Referral,Nairobi
+2026-10-12,Writing,3200.0,Released,Approved,Reminder,165.75416666666666,0,Medium,2.75,Social,Nairobi
+2026-10-12,Writing,9350.0,Refunded,Funded,Reminder,,0,Medium,1.6898395721925135,Referral,Kisumu
+2026-10-12,Design,11150.0,Released,Approved,No reminder,101.72166666666666,0,Large,1.829596412556054,Search,Nakuru
+2026-10-12,Marketing,5500.0,Refunded,Funded,No reminder,,0,Medium,1.8363636363636364,Partner,Nairobi
+2026-10-12,Design,15400.0,Refunded,Funded,No reminder,,0,Large,1.7727272727272727,Social,Machakos
+2026-10-13,Translation,5300.0,Refunded,Accepted,Reminder,,0,Medium,1.9622641509433962,Referral,Kisumu
+2026-10-13,Software,15350.0,Cancelled,Created,No reminder,,0,Large,1.8436482084690553,Referral,Eldoret
+2026-10-13,Software,6550.0,Released,Approved,Reminder,17.373333333333335,1,Medium,2.0610687022900764,Referral,Nairobi
+2026-10-13,Writing,4200.0,Refunded,Accepted,Reminder,,0,Medium,2.5952380952380953,Partner,Nyeri
+2026-10-13,Video,2050.0,Released,Approved,No reminder,82.04027777777777,0,Medium,3.951219512195122,Referral,Kisumu
+2026-10-13,Translation,1000.0,Cancelled,Created,No reminder,,0,Small,8.0,Community,Nairobi
+2026-10-13,Translation,13550.0,Refunded,Delivered,No reminder,,0,Large,1.6605166051660518,Community,Nyeri
+2026-10-13,Translation,34000.0,Released,Approved,No reminder,45.325,1,Large,1.5941176470588236,Referral,Nyeri
+2026-10-13,Design,16150.0,Released,Approved,Reminder,33.64555555555555,1,Large,1.7399380804953561,Referral,Nakuru
+2026-10-13,Software,73200.0,Released,Approved,Reminder,27.8,1,Large,1.5327868852459017,Community,Kisumu
+2026-10-13,Writing,8800.0,Released,Approved,No reminder,26.08277777777778,1,Medium,1.8977272727272727,Community,Kisumu
+2026-10-13,Software,2100.0,Released,Approved,Reminder,37.82944444444445,1,Medium,3.9047619047619047,Community,Nairobi
+2026-10-13,Software,2400.0,Released,Approved,No reminder,68.48527777777778,0,Medium,3.5416666666666665,Referral,Nairobi
+2026-10-13,Design,1250.0,Refunded,Accepted,Reminder,,0,Small,6.72,Referral,Mombasa
+2026-10-13,Design,20050.0,Cancelled,Created,No reminder,,0,Large,1.6658354114713219,Community,Kisumu
+2026-10-14,Translation,1650.0,Refunded,Funded,No reminder,,0,Small,4.0606060606060606,Referral,Kisumu
+2026-10-14,Writing,4000.0,Released,Approved,Reminder,120.7825,0,Medium,2.275,Community,Mombasa
+2026-10-14,Marketing,2650.0,Released,Approved,Reminder,14.18388888888889,1,Medium,2.4528301886792456,Referral,Nairobi
+2026-10-14,Marketing,4700.0,Released,Approved,No reminder,18.85638888888889,1,Medium,1.8936170212765957,Social,Nairobi
+2026-10-14,Design,1200.0,Released,Approved,No reminder,65.19416666666666,0,Small,6.083333333333334,Community,Nairobi
+2026-10-14,Software,8050.0,Released,Approved,No reminder,23.651666666666667,1,Medium,1.9751552795031058,Partner,Mombasa
+2026-10-14,Design,950.0,Cancelled,Created,Reminder,,0,Small,9.68421052631579,Community,Kisumu
+2026-10-15,Video,1900.0,Released,Approved,No reminder,152.33638888888888,0,Small,4.578947368421052,Referral,Kisumu
+2026-10-15,Software,7050.0,Released,Approved,No reminder,54.54972222222222,0,Medium,1.900709219858156,Referral,Kisumu
+2026-10-15,Translation,8300.0,Refunded,Funded,No reminder,,0,Medium,1.8795180722891567,Community,Mombasa
+2026-10-15,Writing,3800.0,Released,Approved,Reminder,57.67916666666667,0,Medium,1.8947368421052633,Community,Mombasa
+2026-10-15,Design,3400.0,Cancelled,Created,No reminder,,0,Medium,2.2058823529411766,Referral,Nairobi
+2026-10-15,Writing,1050.0,Released,Approved,No reminder,158.1797222222222,0,Small,9.047619047619047,Search,Mombasa
+2026-10-15,Video,23500.0,Cancelled,Created,Reminder,,0,Large,1.604255319148936,Community,Nakuru
+2026-10-15,Marketing,96350.0,Released,Approved,Reminder,64.00111111111111,0,Large,1.5350285417747795,Community,Nairobi
+2026-10-15,Software,4450.0,Refunded,Delivered,No reminder,,0,Medium,2.4269662921348316,Community,Nairobi
+2026-10-15,Writing,1550.0,Refunded,Accepted,No reminder,,0,Small,4.967741935483871,Partner,Nyeri
+2026-10-16,Translation,15700.0,Released,Approved,No reminder,40.653055555555554,1,Large,1.7388535031847132,Partner,Nairobi
+2026-10-16,Writing,1600.0,Released,Approved,Reminder,157.53222222222223,0,Small,4.75,Community,Kisumu
+2026-10-16,Software,36500.0,Cancelled,Created,No reminder,,0,Large,1.6191780821917807,Referral,Nairobi
+2026-10-16,Other,5400.0,Released,Approved,Reminder,35.157222222222224,1,Medium,2.074074074074074,Partner,Eldoret
+2026-10-16,Translation,5950.0,Cancelled,Created,No reminder,,0,Medium,1.9327731092436975,Referral,Nairobi
+2026-10-16,Marketing,5050.0,Refunded,Accepted,No reminder,,0,Medium,2.099009900990099,Referral,Kisumu
+2026-10-16,Translation,4700.0,Released,Approved,No reminder,49.863055555555555,0,Medium,2.106382978723404,Referral,Kisii
+2026-10-16,Video,3750.0,Released,Approved,No reminder,14.684166666666666,1,Medium,2.506666666666667,Referral,Nairobi
+2026-10-16,Software,21800.0,Cancelled,Created,Reminder,,0,Large,1.6743119266055047,Community,Machakos
+2026-10-16,Writing,2650.0,Released,Approved,Reminder,30.88111111111111,1,Medium,3.2452830188679247,Referral,Mombasa
+2026-10-16,Software,8100.0,Refunded,Delivered,Reminder,,0,Medium,1.728395061728395,Partner,Nairobi
+2026-10-16,Design,8700.0,Released,Approved,No reminder,79.06277777777778,0,Medium,1.839080459770115,Partner,Mombasa
+2026-10-16,Design,1550.0,Cancelled,Created,No reminder,,0,Small,6.322580645161291,Community,Nairobi
+2026-10-17,Writing,7100.0,Cancelled,Created,Reminder,,0,Medium,1.9859154929577465,Community,Nairobi
+2026-10-17,Video,800.0,Cancelled,Created,Reminder,,0,Small,9.125,Referral,Nakuru
+2026-10-17,Software,5600.0,Released,Approved,Reminder,7.71,1,Medium,2.214285714285714,Referral,Nairobi
+2026-10-17,Video,2100.0,Released,Approved,Reminder,13.920555555555556,1,Medium,4.428571428571428,Referral,Nakuru
+2026-10-17,Writing,2100.0,Released,Approved,Reminder,52.7325,0,Medium,3.4761904761904763,Community,Nakuru
+2026-10-17,Writing,6500.0,Cancelled,Created,No reminder,,0,Medium,1.8923076923076925,Community,Machakos
+2026-10-17,Translation,14700.0,Cancelled,Created,Reminder,,0,Large,1.7755102040816328,Partner,Nyeri
+2026-10-17,Translation,7900.0,Released,Approved,Reminder,5.681388888888889,1,Medium,1.9746835443037976,Community,Kisii
+2026-10-17,Writing,13750.0,Released,Approved,No reminder,51.18888888888889,0,Large,1.8327272727272728,Social,Nairobi
+2026-10-17,Marketing,17450.0,Released,Approved,No reminder,43.62888888888889,1,Large,1.7363896848137537,Referral,Nairobi
+2026-10-18,Video,4400.0,Refunded,Delivered,No reminder,,0,Medium,2.1363636363636362,Referral,Nairobi
+2026-10-18,Software,5800.0,Cancelled,Created,Reminder,,0,Medium,2.0689655172413794,Referral,Kisumu
+2026-10-18,Translation,3500.0,Released,Approved,Reminder,33.195277777777775,1,Medium,2.314285714285714,Referral,Nakuru
+2026-10-18,Writing,6550.0,Released,Approved,Reminder,27.15138888888889,1,Medium,1.9236641221374047,Community,Nairobi
+2026-10-18,Other,5650.0,Refunded,Delivered,Reminder,,0,Medium,2.230088495575221,Referral,Nairobi
+2026-10-18,Marketing,2150.0,Released,Approved,Reminder,26.653055555555557,1,Medium,3.953488372093023,Referral,Nakuru
+2026-10-18,Software,14450.0,Released,Approved,Reminder,19.415,1,Large,1.7024221453287198,Referral,Kisii
+2026-10-18,Writing,9850.0,Cancelled,Created,No reminder,,0,Medium,1.8071065989847714,Search,Machakos
+2026-10-18,Video,25850.0,Released,Approved,No reminder,189.02416666666667,0,Large,1.6170212765957446,Community,Kisumu
+2026-10-18,Writing,3800.0,Cancelled,Created,Reminder,,0,Medium,2.4473684210526314,Community,Nairobi
+2026-10-18,Marketing,40600.0,Cancelled,Created,Reminder,,0,Large,1.605911330049261,Community,Nairobi
+2026-10-18,Software,6850.0,Released,Approved,No reminder,53.67527777777778,0,Medium,2.291970802919708,Community,Unknown
+2026-10-18,Design,3850.0,Cancelled,Created,Reminder,,0,Medium,2.4415584415584415,Referral,Mombasa
+2026-10-18,Marketing,1250.0,Cancelled,Created,Reminder,,0,Small,6.4,,
+2026-10-18,Design,800.0,Cancelled,Created,Reminder,,0,Small,8.125,Referral,Nairobi
+2026-10-18,Design,35150.0,Cancelled,Created,No reminder,,0,Large,1.6102418207681366,Referral,Kisii
+2026-10-18,Video,4900.0,Released,Approved,No reminder,60.96277777777778,0,Medium,2.4285714285714284,Social,Mombasa
+2026-10-18,Translation,3800.0,Cancelled,Created,No reminder,,0,Medium,2.4473684210526314,Search,Machakos
+2026-10-18,Design,3500.0,Refunded,Accepted,Reminder,,0,Medium,2.314285714285714,Community,Kisumu
+2026-10-19,Video,6350.0,Refunded,Funded,No reminder,,0,Medium,2.0,Referral,Kisumu
+2026-10-19,Other,1050.0,Released,Approved,Reminder,28.510277777777777,1,Small,7.809523809523809,Community,Nairobi
+2026-10-19,Writing,500.0,Released,Approved,No reminder,38.06472222222222,1,Small,17.599999999999998,Referral,Eldoret
+2026-10-19,Translation,4700.0,Cancelled,Created,No reminder,,0,Medium,2.404255319148936,Partner,Nairobi
+2026-10-19,Software,42700.0,Cancelled,Created,No reminder,,0,Large,1.550351288056206,Referral,Nairobi
+2026-10-19,Software,2500.0,Released,Approved,No reminder,61.71888888888889,0,Medium,3.4799999999999995,Search,Nairobi
+2026-10-19,Video,8750.0,Refunded,Delivered,Reminder,,0,Medium,1.8514285714285716,Search,Nyeri
+2026-10-19,Software,2200.0,Released,Approved,Reminder,52.97,0,Medium,3.4545454545454546,Community,Nairobi
+2026-10-19,Video,18900.0,Refunded,Funded,Reminder,,0,Large,1.6613756613756616,Community,Nairobi
+2026-10-19,Software,12800.0,Released,Approved,Reminder,61.47555555555556,0,Large,1.7109375,Referral,Mombasa
+2026-10-19,Software,6050.0,Released,Approved,No reminder,18.79722222222222,1,Medium,1.8512396694214877,Community,Eldoret
+2026-10-19,Software,1700.0,Refunded,Accepted,No reminder,,0,Small,4.588235294117647,Community,Nairobi
+2026-10-19,Translation,1850.0,Released,Approved,No reminder,30.770555555555557,1,Small,4.756756756756757,Social,Mombasa
+2026-10-19,Writing,6450.0,Cancelled,Created,Reminder,,0,Medium,2.248062015503876,Referral,Nairobi
+2026-10-19,Writing,9700.0,Released,Approved,No reminder,152.1677777777778,0,Medium,1.670103092783505,Community,Nairobi
+2026-10-19,Software,7700.0,Cancelled,Created,No reminder,,0,Medium,2.0,Community,Nairobi
+2026-10-20,Writing,41900.0,Released,Approved,Reminder,44.515,1,Large,1.5441527446300716,Social,Mombasa
+2026-10-20,Software,36150.0,Cancelled,Created,Reminder,,0,Large,1.6182572614107886,Partner,Kisii
+2026-10-20,Writing,13500.0,Released,Approved,Reminder,187.0025,0,Large,1.6962962962962964,Partner,Nairobi
+2026-10-20,Other,7750.0,Released,Approved,No reminder,70.40777777777778,0,Medium,2.0129032258064514,Partner,Eldoret
+2026-10-20,Software,650.0,Released,Approved,Reminder,28.594722222222224,1,Small,13.076923076923078,Referral,Nairobi
+2026-10-20,Other,2150.0,Cancelled,Created,No reminder,,0,Medium,4.0,Partner,Machakos
+2026-10-20,Software,13150.0,Released,Approved,No reminder,31.301666666666666,1,Large,1.8631178707224332,Referral,Nakuru
+2026-10-20,Design,3350.0,Released,Approved,Reminder,82.63166666666666,0,Medium,2.5671641791044775,Partner,Nairobi
+2026-10-20,Translation,750.0,Refunded,Funded,Reminder,,0,Small,10.133333333333333,Referral,Nairobi
+2026-10-20,Writing,3400.0,Cancelled,Created,No reminder,,0,Medium,2.441176470588235,Partner,Nairobi
+2026-10-20,Software,6150.0,Cancelled,Created,Reminder,,0,Medium,2.097560975609756,Referral,Kisumu
+2026-10-20,Video,91650.0,Cancelled,Created,Reminder,,0,Large,1.5330060010911075,Social,Kisumu
+2026-10-20,Writing,2250.0,Released,Approved,No reminder,33.23972222222222,1,Medium,4.266666666666667,Search,Nairobi
+2026-10-20,Marketing,10200.0,Refunded,Delivered,No reminder,,0,Large,1.892156862745098,Partner,Eldoret
+2026-10-20,Video,2200.0,Released,Approved,Reminder,95.11777777777777,0,Medium,3.272727272727273,Community,Kisumu
+2026-10-20,Design,36300.0,Released,Approved,Reminder,76.745,0,Large,1.608815426997245,Referral,Nakuru
+2026-10-20,Marketing,5050.0,Cancelled,Created,No reminder,,0,Medium,2.099009900990099,Partner,Nairobi
+2026-10-20,Design,1200.0,Refunded,Accepted,Reminder,,0,Small,6.333333333333334,Partner,Kisii
+2026-10-20,Translation,9200.0,Released,Approved,Reminder,3.526111111111111,1,Medium,1.8695652173913044,Community,Eldoret
+2026-10-20,Design,10700.0,Released,Approved,No reminder,177.94666666666666,0,Large,1.8224299065420562,Partner,Mombasa
+2026-10-20,Marketing,4950.0,Released,Approved,No reminder,29.553055555555556,1,Medium,2.0202020202020203,Search,Nakuru
+2026-10-20,Design,1900.0,Refunded,Accepted,Reminder,,0,Small,4.2631578947368425,Community,Kisii
+2026-10-21,Writing,3100.0,Released,Approved,No reminder,23.92222222222222,1,Medium,3.1612903225806455,Referral,Mombasa
+2026-10-21,Marketing,3650.0,Released,Approved,Reminder,50.42944444444444,0,Medium,2.5205479452054798,Referral,Nairobi
+2026-10-21,Marketing,28350.0,Released,Approved,No reminder,37.42333333333333,1,Large,1.6613756613756616,Search,Mombasa
+2026-10-21,Software,2800.0,Released,Approved,No reminder,25.553333333333335,1,Medium,2.892857142857143,Referral,Mombasa
+2026-10-21,Software,5850.0,Released,Approved,No reminder,146.7125,0,Medium,2.0854700854700856,Referral,Nairobi
+2026-10-21,Marketing,170000.0,Released,Approved,Reminder,42.834722222222226,1,Large,0.05588235294117647,Referral,Nairobi
+2026-10-21,Video,9350.0,Refunded,Accepted,Reminder,,0,Medium,1.7754010695187166,Search,Mombasa
+2026-10-21,Marketing,24650.0,Released,Approved,No reminder,19.908333333333335,1,Large,1.643002028397566,Referral,Kisumu
+2026-10-21,Software,14800.0,Cancelled,Created,No reminder,,0,Large,1.7905405405405406,Partner,Nairobi
+2026-10-21,Video,37850.0,Released,Approved,No reminder,186.0402777777778,0,Large,1.5772787318361954,Community,Nairobi
+2026-10-21,Other,3200.0,Cancelled,Created,No reminder,,0,Medium,2.65625,Referral,Nairobi
+2026-10-21,Writing,68500.0,Released,Approved,Reminder,57.9525,0,Large,1.5372262773722627,Referral,Kisumu
+2026-10-21,Design,1500.0,Released,Approved,Reminder,50.11194444444445,0,Small,5.266666666666667,Partner,Mombasa
+2026-10-21,Other,4500.0,Refunded,Funded,Reminder,,0,Medium,2.3777777777777778,Social,Nairobi
+2026-10-21,Marketing,18050.0,Cancelled,Created,Reminder,,0,Large,1.6398891966759002,Social,Nairobi
+2026-10-21,Video,500.0,Released,Approved,Reminder,43.96861111111111,1,Small,15.8,Referral,Nairobi
+2026-10-21,Translation,2650.0,Released,Approved,Reminder,43.92666666666667,1,Medium,3.0566037735849054,Referral,Nairobi
+2026-10-22,Translation,2950.0,Released,Approved,Reminder,69.88222222222223,0,Medium,3.186440677966101,Community,Nyeri
+2026-10-22,Design,500.0,Refunded,Funded,Reminder,,0,Small,19.8,Partner,Kisii
+2026-10-22,Video,6250.0,Cancelled,Created,Reminder,,0,Medium,1.936,Social,Nairobi
+2026-10-22,Software,6250.0,Cancelled,Created,No reminder,,0,Medium,2.128,Partner,Mombasa
+2026-10-22,Marketing,54300.0,Released,Approved,Reminder,27.076666666666668,1,Large,1.5672191528545119,Referral,Mombasa
+2026-10-22,Software,2600.0,Released,Approved,No reminder,36.6275,1,Medium,3.5384615384615383,Referral,Nairobi
+2026-10-22,Writing,2050.0,Released,Approved,Reminder,12.283888888888889,1,Medium,3.463414634146342,Referral,Nakuru
+2026-10-22,Software,5800.0,Refunded,Accepted,Reminder,,0,Medium,2.086206896551724,Partner,Mombasa
+2026-10-22,Software,1000.0,Cancelled,Created,No reminder,,0,Small,7.000000000000001,Referral,Nairobi
+2026-10-22,Video,2700.0,Released,Approved,Reminder,28.489166666666666,1,Medium,2.7037037037037037,Referral,Kisumu
+2026-10-22,Design,8550.0,Refunded,Accepted,No reminder,,0,Medium,1.8596491228070178,Community,Machakos
+2026-10-22,Writing,12450.0,Released,Approved,Reminder,76.85888888888888,0,Large,1.7751004016064258,Referral,Mombasa
+2026-10-22,Translation,500.0,Released,Approved,Reminder,13.088333333333333,1,Small,16.2,Search,Nyeri
+2026-10-22,Design,5450.0,Cancelled,Created,No reminder,,0,Medium,2.0,Referral,Kisumu
+2026-10-22,Software,7300.0,Refunded,Delivered,Reminder,,0,Medium,2.1232876712328768,Referral,Kisii
+2026-10-22,Writing,500.0,Released,Approved,Reminder,30.101111111111113,1,Small,17.0,Referral,Eldoret
+2026-10-22,Writing,7350.0,Cancelled,Created,No reminder,,0,Medium,2.054421768707483,Community,Kisumu
+2026-10-22,Marketing,2650.0,Released,Approved,No reminder,44.76166666666666,1,Medium,3.0566037735849054,Search,Mombasa
+2026-10-22,Writing,10100.0,Refunded,Funded,No reminder,,0,Large,1.792079207920792,Referral,Kisumu
+2026-10-22,Design,11700.0,Cancelled,Created,No reminder,,0,Large,1.7435897435897436,Referral,Nairobi
+2026-10-23,Design,6500.0,Released,Approved,Reminder,38.87166666666667,1,Medium,1.9384615384615385,Community,Nakuru
+2026-10-23,Design,1750.0,Released,Approved,Reminder,12.62111111111111,1,Small,4.742857142857143,Referral,Nairobi
+2026-10-23,Software,1550.0,Refunded,Accepted,Reminder,,0,Small,5.483870967741936,Referral,Nairobi
+2026-10-23,Design,7500.0,Released,Approved,Reminder,37.49027777777778,1,Medium,1.866666666666667,Referral,Nakuru
+2026-10-23,Video,1500.0,Released,Approved,Reminder,50.20027777777778,0,Small,5.733333333333333,Referral,Nairobi
+2026-10-23,Software,4650.0,Released,Approved,No reminder,83.81888888888889,0,Medium,2.236559139784946,Community,Nakuru
+2026-10-23,Software,2300.0,Released,Approved,Reminder,168.00833333333333,0,Medium,4.08695652173913,Social,Nakuru
+2026-10-23,Marketing,19500.0,Released,Approved,No reminder,68.69222222222223,0,Large,1.676923076923077,Partner,Nyeri
+2026-10-23,Writing,26250.0,Released,Approved,No reminder,143.34972222222223,0,Large,1.6495238095238094,Partner,Machakos
+2026-10-23,Design,23050.0,Cancelled,Created,Reminder,,0,Large,1.7310195227765728,Referral,Kisumu
+2026-10-23,Design,6800.0,Cancelled,Created,Reminder,,0,Medium,2.161764705882353,Partner,Nyeri
+2026-10-23,Writing,29500.0,Released,Approved,Reminder,48.31305555555556,0,Large,1.616949152542373,Partner,Nyeri
+2026-10-23,Video,10800.0,Cancelled,Created,No reminder,,0,Large,1.7314814814814814,Referral,Eldoret
+2026-10-23,Software,700.0,Refunded,Funded,No reminder,,0,Small,12.285714285714286,Search,Mombasa
+2026-10-23,Writing,4200.0,Cancelled,Created,Reminder,,0,Medium,2.166666666666667,Community,Unknown
+2026-10-23,Design,4050.0,Refunded,Delivered,No reminder,,0,Medium,2.617283950617284,Referral,Nairobi
+2026-10-23,Software,3900.0,Cancelled,Created,No reminder,,0,Medium,2.307692307692308,Search,Eldoret
+2026-10-24,Software,20600.0,Refunded,Delivered,No reminder,,0,Large,1.5873786407766992,Partner,Nairobi
+2026-10-24,Other,1000.0,Released,Approved,Reminder,41.27583333333333,1,Small,7.6,Community,Nairobi
+2026-10-24,Marketing,7150.0,Released,Approved,No reminder,70.54027777777777,0,Medium,1.8881118881118881,Partner,Nairobi
+2026-10-24,Marketing,3950.0,Refunded,Funded,No reminder,,0,Medium,2.5822784810126582,Referral,Machakos
+2026-10-24,Writing,3550.0,Refunded,Funded,No reminder,,0,Medium,2.619718309859155,Partner,Kisii
+2026-10-24,Writing,30350.0,Cancelled,Created,No reminder,,0,Large,1.6540362438220757,Referral,Kisumu
+2026-10-24,Translation,4200.0,Released,Approved,Reminder,19.72222222222222,1,Medium,1.9761904761904763,Referral,Kisumu
+2026-10-24,Writing,14500.0,Released,Approved,Reminder,134.1172222222222,0,Large,1.6689655172413793,Community,Machakos
+2026-10-24,Video,3050.0,Released,Approved,No reminder,110.86638888888889,0,Medium,2.5245901639344264,Referral,Nakuru
+2026-10-24,Other,5200.0,Released,Approved,No reminder,40.632777777777775,1,Medium,2.0,Referral,Nairobi
+2026-10-24,Software,4200.0,Released,Approved,No reminder,32.56777777777778,1,Medium,2.5238095238095237,Community,Mombasa
+2026-10-24,Translation,35450.0,Released,Approved,Reminder,74.1463888888889,0,Large,1.5768688293370945,Referral,Nakuru
+2026-10-25,Video,1550.0,Refunded,Funded,Reminder,,0,Small,5.290322580645161,Referral,Nairobi
+2026-10-25,Software,27350.0,Refunded,Accepted,Reminder,,0,Large,1.623400365630713,Community,Nairobi
+2026-10-25,Marketing,24900.0,Released,Approved,No reminder,35.217777777777776,1,Large,1.6104417670682731,Search,Machakos
+2026-10-25,Translation,550.0,Refunded,Delivered,No reminder,,0,Small,14.545454545454545,Referral,Nairobi
+2026-10-25,Writing,2150.0,Refunded,Funded,Reminder,,0,Medium,4.093023255813953,Search,Mombasa
+2026-10-25,Other,25900.0,Cancelled,Created,No reminder,,0,Large,1.664092664092664,Community,Nairobi
+2026-10-25,Writing,5500.0,Released,Approved,Reminder,35.83416666666667,1,Medium,1.8727272727272728,Referral,Nairobi
+2026-10-25,Other,2200.0,Refunded,Delivered,No reminder,,0,Medium,4.045454545454545,Partner,Mombasa
+2026-10-25,Translation,2250.0,Released,Approved,No reminder,4.320555555555556,1,Medium,4.133333333333333,Referral,Nakuru
+2026-10-25,Marketing,1500.0,Refunded,Funded,Reminder,,0,Small,5.466666666666667,Referral,Kisumu
+2026-10-25,Writing,10550.0,Released,Approved,Reminder,40.09222222222222,1,Large,1.725118483412322,Referral,Nairobi
+2026-10-25,Other,950.0,Refunded,Funded,Reminder,,0,Small,9.05263157894737,Partner,Nairobi
+2026-10-25,Writing,,Refunded,Funded,No reminder,,0,Unknown,,Community,Kisumu
+2026-10-25,Software,850.0,Released,Approved,No reminder,64.51555555555555,0,Small,9.88235294117647,Social,Kisumu
+2026-10-25,Software,10050.0,Released,Approved,Reminder,80.55361111111111,0,Large,1.8507462686567162,Search,Nyeri
+2026-10-25,Other,2600.0,Refunded,Funded,Reminder,,0,Medium,3.307692307692308,Referral,Nakuru
+2026-10-25,Video,3200.0,Released,Approved,No reminder,21.530555555555555,1,Medium,2.625,Social,Kisumu
+2026-10-26,Software,5100.0,Released,Approved,Reminder,12.076944444444445,1,Medium,2.03921568627451,Community,Machakos
+2026-10-26,Software,17750.0,Cancelled,Created,Reminder,,0,Large,1.684507042253521,Partner,Nairobi
+2026-10-26,Writing,1800.0,Released,Approved,No reminder,73.59472222222222,0,Small,5.333333333333334,Community,Machakos
+2026-10-26,Other,4800.0,Cancelled,Created,Reminder,,0,Medium,2.25,Partner,Nairobi
+2026-10-26,Design,40100.0,Released,Approved,Reminder,16.585277777777776,1,Large,1.5835411471321694,Search,Nyeri
+2026-10-26,Other,3100.0,Released,Approved,No reminder,112.80888888888889,0,Medium,2.4838709677419355,Referral,Nairobi
+2026-10-26,Translation,24950.0,Cancelled,Created,Reminder,,0,Large,1.6472945891783566,Referral,Kisii
+2026-10-26,Translation,2700.0,Released,Approved,Reminder,70.00027777777778,0,Medium,3.148148148148148,Social,Mombasa
+2026-10-26,Design,2100.0,Released,Approved,No reminder,43.43472222222222,1,Medium,4.428571428571428,Partner,Nairobi
+2026-10-26,Video,3650.0,Released,Approved,Reminder,7.0825,1,Medium,2.4383561643835616,Referral,Kisumu
+2026-10-26,Design,8600.0,Released,Approved,Reminder,47.79055555555556,1,Medium,1.8488372093023255,Referral,Kisumu
+2026-10-26,Translation,1950.0,Released,Approved,No reminder,54.361111111111114,0,Small,4.256410256410256,,
+2026-10-26,Other,11050.0,Released,Approved,No reminder,43.969722222222224,1,Large,1.8009049773755657,Community,Machakos
+2026-10-26,Writing,3350.0,Released,Approved,No reminder,123.14333333333333,0,Medium,1.9701492537313434,Community,Machakos
+2026-10-27,Writing,4450.0,Released,Approved,No reminder,83.09194444444445,0,Medium,2.449438202247191,Partner,Machakos
+2026-10-27,Design,17350.0,Released,Approved,Reminder,10.208055555555555,1,Large,1.7463976945244957,Referral,Nakuru
+2026-10-27,Marketing,6700.0,Refunded,Funded,Reminder,,0,Medium,2.0,Partner,Nairobi
+2026-10-27,Writing,29750.0,Released,Approved,No reminder,23.2575,1,Large,1.6436974789915966,Community,Nairobi
+2026-10-27,Design,7600.0,Released,Approved,Reminder,,0,Medium,1.9736842105263157,Partner,Nairobi
+2026-10-27,Video,14450.0,Released,Approved,Reminder,19.601388888888888,1,Large,1.7439446366782008,Search,Nairobi
+2026-10-27,Design,67700.0,Released,Approved,No reminder,35.38861111111111,1,Large,1.5553914327917282,Referral,Mombasa
+2026-10-27,Translation,550.0,Cancelled,Created,Reminder,,0,Small,16.18181818181818,Referral,Kisii
+2026-10-28,Software,70100.0,Cancelled,Created,No reminder,,0,Large,1.550641940085592,Referral,Nakuru
+2026-10-28,Video,3750.0,Released,Approved,Reminder,45.24805555555555,1,Medium,2.373333333333333,Community,Kisumu
+2026-10-28,Writing,750.0,Released,Approved,Reminder,17.1725,1,Small,10.0,Referral,Nakuru
+2026-10-28,Writing,2850.0,Released,Approved,No reminder,51.43138888888889,0,Medium,3.2280701754385968,Referral,Mombasa
+2026-10-28,Software,1750.0,Released,Approved,No reminder,105.60916666666667,0,Small,4.171428571428572,Referral,Mombasa
+2026-10-28,Writing,650.0,Released,Approved,Reminder,26.525277777777777,1,Small,12.769230769230768,Partner,Machakos
+2026-10-28,Video,13650.0,Released,Approved,Reminder,65.395,0,Large,1.6776556776556775,Partner,Nairobi
+2026-10-28,Writing,6500.0,Released,Approved,No reminder,77.28,0,Medium,1.953846153846154,Search,Nairobi
+2026-10-28,Other,7350.0,Released,Approved,Reminder,23.801388888888887,1,Medium,2.122448979591837,Partner,Nairobi
+2026-10-28,Video,13400.0,Released,Approved,Reminder,38.26277777777778,1,Large,1.8805970149253732,Search,Nyeri
+2026-10-28,Other,2300.0,Released,Approved,Reminder,33.01722222222222,1,Medium,3.782608695652174,Referral,Nairobi
+2026-10-28,Software,3750.0,Released,Approved,Reminder,51.85055555555556,0,Medium,2.7466666666666666,Referral,Mombasa
+2026-10-28,Software,6400.0,Released,Approved,Reminder,53.134166666666665,0,Medium,2.078125,Community,Nairobi
+2026-10-29,Translation,7150.0,Cancelled,Created,No reminder,,0,Medium,2.0,Partner,Nyeri
+2026-10-29,Translation,1150.0,Refunded,Delivered,No reminder,,0,Small,7.130434782608695,Referral,Machakos
+2026-10-29,Marketing,8450.0,Released,Approved,Reminder,9.625555555555556,1,Medium,1.9171597633136095,Social,Nairobi
+2026-10-29,Software,13850.0,Released,Approved,Reminder,47.12833333333333,1,Large,1.660649819494585,Community,Mombasa
+2026-10-29,Software,3800.0,Cancelled,Created,No reminder,,0,Medium,2.6052631578947367,Search,Nyeri
+2026-10-29,Video,5900.0,Released,Approved,Reminder,7.049166666666666,1,Medium,2.2372881355932206,Referral,Nairobi
+2026-10-29,Writing,17550.0,Released,Approved,Reminder,19.670555555555556,1,Large,1.715099715099715,Referral,Mombasa
+2026-10-29,Translation,3150.0,Refunded,Accepted,Reminder,,0,Medium,2.4761904761904763,Referral,Nakuru
+2026-10-29,Marketing,10950.0,Released,Approved,Reminder,34.91444444444444,1,Large,1.8538812785388128,Community,Machakos
+2026-10-29,Marketing,1150.0,Cancelled,Created,No reminder,,0,Small,7.91304347826087,Community,Nairobi
+2026-10-29,Writing,25100.0,Released,Approved,No reminder,93.6675,0,Large,1.649402390438247,Partner,Mombasa
+2026-10-29,Software,9400.0,Refunded,Accepted,No reminder,,0,Medium,1.925531914893617,Search,Nakuru
+2026-10-29,Video,600.0,Released,Approved,Reminder,102.51944444444445,0,Small,13.666666666666666,Search,Nairobi
+2026-10-29,Design,5100.0,Cancelled,Created,No reminder,,0,Medium,1.9019607843137256,Search,Kisii
+2026-10-29,Writing,2750.0,Released,Approved,Reminder,42.283611111111114,1,Medium,3.2,Community,Nairobi
+2026-10-29,Software,10400.0,Released,Approved,No reminder,16.88722222222222,1,Large,1.7788461538461537,Partner,Nairobi
+2026-10-29,Marketing,3550.0,Refunded,Funded,No reminder,,0,Medium,2.140845070422535,Referral,Nakuru
+2026-10-30,Writing,1000.0,Refunded,Funded,No reminder,,0,Small,6.9,Referral,Nyeri
+2026-10-30,Software,2100.0,Released,Approved,No reminder,7.183888888888889,1,Medium,3.7142857142857144,Referral,Mombasa
+2026-10-30,Translation,1750.0,Released,Approved,No reminder,15.911111111111111,1,Small,4.571428571428571,Community,Nairobi
+2026-10-30,Writing,17950.0,Cancelled,Created,No reminder,,0,Large,1.7214484679665738,Partner,Eldoret
+2026-10-30,Writing,8100.0,Cancelled,Created,Reminder,,0,Medium,1.9753086419753085,Community,Kisumu
+2026-10-30,Design,900.0,Cancelled,Created,No reminder,,0,Small,9.333333333333334,Partner,Eldoret
+2026-10-30,Translation,3650.0,Refunded,Accepted,Reminder,,0,Medium,2.0821917808219177,Search,Nakuru
+2026-10-30,Software,500.0,Released,Approved,No reminder,40.41138888888889,1,Small,16.400000000000002,Referral,Nairobi
+2026-10-30,Design,1350.0,Released,Approved,Reminder,123.16916666666667,0,Small,5.111111111111112,Referral,Unknown
+2026-10-30,Marketing,2950.0,Refunded,Delivered,No reminder,,0,Medium,2.9491525423728815,Referral,Nakuru
+2026-10-30,Other,600.0,Refunded,Accepted,Reminder,,0,Small,15.166666666666668,Community,Nakuru
+2026-10-30,Software,2200.0,Released,Approved,Reminder,19.788333333333334,1,Medium,4.181818181818182,Partner,Eldoret
+2026-10-30,Software,1800.0,Refunded,Delivered,No reminder,,0,Small,3.6111111111111107,Search,Nakuru
+2026-10-30,Video,2450.0,Refunded,Accepted,No reminder,,0,Medium,3.5918367346938775,Community,Nairobi
+2026-10-30,Other,6100.0,Released,Approved,No reminder,134.54861111111111,0,Medium,2.180327868852459,Partner,Nakuru
+2026-10-30,Writing,2100.0,Refunded,Delivered,No reminder,,0,Medium,3.8095238095238098,Referral,Nakuru
+2026-10-30,Software,1150.0,Cancelled,Created,Reminder,,0,Small,6.608695652173912,Referral,Nairobi
+2026-10-30,Marketing,2700.0,Released,Approved,No reminder,134.59222222222223,0,Medium,3.2222222222222223,Partner,Nakuru
+2026-10-31,Writing,6550.0,Released,Approved,Reminder,47.11361111111111,1,Medium,2.0,Search,Nakuru
+2026-10-31,Software,4000.0,Refunded,Funded,No reminder,,0,Medium,2.5,Referral,Mombasa
+2026-10-31,Software,2300.0,Released,Approved,No reminder,48.12972222222222,0,Medium,3.782608695652174,Referral,Machakos
+2026-10-31,Software,13700.0,Refunded,Delivered,No reminder,,0,Large,1.8102189781021898,Referral,Nairobi
+2026-10-31,Writing,9800.0,Released,Approved,Reminder,18.876666666666665,1,Medium,1.806122448979592,Community,Kisumu
+2026-10-31,Video,5650.0,Refunded,Delivered,Reminder,,0,Medium,1.9646017699115046,Referral,Mombasa
+2026-10-31,Video,1050.0,Refunded,Accepted,No reminder,,0,Small,9.333333333333334,Referral,Mombasa
+2026-10-31,Marketing,69850.0,Refunded,Funded,Reminder,,0,Large,1.5332856120257694,Search,Nakuru
+2026-10-31,Software,5450.0,Cancelled,Created,Reminder,,0,Medium,2.146788990825688,Community,Nairobi
+2026-10-31,Software,13100.0,Released,Approved,Reminder,39.41222222222222,1,Large,1.7480916030534353,Community,Mombasa
+2026-10-31,Unknown,8900.0,Released,Approved,No reminder,128.40583333333333,0,Medium,1.887640449438202,Social,Nairobi
+2026-10-31,Marketing,10550.0,Released,Approved,No reminder,43.297222222222224,1,Large,1.8483412322274881,Partner,Nairobi
+2026-10-31,Software,950.0,Refunded,Delivered,No reminder,,0,Small,7.2631578947368425,Referral,Mombasa
+2026-10-31,Software,4600.0,Cancelled,Created,No reminder,,0,Medium,2.3695652173913047,Search,Nyeri
+2026-11-01,Software,1150.0,Refunded,Delivered,No reminder,,0,Small,7.478260869565218,Community,Nairobi
+2026-11-01,Writing,2300.0,Refunded,Funded,Reminder,,0,Medium,2.9130434782608696,Partner,Nairobi
+2026-11-01,Writing,1150.0,Released,Approved,No reminder,39.745555555555555,1,Small,5.826086956521739,Community,Kisii
+2026-11-01,Video,7250.0,Released,Approved,Reminder,99.0911111111111,0,Medium,1.862068965517241,Referral,Nairobi
+2026-11-01,Design,2900.0,Cancelled,Created,Reminder,,0,Medium,3.0,Partner,Kisii
+2026-11-01,Writing,5750.0,Released,Approved,No reminder,18.224444444444444,1,Medium,1.9130434782608694,Referral,Eldoret
+2026-11-01,Design,28500.0,Cancelled,Created,Reminder,,0,Large,1.6210526315789473,Partner,Nairobi
+2026-11-01,Translation,850.0,Released,Approved,No reminder,81.45472222222222,0,Small,10.705882352941176,Referral,Mombasa
+2026-11-01,Writing,5150.0,Cancelled,Created,No reminder,,0,Medium,2.174757281553398,Community,Machakos
+2026-11-02,Marketing,3400.0,Released,Approved,No reminder,68.51,0,Medium,2.6176470588235294,Referral,Kisumu
+2026-11-02,Unknown,23850.0,Released,Approved,No reminder,34.82833333333333,1,Large,1.6855345911949686,Search,Nakuru
+2026-11-02,Software,9900.0,Released,Approved,Reminder,3.5805555555555557,1,Medium,1.9494949494949496,Community,Nakuru
+2026-11-02,Writing,500.0,Released,Approved,No reminder,32.515277777777776,1,Small,14.399999999999999,Community,Nairobi
+2026-11-02,Software,16350.0,Cancelled,Created,Reminder,,0,Large,1.8103975535168195,Partner,Nairobi
+2026-11-02,Writing,11950.0,Released,Approved,Reminder,27.912222222222223,1,Large,1.882845188284519,Partner,Eldoret
+2026-11-02,Design,3800.0,Released,Approved,Reminder,19.050833333333333,1,Medium,2.5789473684210527,Partner,Nairobi
+2026-11-02,Design,11650.0,Released,Approved,Reminder,42.59777777777778,1,Large,1.8025751072961373,Community,Eldoret
+2026-11-02,Writing,1550.0,Released,Approved,Reminder,9.978333333333333,1,Small,5.35483870967742,Referral,Kisii
+2026-11-02,Other,66550.0,Refunded,Delivered,Reminder,,0,Large,1.5522163786626595,Referral,Nakuru
+2026-11-02,Design,7850.0,Released,Approved,No reminder,57.1925,0,Medium,1.910828025477707,Referral,Nairobi
+2026-11-02,Video,4150.0,Refunded,Accepted,No reminder,,0,Medium,2.1927710843373496,Community,Nakuru
+2026-11-02,Video,19250.0,Released,Approved,Reminder,44.50194444444445,1,Large,1.6467532467532469,Partner,Nairobi
+2026-11-02,Writing,3100.0,Released,Approved,Reminder,19.842777777777776,1,Medium,2.258064516129032,Community,Nairobi
+2026-11-02,Design,85800.0,Released,Approved,Reminder,31.878055555555555,1,Large,1.540792540792541,Referral,Kisumu
+2026-11-02,Marketing,11600.0,Released,Approved,Reminder,16.908333333333335,1,Large,1.896551724137931,Referral,Mombasa
+2026-11-02,Other,8450.0,Cancelled,Created,Reminder,,0,Medium,2.0236686390532546,Referral,Kisii
+2026-11-02,Writing,1150.0,Cancelled,Created,No reminder,,0,Small,7.043478260869565,Community,Nairobi
+2026-11-02,Video,6150.0,Refunded,Funded,Reminder,,0,Medium,2.1463414634146343,Social,Nairobi
+2026-11-02,Writing,20600.0,Released,Approved,Reminder,36.07111111111111,1,Large,1.674757281553398,Referral,Kisii
+2026-11-03,Software,24050.0,Released,Approved,No reminder,26.52888888888889,1,Large,1.6299376299376298,Referral,Nakuru
+2026-11-03,Writing,2100.0,Released,Approved,Reminder,167.1486111111111,0,Medium,4.380952380952381,Community,Kisumu
+2026-11-03,Unknown,7250.0,Refunded,Delivered,No reminder,,0,Medium,1.710344827586207,Community,Nakuru
+2026-11-03,Writing,2100.0,Released,Approved,No reminder,9.085555555555555,1,Medium,4.095238095238096,Referral,Kisii
+2026-11-03,Writing,21850.0,Refunded,Accepted,No reminder,,0,Large,1.6613272311212814,Referral,Mombasa
+2026-11-03,Translation,8350.0,Released,Approved,Reminder,92.23722222222223,0,Medium,1.8203592814371259,Search,Nyeri
+2026-11-03,Writing,2100.0,Released,Approved,No reminder,54.455555555555556,0,Medium,3.7142857142857144,Referral,Eldoret
+2026-11-03,Software,1000.0,Cancelled,Created,Reminder,,0,Small,8.4,Partner,Eldoret
+2026-11-03,Design,2600.0,Refunded,Funded,No reminder,,0,Medium,3.230769230769231,Community,Nakuru
+2026-11-03,Writing,23550.0,Released,Approved,Reminder,56.102777777777774,0,Large,1.6475583864118897,Social,Nairobi
+2026-11-03,Writing,10100.0,Cancelled,Created,Reminder,,0,Large,1.7623762376237622,Referral,Kisumu
+2026-11-03,Writing,4150.0,Released,Approved,No reminder,29.107222222222223,1,Medium,2.4096385542168677,Referral,Nakuru
+2026-11-03,Design,2850.0,Released,Approved,No reminder,56.54361111111111,0,Medium,2.9473684210526314,Community,Nairobi
+2026-11-04,Design,500.0,Released,Approved,Reminder,43.44833333333333,1,Small,17.8,Referral,Mombasa
+2026-11-04,Design,2500.0,Released,Approved,Reminder,17.769444444444446,1,Medium,3.36,Referral,Mombasa
+2026-11-04,Video,8400.0,Refunded,Funded,Reminder,,0,Medium,1.869047619047619,Partner,Nairobi
+2026-11-04,Writing,5050.0,Released,Approved,Reminder,31.506944444444443,1,Medium,1.8415841584158414,Referral,Nakuru
+2026-11-04,Software,10850.0,Refunded,Accepted,No reminder,,0,Large,1.7880184331797235,Community,Kisumu
+2026-11-04,Design,5350.0,Released,Approved,Reminder,22.112222222222222,1,Medium,2.336448598130841,Community,Nairobi
+2026-11-04,Design,800.0,Refunded,Funded,No reminder,,0,Small,11.125,Search,Nakuru
+2026-11-04,Software,600.0,Cancelled,Created,No reminder,,0,Small,14.833333333333334,Referral,Eldoret
+2026-11-04,Marketing,5650.0,Cancelled,Created,No reminder,,0,Medium,2.336283185840708,Community,Machakos
+2026-11-04,Video,2800.0,Refunded,Accepted,No reminder,,0,Medium,3.1428571428571432,Referral,Kisumu
+2026-11-04,Other,4500.0,Cancelled,Created,Reminder,,0,Medium,2.0888888888888886,Partner,Nairobi
+2026-11-04,Software,3450.0,Refunded,Delivered,No reminder,,0,Medium,2.318840579710145,Referral,Kisii
+2026-11-04,Design,1100.0,Refunded,Delivered,Reminder,,0,Small,7.2727272727272725,Referral,Mombasa
+2026-11-04,Design,7500.0,Released,Approved,Reminder,14.064166666666667,1,Medium,1.9733333333333332,Referral,Nairobi
+2026-11-04,Marketing,20350.0,Refunded,Accepted,No reminder,,0,Large,1.6167076167076169,Partner,Nairobi
+2026-11-04,Software,750.0,Refunded,Accepted,Reminder,,0,Small,11.600000000000001,Referral,Nakuru
+2026-11-04,Design,1300.0,Released,Approved,No reminder,93.2575,0,Small,6.615384615384616,Search,Nakuru
+2026-11-04,Translation,8150.0,Released,Approved,Reminder,14.173055555555555,1,Medium,2.024539877300614,Community,Nairobi
+2026-11-04,Writing,900.0,Released,Approved,Reminder,134.80166666666668,0,Small,8.555555555555555,Search,Nairobi
+2026-11-04,Software,3900.0,Cancelled,Created,Reminder,,0,Medium,2.230769230769231,Search,Nakuru
+2026-11-04,Writing,1150.0,Cancelled,Created,Reminder,,0,Small,8.521739130434783,Referral,Kisumu
+2026-11-04,Translation,9450.0,Released,Approved,No reminder,29.623055555555556,1,Medium,1.8518518518518516,Referral,Nairobi
+2026-11-05,Video,2150.0,Refunded,Accepted,Reminder,,0,Medium,3.9069767441860463,Community,Kisumu
+2026-11-05,Software,6000.0,Released,Approved,Reminder,115.77083333333333,0,Medium,2.083333333333333,Social,Nairobi
+2026-11-05,Marketing,7300.0,Released,Approved,Reminder,12.204166666666667,1,Medium,2.1095890410958904,Partner,Kisii
+2026-11-05,Translation,3300.0,Released,Approved,No reminder,47.580555555555556,1,Medium,2.393939393939394,Community,Nairobi
+2026-11-05,Marketing,5800.0,Released,Approved,Reminder,101.97055555555555,0,Medium,1.896551724137931,Partner,Nairobi
+2026-11-05,Software,9550.0,Cancelled,Created,Reminder,,0,Medium,1.8952879581151834,Social,Unknown
+2026-11-05,Translation,1700.0,Cancelled,Created,Reminder,,0,Small,4.470588235294118,Community,Nakuru
+2026-11-05,Other,900.0,Cancelled,Created,No reminder,,0,Small,10.0,Referral,Nyeri
+2026-11-05,Software,5000.0,Cancelled,Created,Reminder,,0,Medium,2.08,Partner,Nyeri
+2026-11-05,Writing,15450.0,Released,Approved,No reminder,67.38916666666667,0,Large,1.715210355987055,Referral,Nairobi
+2026-11-05,Writing,5650.0,Released,Approved,Reminder,90.68805555555555,0,Medium,1.823008849557522,Search,Nakuru
+2026-11-05,Design,5100.0,Refunded,Funded,No reminder,,0,Medium,2.0,Social,Nairobi
+2026-11-05,Writing,4700.0,Released,Approved,No reminder,16.433333333333334,1,Medium,2.425531914893617,Referral,Kisumu
+2026-11-06,Writing,16100.0,Released,Approved,No reminder,39.57,1,Large,1.6956521739130437,Search,Nakuru
+2026-11-06,Writing,5050.0,Released,Approved,No reminder,174.04638888888888,0,Medium,2.3168316831683167,Referral,Kisii
+2026-11-06,Writing,1450.0,Released,Approved,Reminder,47.9375,1,Small,6.206896551724138,Referral,Kisii
+2026-11-06,Video,5350.0,Refunded,Funded,No reminder,,0,Medium,2.2429906542056073,Social,Kisumu
+2026-11-06,Marketing,2850.0,Released,Approved,Reminder,36.36472222222222,1,Medium,3.3684210526315788,Search,Mombasa
+2026-11-06,Design,500.0,Cancelled,Created,Reminder,,0,Small,15.4,Community,Mombasa
+2026-11-06,Software,10450.0,Cancelled,Created,Reminder,,0,Large,1.875598086124402,Referral,Nairobi
+2026-11-06,Other,13500.0,Released,Approved,Reminder,95.77666666666667,0,Large,1.6962962962962964,Referral,Nairobi
+2026-11-06,Writing,1550.0,Released,Approved,Reminder,51.99444444444445,0,Small,6.064516129032258,Referral,Kisumu
+2026-11-06,Software,9850.0,Released,Approved,Reminder,39.42388888888889,1,Medium,1.9593908629441623,Partner,Nyeri
+2026-11-06,Video,1550.0,Released,Approved,Reminder,113.2425,0,Small,4.580645161290323,Partner,Machakos
+2026-11-06,Video,3100.0,Released,Approved,Reminder,74.93638888888889,0,Medium,2.7741935483870965,Partner,Nyeri
+2026-11-06,Marketing,6600.0,Released,Approved,No reminder,75.96194444444444,0,Medium,1.9545454545454546,Partner,Machakos
+2026-11-06,Writing,6400.0,Cancelled,Created,No reminder,,0,Medium,1.96875,Referral,Nairobi
+2026-11-06,Translation,3700.0,Cancelled,Created,No reminder,,0,Medium,2.4864864864864864,Community,Nakuru
+2026-11-07,Software,3800.0,Released,Approved,Reminder,34.181111111111115,1,Medium,2.1578947368421053,,
+2026-11-07,Writing,7650.0,Released,Approved,No reminder,85.81,0,Medium,1.8169934640522876,Social,Unknown
+2026-11-07,Software,5050.0,Refunded,Funded,No reminder,,0,Medium,2.0594059405940595,Partner,Nyeri
+2026-11-07,Writing,2650.0,Released,Approved,No reminder,95.80444444444444,0,Medium,3.471698113207547,Partner,Nairobi
+2026-11-07,Software,11300.0,Cancelled,Created,Reminder,,0,Large,1.8407079646017697,Partner,Machakos
+2026-11-07,Other,20200.0,Released,Approved,Reminder,65.94083333333333,0,Large,1.6386138613861387,Referral,Kisumu
+2026-11-07,Writing,5950.0,Cancelled,Created,No reminder,,0,Medium,1.915966386554622,Community,Machakos
+2026-11-07,Marketing,1650.0,Released,Approved,No reminder,161.09083333333334,0,Small,5.696969696969697,Referral,Nakuru
+2026-11-07,Design,3250.0,Released,Approved,Reminder,67.48527777777778,0,Medium,2.646153846153846,Referral,Nakuru
+2026-11-07,Design,750.0,Refunded,Accepted,Reminder,,0,Small,11.733333333333333,Social,Kisumu
+2026-11-08,Software,4500.0,Released,Approved,No reminder,21.676388888888887,1,Medium,2.2444444444444445,Referral,Nakuru
+2026-11-08,Design,9750.0,Released,Approved,Reminder,12.276388888888889,1,Medium,1.8769230769230771,Referral,Nairobi
+2026-11-08,Writing,4150.0,Released,Approved,No reminder,35.56388888888889,1,Medium,2.433734939759036,Partner,Nairobi
+2026-11-08,Software,4150.0,Released,Approved,Reminder,12.8225,1,Medium,2.2409638554216866,Referral,Nairobi
+2026-11-08,Writing,2650.0,Released,Approved,Reminder,21.829722222222223,1,Medium,2.7924528301886795,Partner,Nairobi
+2026-11-08,Software,7150.0,Released,Approved,No reminder,111.52277777777778,0,Medium,1.7342657342657344,Referral,Nairobi
+2026-11-08,Design,2350.0,Released,Approved,Reminder,20.128888888888888,1,Medium,3.148936170212766,Community,Nairobi
+2026-11-08,Software,4650.0,Released,Approved,No reminder,50.63638888888889,0,Medium,2.2150537634408605,Referral,Nakuru
+2026-11-08,Design,3750.0,Refunded,Accepted,Reminder,,0,Medium,2.56,Referral,Nairobi
+2026-11-08,Design,1300.0,Cancelled,Created,Reminder,,0,Small,6.384615384615384,Referral,Eldoret
+2026-11-08,Software,3900.0,Released,Approved,Reminder,132.18333333333334,0,Medium,2.1538461538461537,Community,Nairobi
+2026-11-08,Software,6100.0,Refunded,Accepted,No reminder,,0,Medium,2.1639344262295084,Referral,Mombasa
+2026-11-08,Marketing,2000.0,Released,Approved,No reminder,64.68777777777778,0,Medium,3.3000000000000003,Community,Nairobi
+2026-11-08,Marketing,5550.0,Released,Approved,No reminder,16.462777777777777,1,Medium,2.2162162162162162,Referral,Nairobi
+2026-11-09,Marketing,10450.0,Refunded,Accepted,No reminder,,0,Large,1.827751196172249,Community,Kisumu
+2026-11-09,Marketing,500.0,Refunded,Funded,Reminder,,0,Small,14.799999999999999,Referral,Eldoret
+2026-11-09,Video,13050.0,Cancelled,Created,Reminder,,0,Large,1.7777777777777777,Search,Mombasa
+2026-11-09,Design,3850.0,Refunded,Funded,Reminder,,0,Medium,2.38961038961039,Community,Kisumu
+2026-11-09,Design,4750.0,Released,Approved,Reminder,22.002222222222223,1,Medium,2.3578947368421055,Referral,Eldoret
+2026-11-09,Writing,9950.0,Refunded,Funded,No reminder,,0,Medium,1.8994974874371862,Referral,Nakuru
+2026-11-09,Software,3150.0,Refunded,Delivered,No reminder,,0,Medium,2.507936507936508,Referral,Nyeri
+2026-11-09,Unknown,7750.0,Cancelled,Created,No reminder,,0,Medium,1.9870967741935486,Referral,Kisii
+2026-11-09,Writing,11600.0,Released,Approved,Reminder,19.938333333333333,1,Large,1.706896551724138,Partner,Mombasa
+2026-11-09,Video,10350.0,Released,Approved,Reminder,44.17722222222222,1,Large,1.893719806763285,Social,Nakuru
+2026-11-09,Design,1650.0,Refunded,Delivered,Reminder,,0,Small,5.636363636363637,Referral,Nakuru
+2026-11-09,Writing,1050.0,Released,Approved,Reminder,94.81472222222222,0,Small,8.952380952380953,Search,Nakuru
+2026-11-09,Marketing,1900.0,Cancelled,Created,No reminder,,0,Small,4.2105263157894735,Community,Eldoret
+2026-11-09,Writing,4300.0,Refunded,Delivered,No reminder,,0,Medium,2.488372093023256,Partner,Nairobi
+2026-11-09,Other,19200.0,Cancelled,Created,Reminder,,0,Large,1.6822916666666667,Referral,Nakuru
+2026-11-09,Design,1850.0,Refunded,Funded,No reminder,,0,Small,4.702702702702703,Referral,Nairobi
+2026-11-09,Marketing,12850.0,Released,Approved,No reminder,5.8997222222222225,1,Large,1.6887159533073932,Community,Nakuru
+2026-11-09,Software,500.0,Released,Approved,Reminder,75.14611111111111,0,Small,16.0,Referral,Nairobi
+2026-11-09,Marketing,1350.0,Released,Approved,No reminder,31.63222222222222,1,Small,6.7407407407407405,Community,Machakos
+2026-11-09,Writing,5450.0,Released,Approved,No reminder,99.44055555555556,0,Medium,2.073394495412844,Partner,Eldoret
+2026-11-09,Software,15250.0,Refunded,Funded,No reminder,,0,Large,1.639344262295082,Social,Unknown
+2026-11-09,Design,10550.0,Refunded,Funded,No reminder,,0,Large,1.8009478672985781,Partner,Kisii
+2026-11-09,Software,4750.0,Released,Approved,Reminder,18.502222222222223,1,Medium,2.3157894736842106,Social,Nairobi
+2026-11-10,Marketing,1000.0,Released,Approved,Reminder,47.12111111111111,1,Small,8.799999999999999,Referral,Kisii
+2026-11-10,Software,13750.0,Cancelled,Created,Reminder,,0,Large,1.658181818181818,Partner,Nairobi
+2026-11-10,Software,2200.0,Refunded,Funded,Reminder,,0,Medium,3.954545454545454,Community,Eldoret
+2026-11-10,Marketing,3850.0,Released,Approved,No reminder,26.087222222222223,1,Medium,2.571428571428571,Partner,Nairobi
+2026-11-10,Writing,2850.0,Released,Approved,No reminder,53.14555555555555,0,Medium,2.5964912280701755,Referral,Nairobi
+2026-11-10,Video,2350.0,Released,Approved,Reminder,9.821666666666667,1,Medium,4.170212765957447,Partner,Eldoret
+2026-11-10,Software,8350.0,Cancelled,Created,Reminder,,0,Medium,2.0,Community,Nakuru
+2026-11-10,Video,32000.0,Released,Approved,Reminder,24.73027777777778,1,Large,1.60625,Community,Nairobi
+2026-11-10,Translation,3900.0,Refunded,Funded,Reminder,,0,Medium,2.230769230769231,Referral,Nakuru
+2026-11-10,Writing,3300.0,Refunded,Funded,No reminder,,0,Medium,2.393939393939394,Referral,Kisii
+2026-11-10,Marketing,2500.0,Refunded,Funded,Reminder,,0,Medium,4.12,Referral,Nairobi
+2026-11-10,Design,3000.0,Released,Approved,No reminder,41.76833333333333,1,Medium,2.7333333333333334,Referral,Nairobi
+2026-11-10,Marketing,12500.0,Released,Approved,Reminder,39.92583333333334,1,Large,1.864,Community,Nakuru
+2026-11-10,Writing,7850.0,Released,Approved,Reminder,94.38777777777777,0,Medium,1.9235668789808917,Referral,Nakuru
+2026-11-10,Software,7050.0,Released,Approved,Reminder,26.448888888888888,1,Medium,1.801418439716312,Community,Nakuru
+2026-11-10,Marketing,10250.0,Released,Approved,Reminder,88.46527777777777,0,Large,1.8634146341463413,Partner,Nairobi
+2026-11-10,Design,8400.0,Released,Approved,Reminder,4.793888888888889,1,Medium,1.9880952380952381,Partner,Eldoret
+2026-11-11,Writing,21850.0,Released,Approved,No reminder,105.82833333333333,0,Large,1.6704805491990846,Referral,Kisumu
+2026-11-11,Translation,2450.0,Released,Approved,No reminder,76.5325,0,Medium,3.0204081632653064,Referral,Nakuru
+2026-11-11,Writing,1700.0,Refunded,Delivered,No reminder,,0,Small,4.529411764705882,Community,Mombasa
+2026-11-11,Translation,8700.0,Cancelled,Created,Reminder,,0,Medium,1.9770114942528734,Partner,Mombasa
+2026-11-11,Other,21100.0,Cancelled,Created,No reminder,,0,Large,1.6492890995260665,Referral,Mombasa
+2026-11-11,Software,550.0,Refunded,Accepted,Reminder,,0,Small,13.272727272727272,Community,Kisumu
+2026-11-11,Design,5700.0,Cancelled,Created,No reminder,,0,Medium,2.2982456140350878,Community,Machakos
+2026-11-11,Software,550.0,Released,Approved,Reminder,56.06777777777778,0,Small,13.090909090909092,Partner,Kisii
+2026-11-11,Unknown,1300.0,Released,Approved,No reminder,52.16833333333334,0,Small,7.307692307692308,Partner,Nairobi
+2026-11-11,Writing,2100.0,Refunded,Accepted,Reminder,,0,Medium,3.6666666666666665,Referral,Kisii
+2026-11-11,Writing,9150.0,Released,Approved,Reminder,41.47833333333333,1,Medium,1.7814207650273222,Community,Machakos
+2026-11-12,Writing,6600.0,Released,Approved,Reminder,226.19333333333333,0,Medium,2.1515151515151514,Social,Unknown
+2026-11-12,Software,4900.0,Cancelled,Created,No reminder,,0,Medium,2.0,Partner,Nyeri
+2026-11-12,Design,3400.0,Released,Approved,Reminder,35.59583333333333,1,Medium,2.558823529411765,Partner,Kisii
+2026-11-12,Translation,14950.0,Released,Approved,No reminder,96.53416666666666,0,Large,1.7859531772575252,Referral,Nakuru
+2026-11-12,Software,9050.0,Released,Approved,Reminder,39.89861111111111,1,Medium,2.0,Referral,Nyeri
+2026-11-12,Writing,6400.0,Released,Approved,Reminder,54.9525,0,Medium,2.15625,Referral,Nairobi
+2026-11-12,Writing,1650.0,Released,Approved,No reminder,15.511388888888888,1,Small,5.212121212121213,Referral,Eldoret
+2026-11-12,Video,12100.0,Released,Approved,No reminder,45.21944444444444,1,Large,1.7520661157024793,Community,Nairobi
+2026-11-12,Design,2000.0,Refunded,Delivered,No reminder,,0,Medium,4.0,Community,Nairobi
+2026-11-12,Translation,5500.0,Open,Funded,Reminder,,0,Medium,2.1454545454545455,Community,Mombasa
+2026-11-12,Software,3100.0,Open,Funded,Reminder,,0,Medium,2.5161290322580645,Referral,Nairobi
+2026-11-12,Software,12250.0,Refunded,Accepted,Reminder,,0,Large,1.6816326530612244,Referral,Kisii
+2026-11-12,Marketing,9150.0,Released,Approved,No reminder,95.8013888888889,0,Medium,1.8360655737704918,Referral,Nairobi
+2026-11-12,Translation,3550.0,Released,Approved,Reminder,32.60388888888889,1,Medium,2.619718309859155,Partner,Nairobi
+2026-11-13,Design,750.0,Released,Approved,Reminder,7.2122222222222225,1,Small,10.266666666666667,Referral,Machakos
+2026-11-13,Video,700.0,Released,Approved,Reminder,17.41138888888889,1,Small,12.0,Referral,Kisumu
+2026-11-13,Translation,500.0,Refunded,Funded,Reminder,,0,Small,17.8,Community,Nyeri
+2026-11-13,Design,6050.0,Cancelled,Created,No reminder,,0,Medium,2.1983471074380168,Search,Nakuru
+2026-11-13,Marketing,3900.0,Open,Delivered,No reminder,,0,Medium,2.7435897435897436,Partner,Eldoret
+2026-11-13,Translation,16650.0,Cancelled,Created,Reminder,,0,Large,1.8018018018018018,Community,Nakuru
+2026-11-13,Writing,8750.0,Released,Approved,No reminder,70.33333333333333,0,Medium,1.7942857142857143,Community,Kisii
+2026-11-13,Translation,3050.0,Released,Approved,Reminder,48.72388888888889,0,Medium,2.5901639344262297,Social,Nairobi
+2026-11-13,Writing,7550.0,Released,Approved,Reminder,6.883611111111111,1,Medium,2.1456953642384105,Partner,Eldoret
+2026-11-13,Writing,3850.0,Cancelled,Created,No reminder,,0,Medium,2.6753246753246755,Referral,Nairobi
+2026-11-13,Design,3200.0,Released,Approved,Reminder,6.933611111111111,1,Medium,2.65625,Community,Nairobi
+2026-11-13,Writing,10650.0,Released,Approved,Reminder,38.09305555555556,1,Large,1.8309859154929577,Referral,Nairobi
+2026-11-13,Translation,31250.0,Cancelled,Created,Reminder,,0,Large,1.6032000000000002,Referral,Mombasa
+2026-11-13,Writing,5350.0,Released,Approved,Reminder,43.16583333333333,1,Medium,2.4485981308411215,Community,Eldoret
+2026-11-13,Software,3500.0,Cancelled,Created,Reminder,,0,Medium,2.8000000000000003,Search,Nairobi
+2026-11-13,Design,80750.0,Refunded,Delivered,Reminder,,0,Large,1.5479876160990713,Search,Nairobi
+2026-11-13,Software,5150.0,Cancelled,Created,Reminder,,0,Medium,2.2135922330097086,Referral,Nairobi
+2026-11-14,Software,10300.0,Released,Approved,No reminder,37.469166666666666,1,Large,1.8640776699029127,Partner,Mombasa
+2026-11-14,Software,500.0,Released,Approved,Reminder,11.432222222222222,1,Small,16.2,Referral,Kisumu
+2026-11-14,Writing,17950.0,Released,Approved,No reminder,147.8775,0,Large,1.615598885793872,Referral,Nairobi
+2026-11-14,Design,900.0,Released,Approved,Reminder,109.33027777777778,0,Small,9.777777777777779,Referral,Nairobi
+2026-11-14,Writing,6550.0,Released,Approved,No reminder,43.61277777777778,1,Medium,2.16793893129771,Search,Nakuru
+2026-11-14,Marketing,18900.0,Cancelled,Created,Reminder,,0,Large,1.6666666666666667,Community,Nakuru
+2026-11-14,Translation,7350.0,Released,Approved,Reminder,13.126388888888888,1,Medium,1.9047619047619049,Community,Kisumu
+2026-11-14,Design,3600.0,Released,Approved,Reminder,13.221944444444444,1,Medium,2.4722222222222223,Referral,Kisii
+2026-11-14,Writing,1350.0,Released,Approved,Reminder,12.560277777777777,1,Small,6.962962962962963,Referral,Nakuru
+2026-11-14,Software,2050.0,Cancelled,Created,No reminder,,0,Medium,4.2926829268292686,Partner,Nairobi
+2026-11-14,Video,19900.0,Released,Approved,No reminder,61.040277777777774,0,Large,1.628140703517588,Partner,Machakos
+2026-11-14,Design,19100.0,Refunded,Funded,No reminder,,0,Large,1.7015706806282722,Referral,Mombasa
+2026-11-14,Software,2250.0,Released,Approved,No reminder,65.90583333333333,0,Medium,4.222222222222222,Community,Eldoret
+2026-11-14,Video,12850.0,Cancelled,Created,No reminder,,0,Large,1.7354085603112839,Referral,Nairobi
+2026-11-14,Marketing,8300.0,Released,Approved,Reminder,17.8525,1,Medium,1.7108433734939759,Referral,Nakuru
+2026-11-14,Software,1500.0,Released,Approved,No reminder,16.22222222222222,1,Small,4.333333333333334,Partner,Mombasa
+2026-11-14,Marketing,8850.0,Released,Approved,No reminder,76.02194444444444,0,Medium,1.9548022598870056,Search,Nakuru
+2026-11-14,Writing,650.0,Refunded,Accepted,No reminder,,0,Small,17.076923076923077,Social,Nakuru
+2026-11-14,Software,14900.0,Released,Approved,No reminder,103.52027777777778,0,Large,1.7651006711409396,Community,Machakos
+2026-11-14,Marketing,7350.0,Cancelled,Created,Reminder,,0,Medium,2.0,Community,Kisii
+2026-11-14,Video,17900.0,Refunded,Delivered,No reminder,,0,Large,1.7150837988826815,Referral,Nairobi
+2026-11-15,Video,2250.0,Released,Approved,Reminder,142.9388888888889,0,Medium,3.644444444444445,Referral,Mombasa
+2026-11-15,Software,2550.0,Released,Approved,No reminder,165.00166666666667,0,Medium,3.6470588235294117,Community,Kisii
+2026-11-15,Design,5300.0,Cancelled,Created,Reminder,,0,Medium,2.30188679245283,Partner,Nairobi
+2026-11-15,Software,7950.0,Open,Funded,Reminder,,0,Medium,1.8364779874213837,Social,Nakuru
+2026-11-15,Marketing,6900.0,Released,Approved,Reminder,29.177222222222223,1,Medium,1.9855072463768115,Referral,Nakuru
+2026-11-15,Writing,1150.0,Released,Approved,Reminder,62.669444444444444,0,Small,7.91304347826087,Community,Nakuru
+2026-11-15,Design,16000.0,Cancelled,Created,Reminder,,0,Large,1.7500000000000002,Referral,Nakuru
+2026-11-15,Design,3450.0,Refunded,Accepted,No reminder,,0,Medium,2.5217391304347827,Referral,Nakuru
+2026-11-15,Design,37900.0,Refunded,Funded,No reminder,,0,Large,1.6358839050131926,Partner,Kisii
+2026-11-15,Design,6450.0,Released,Approved,Reminder,49.59583333333333,0,Medium,2.294573643410853,Community,Machakos
+2026-11-15,Writing,4200.0,Cancelled,Created,No reminder,,0,Medium,2.2857142857142856,Search,Nairobi
+2026-11-15,Design,13600.0,Cancelled,Created,Reminder,,0,Large,1.713235294117647,Referral,Nairobi
+2026-11-15,Software,5050.0,Released,Approved,Reminder,17.614444444444445,1,Medium,1.8019801980198018,Partner,Kisii
+2026-11-15,Software,60350.0,Released,Approved,No reminder,65.24444444444444,0,Large,1.5492957746478873,Partner,Eldoret
+2026-11-15,Video,7150.0,Released,Approved,Reminder,18.345833333333335,1,Medium,2.0,Social,Nakuru
+2026-11-15,Video,16800.0,Cancelled,Created,Reminder,,0,Large,1.7202380952380951,,
+2026-11-15,Writing,1650.0,Released,Approved,No reminder,38.570277777777775,1,Small,4.7272727272727275,Referral,Kisumu
+2026-11-16,Software,32450.0,Open,Accepted,Reminder,,0,Large,1.5870570107858244,Community,Nakuru
+2026-11-16,Writing,10500.0,Released,Approved,Reminder,34.25833333333333,1,Large,1.9809523809523808,Partner,Machakos
+2026-11-16,Design,1950.0,Cancelled,Created,No reminder,,0,Small,4.82051282051282,Referral,Nakuru
+2026-11-16,Marketing,10350.0,Released,Approved,No reminder,,0,Large,1.7391304347826086,Referral,Unknown
+2026-11-16,Video,500.0,Released,Approved,No reminder,92.33555555555556,0,Small,16.400000000000002,Referral,Nairobi
+2026-11-16,Writing,15350.0,Cancelled,Created,Reminder,,0,Large,1.7915309446254073,Community,Nairobi
+2026-11-16,Writing,12400.0,Released,Approved,Reminder,52.61361111111111,0,Large,1.7903225806451613,Partner,Machakos
+2026-11-16,Design,4550.0,Refunded,Accepted,No reminder,,0,Medium,2.1538461538461537,Community,Kisumu
+2026-11-16,Marketing,14600.0,Released,Approved,No reminder,34.05583333333333,1,Large,1.808219178082192,Community,Nakuru
+2026-11-16,Marketing,5850.0,Refunded,Accepted,No reminder,,0,Medium,1.8974358974358976,Referral,Kisii
+2026-11-16,Writing,3200.0,Released,Approved,Reminder,38.1325,1,Medium,2.78125,Partner,Nairobi
+2026-11-16,Software,2000.0,Released,Approved,No reminder,25.714166666666667,1,Medium,3.8,Partner,Eldoret
+2026-11-16,Software,2250.0,Released,Approved,Reminder,93.965,0,Medium,4.133333333333333,Community,Machakos
+2026-11-16,Software,3800.0,Released,Approved,No reminder,40.899166666666666,1,Medium,2.026315789473684,Referral,Nairobi
+2026-11-16,Software,11300.0,Cancelled,Created,Reminder,,0,Large,1.7168141592920354,Referral,Machakos
+2026-11-16,Unknown,15950.0,Cancelled,Created,Reminder,,0,Large,1.6677115987460813,Community,Machakos
+2026-11-16,Video,34750.0,Released,Approved,Reminder,61.83722222222222,0,Large,1.5884892086330937,Community,Kisumu
+2026-11-16,Writing,4600.0,Open,Accepted,Reminder,,0,Medium,2.5,Referral,Kisii
+2026-11-16,Marketing,25350.0,Refunded,Funded,No reminder,,0,Large,1.6370808678500985,Community,Nairobi
+2026-11-17,Marketing,6150.0,Released,Approved,No reminder,42.62777777777778,1,Medium,2.195121951219512,Community,Kisumu
+2026-11-17,Video,6750.0,Refunded,Delivered,No reminder,,0,Medium,2.0888888888888886,Partner,Nairobi
+2026-11-17,Writing,14100.0,Cancelled,Created,Reminder,,0,Large,1.773049645390071,Referral,Nyeri
+2026-11-17,Marketing,54000.0,Released,Approved,No reminder,61.745555555555555,0,Large,1.5925925925925926,Community,Eldoret
+2026-11-17,Writing,600.0,Open,Accepted,No reminder,,0,Small,16.166666666666664,Community,Nakuru
+2026-11-17,Writing,950.0,Refunded,Funded,Reminder,,0,Small,9.789473684210526,Referral,Nairobi
+2026-11-17,Marketing,2500.0,Released,Approved,No reminder,113.10083333333333,0,Medium,3.44,Partner,Eldoret
+2026-11-17,Writing,600.0,Released,Approved,Reminder,83.54138888888889,0,Small,15.333333333333332,Partner,Nairobi
+2026-11-17,Software,6400.0,Open,Delivered,Reminder,,0,Medium,2.078125,Referral,Machakos
+2026-11-17,Video,3450.0,Released,Approved,Reminder,116.88861111111112,0,Medium,2.550724637681159,Partner,Mombasa
+2026-11-17,Software,6200.0,Refunded,Funded,Reminder,,0,Medium,2.1612903225806455,Community,Nairobi
+2026-11-17,Writing,5650.0,Released,Approved,No reminder,41.69277777777778,1,Medium,2.1415929203539825,Community,Nairobi
+2026-11-17,Software,4150.0,Cancelled,Created,Reminder,,0,Medium,2.289156626506024,Partner,Eldoret
+2026-11-17,Design,2750.0,Cancelled,Created,No reminder,,0,Medium,2.8363636363636364,Partner,Nyeri
+2026-11-17,Writing,800.0,Released,Approved,Reminder,109.09944444444444,0,Small,12.25,Social,Unknown
+2026-11-17,Writing,26000.0,Released,Approved,No reminder,18.75861111111111,1,Large,1.5923076923076922,Social,Mombasa
+2026-11-17,Writing,1800.0,Open,Delivered,No reminder,,0,Small,4.388888888888888,Referral,Nyeri
+2026-11-17,Marketing,1750.0,Released,Approved,Reminder,37.46805555555556,1,Small,4.628571428571428,Referral,Kisii
+2026-11-17,Marketing,3950.0,Open,Delivered,No reminder,,0,Medium,2.4556962025316453,Referral,Nairobi
+2026-11-18,Software,1500.0,Released,Approved,Reminder,214.19166666666666,0,Small,5.933333333333334,Search,Nakuru
+2026-11-18,Writing,1350.0,Released,Approved,Reminder,11.011388888888888,1,Small,5.333333333333334,Community,Kisii
+2026-11-18,Writing,1100.0,Cancelled,Created,Reminder,,0,Small,8.272727272727273,Referral,Nakuru
+2026-11-18,Writing,1700.0,Released,Approved,Reminder,23.976111111111113,1,Small,4.88235294117647,Social,Nairobi
+2026-11-18,Marketing,1800.0,Cancelled,Created,No reminder,,0,Small,5.388888888888889,Referral,Nairobi
+2026-11-18,Writing,11450.0,Released,Approved,Reminder,71.67666666666666,0,Large,1.8602620087336246,Community,Nakuru
+2026-11-18,Software,500.0,Open,Delivered,Reminder,,0,Small,16.8,Community,Nairobi
+2026-11-18,Video,12600.0,Released,Approved,No reminder,155.34166666666667,0,Large,1.76984126984127,Referral,Nairobi
+2026-11-18,Marketing,8850.0,Cancelled,Created,Reminder,,0,Medium,1.8757062146892656,Referral,Nakuru
+2026-11-18,Writing,12250.0,Open,Delivered,Reminder,,0,Large,1.7142857142857144,Community,Nairobi
+2026-11-18,Video,20500.0,Cancelled,Created,Reminder,,0,Large,1.678048780487805,Referral,Kisumu
+2026-11-18,Video,3500.0,Cancelled,Created,No reminder,,0,Medium,2.5142857142857142,Referral,Kisii
+2026-11-18,Software,3450.0,Open,Delivered,No reminder,,0,Medium,2.579710144927536,Partner,Nairobi
+2026-11-18,Other,58800.0,Cancelled,Created,Reminder,,0,Large,1.5561224489795917,Community,Kisii
+2026-11-18,Software,700.0,Released,Approved,Reminder,57.38,0,Small,10.0,Referral,Nakuru
+2026-11-18,Design,27300.0,Released,Approved,No reminder,38.422222222222224,1,Large,1.586080586080586,Referral,Kisumu
+2026-11-18,Software,7650.0,Open,Accepted,No reminder,,0,Medium,1.9084967320261437,Referral,Eldoret
+2026-11-18,Translation,6850.0,Cancelled,Created,Reminder,,0,Medium,2.0437956204379564,Community,Nairobi
+2026-11-18,Software,1300.0,Released,Approved,Reminder,48.05027777777778,0,Small,7.230769230769231,Referral,Nairobi
+2026-11-18,Design,4650.0,Released,Approved,Reminder,58.68527777777778,0,Medium,2.4086021505376345,Partner,Nairobi
+2026-11-18,Marketing,9850.0,Open,Accepted,Reminder,,0,Medium,1.7766497461928936,Referral,Nairobi
+2026-11-18,Marketing,7500.0,Cancelled,Created,Reminder,,0,Medium,1.9733333333333332,Referral,Mombasa
+2026-11-18,Video,3550.0,Released,Approved,No reminder,119.67222222222222,0,Medium,2.9014084507042255,Community,Nakuru
+2026-11-18,Writing,3200.0,Released,Approved,Reminder,51.895,0,Medium,2.375,Referral,Nakuru
+2026-11-18,Translation,3800.0,Released,Approved,No reminder,37.68611111111111,1,Medium,2.5526315789473686,Partner,Mombasa
+2026-11-18,Design,29200.0,Cancelled,Created,Reminder,,0,Large,1.5719178082191783,Social,Nairobi
+2026-11-18,Translation,21400.0,Released,Approved,No reminder,20.601666666666667,1,Large,1.644859813084112,Referral,Nairobi
+2026-11-18,Translation,3000.0,Open,Delivered,Reminder,,0,Medium,2.3666666666666667,Search,Machakos
+2026-11-18,Design,5350.0,Released,Approved,Reminder,6.167222222222223,1,Medium,1.794392523364486,Partner,Nairobi
+2026-11-19,Design,600.0,Released,Approved,Reminder,49.849444444444444,0,Small,15.666666666666668,Partner,Nakuru
+2026-11-19,Writing,11000.0,Open,Accepted,Reminder,,0,Large,1.781818181818182,Search,Nyeri
+2026-11-19,Design,6900.0,Open,Delivered,No reminder,,0,Medium,2.0,Referral,Kisii
+2026-11-19,Design,1700.0,Released,Approved,Reminder,96.55,0,Small,5.294117647058823,Community,Nakuru
+2026-11-19,Design,4700.0,Released,Approved,No reminder,,0,Medium,1.978723404255319,Community,Nakuru
+2026-11-19,Other,1950.0,Released,Approved,No reminder,92.11888888888889,0,Small,4.564102564102565,Referral,Nyeri
+2026-11-19,Translation,1550.0,Released,Approved,No reminder,26.544166666666666,1,Small,4.903225806451613,Referral,Nakuru
+2026-11-19,Design,2050.0,Released,Approved,No reminder,65.70416666666667,0,Medium,4.2926829268292686,Referral,Kisumu
+2026-11-19,Video,5050.0,Released,Approved,No reminder,71.57833333333333,0,Medium,2.277227722772277,Partner,Nairobi
+2026-11-19,Design,4600.0,Released,Approved,No reminder,99.01611111111112,0,Medium,2.1739130434782608,Referral,Nyeri
+2026-11-19,Writing,6350.0,Released,Approved,No reminder,43.8075,1,Medium,2.0,Referral,Nakuru
+2026-11-19,Software,3950.0,Released,Approved,No reminder,70.19027777777778,0,Medium,2.6582278481012658,Referral,Nairobi
+2026-11-19,Writing,11150.0,Released,Approved,Reminder,65.64888888888889,0,Large,1.7219730941704037,Community,Kisumu
+2026-11-20,Design,16200.0,Released,Approved,No reminder,41.255833333333335,1,Large,1.808641975308642,Referral,Nairobi
+2026-11-20,Design,6600.0,Open,Accepted,Reminder,,0,Medium,1.7878787878787878,Partner,Kisumu
+2026-11-20,Translation,800.0,Cancelled,Created,Reminder,,0,Small,9.5,Partner,Nyeri
+2026-11-20,Video,1500.0,Cancelled,Created,No reminder,,0,Small,5.2,Community,Kisumu
+2026-11-20,Design,10150.0,Open,Delivered,Reminder,,0,Large,1.7339901477832511,Search,Mombasa
+2026-11-20,Software,3000.0,Open,Delivered,No reminder,,0,Medium,2.666666666666667,Community,Nairobi
+2026-11-20,Other,650.0,Refunded,Funded,No reminder,,0,Small,11.384615384615385,Referral,Nairobi
+2026-11-20,Marketing,3850.0,Released,Approved,Reminder,30.56,1,Medium,2.38961038961039,Referral,Eldoret
+2026-11-20,Writing,6200.0,Released,Approved,No reminder,48.04611111111111,0,Medium,1.9516129032258065,Partner,Kisumu
+2026-11-20,Other,7550.0,Cancelled,Created,Reminder,,0,Medium,1.880794701986755,Referral,Nairobi
+2026-11-20,Translation,11700.0,Released,Approved,No reminder,16.56277777777778,1,Large,1.9059829059829059,Referral,Eldoret
+2026-11-21,Software,4150.0,Released,Approved,Reminder,18.136111111111113,1,Medium,2.602409638554217,Partner,Eldoret
+2026-11-21,Writing,2900.0,Open,Accepted,Reminder,,0,Medium,2.8275862068965516,Partner,Nairobi
+2026-11-21,Writing,2100.0,Open,Accepted,Reminder,,0,Medium,3.4761904761904763,Referral,Nairobi
+2026-11-21,Software,1350.0,Open,Funded,Reminder,,0,Small,6.37037037037037,Partner,Nakuru
+2026-11-21,Software,2450.0,Released,Approved,Reminder,20.42111111111111,1,Medium,3.5918367346938775,Social,Nakuru
+2026-11-21,Video,13350.0,Released,Approved,Reminder,86.11611111111111,0,Large,1.7827715355805245,Community,Nakuru
+2026-11-21,Writing,5650.0,Open,Accepted,Reminder,,0,Medium,2.088495575221239,Partner,Nairobi
+2026-11-21,Design,29350.0,Released,Approved,No reminder,2.638888888888889,1,Large,1.6320272572402044,Social,Machakos
+2026-11-21,Other,14200.0,Released,Approved,No reminder,46.896388888888886,1,Large,1.8028169014084507,Community,Kisumu
+2026-11-21,Marketing,2200.0,Open,Delivered,No reminder,,0,Medium,3.8181818181818183,Social,Kisumu
+2026-11-22,Software,7900.0,Released,Approved,Reminder,33.038333333333334,1,Medium,1.9113924050632911,Referral,Nakuru
+2026-11-22,Marketing,500.0,Released,Approved,No reminder,16.17972222222222,1,Small,14.6,Referral,Nakuru
+2026-11-22,Other,61550.0,Open,Accepted,No reminder,,0,Large,1.572705117790414,Community,Nairobi
+2026-11-22,Marketing,6500.0,Released,Approved,No reminder,23.209722222222222,1,Medium,2.169230769230769,Referral,Nakuru
+2026-11-22,Marketing,14350.0,Open,Accepted,Reminder,,0,Large,1.707317073170732,Partner,Nairobi
+2026-11-22,Software,6550.0,Open,Accepted,Reminder,,0,Medium,1.8625954198473282,Search,Nakuru
+2026-11-22,Design,18850.0,Cancelled,Created,No reminder,,0,Large,1.6551724137931034,Community,Nairobi
+2026-11-22,Software,5000.0,Open,Accepted,Reminder,,0,Medium,1.82,Referral,Kisii
+2026-11-22,Video,850.0,Open,Accepted,Reminder,,0,Small,7.647058823529412,Community,Nakuru
+2026-11-22,Design,2900.0,Cancelled,Created,No reminder,,0,Medium,2.7586206896551726,Referral,Nairobi
+2026-11-22,Software,14150.0,Released,Approved,No reminder,92.48805555555556,0,Large,1.7243816254416962,Community,Nyeri
+2026-11-22,Software,5800.0,Released,Approved,No reminder,113.11555555555556,0,Medium,2.0689655172413794,Referral,Nairobi
+2026-11-22,Software,1250.0,Cancelled,Created,No reminder,,0,Small,5.76,Search,Unknown
+2026-11-22,Marketing,6350.0,Open,Accepted,Reminder,,0,Medium,1.8740157480314963,Referral,Nairobi
+2026-11-22,Video,3100.0,Cancelled,Created,Reminder,,0,Medium,2.7096774193548385,Search,Nairobi
+2026-11-22,Writing,62500.0,Released,Approved,Reminder,28.286666666666665,1,Large,1.5824,Partner,Nyeri
+2026-11-23,Marketing,500.0,Cancelled,Created,No reminder,,0,Small,14.000000000000002,Social,Nakuru
+2026-11-23,Marketing,5500.0,Open,Accepted,Reminder,,0,Medium,2.2545454545454544,Community,Nakuru
+2026-11-23,Writing,28200.0,Open,Accepted,Reminder,,0,Large,1.6347517730496455,Community,Nakuru
+2026-11-23,Marketing,3950.0,Released,Approved,No reminder,54.956944444444446,0,Medium,2.632911392405063,Community,Kisumu
+2026-11-23,Writing,2850.0,Open,Accepted,No reminder,,0,Medium,2.8421052631578947,Referral,Eldoret
+2026-11-23,Design,6850.0,Cancelled,Created,Reminder,,0,Medium,1.927007299270073,Search,Nyeri
+2026-11-23,Design,500.0,Released,Approved,No reminder,47.86,1,Small,18.0,Community,Nyeri
+2026-11-23,Writing,13250.0,Open,Delivered,Reminder,,0,Large,1.788679245283019,Community,Mombasa
+2026-11-23,Design,1500.0,Released,Approved,No reminder,68.60444444444444,0,Small,6.266666666666667,Partner,Nairobi
+2026-11-23,Marketing,5000.0,Open,Accepted,Reminder,,0,Medium,2.16,Referral,Kisii
+2026-11-23,Video,750.0,Released,Approved,Reminder,9.856388888888889,1,Small,11.066666666666666,Referral,Mombasa
+2026-11-23,Software,2050.0,Open,Accepted,No reminder,,0,Medium,3.2682926829268295,Partner,Nairobi
+2026-11-23,Video,5100.0,Open,Delivered,Reminder,,0,Medium,2.2549019607843137,Referral,Nakuru
+2026-11-23,Video,9800.0,Open,Delivered,No reminder,,0,Medium,1.816326530612245,Community,Machakos
+2026-11-23,Design,1500.0,Cancelled,Created,No reminder,,0,Small,5.333333333333334,Referral,Mombasa
+2026-11-23,Writing,9200.0,Open,Accepted,No reminder,,0,Medium,1.7065217391304348,Social,Mombasa
+2026-11-23,Design,3150.0,Open,Accepted,Reminder,,0,Medium,3.015873015873016,Referral,Mombasa
+2026-11-23,Video,750.0,Open,Funded,Reminder,,0,Small,9.866666666666667,Partner,Nairobi
+2026-11-23,Video,3250.0,Cancelled,Created,No reminder,,0,Medium,2.123076923076923,Referral,Mombasa
+2026-11-23,Marketing,7150.0,Open,Delivered,Reminder,,0,Medium,1.944055944055944,Partner,Eldoret
+2026-11-23,Writing,7900.0,Open,Accepted,Reminder,,0,Medium,1.8607594936708862,Search,Machakos
+2026-11-23,Marketing,500.0,Open,Funded,Reminder,,0,Small,16.400000000000002,Partner,Nairobi
+2026-11-23,Software,2750.0,Released,Approved,Reminder,22.991944444444446,1,Medium,3.018181818181818,Referral,Eldoret
+2026-11-23,Design,500.0,Open,Delivered,Reminder,,0,Small,16.2,Community,Nakuru
+2026-11-23,Design,5400.0,Cancelled,Created,No reminder,,0,Medium,2.0925925925925926,Partner,Mombasa
+2026-11-24,Design,2550.0,Released,Approved,No reminder,35.54472222222222,1,Medium,2.9019607843137254,Search,Nakuru
+2026-11-24,Design,3950.0,Open,Funded,No reminder,,0,Medium,2.329113924050633,Community,Nairobi
+2026-11-24,Marketing,5350.0,Open,Delivered,No reminder,,0,Medium,2.392523364485981,Referral,Mombasa
+2026-11-24,Software,3150.0,Open,Accepted,No reminder,,0,Medium,2.984126984126984,Partner,Kisumu
+2026-11-24,Writing,13450.0,Open,Created,Reminder,,0,Large,1.7472118959107805,Community,Nakuru
+2026-11-24,Translation,48600.0,Open,Accepted,No reminder,,0,Large,1.5699588477366255,Community,Nairobi
+2026-11-24,Video,24050.0,Open,Delivered,No reminder,,0,Large,1.6465696465696467,Community,Nairobi
+2026-11-24,Translation,3100.0,Open,Funded,No reminder,,0,Medium,2.3225806451612905,Referral,Nairobi
+2026-11-24,Other,4900.0,Open,Created,Reminder,,0,Medium,2.4489795918367347,Referral,Nakuru
+2026-11-24,Writing,1250.0,Open,Accepted,Reminder,,0,Small,7.6,Partner,Machakos
+2026-11-24,Marketing,1750.0,Released,Approved,Reminder,16.1375,1,Small,4.742857142857143,Partner,Eldoret
+2026-11-24,Design,10150.0,Open,Accepted,No reminder,,0,Large,1.8325123152709362,Community,Kisii
+2026-11-24,Software,9600.0,Open,Delivered,Reminder,,0,Medium,1.84375,Community,Eldoret
+2026-11-24,Design,1250.0,Open,Accepted,Reminder,,0,Small,7.359999999999999,Partner,Eldoret
+2026-11-25,Writing,750.0,Released,Approved,Reminder,7.855,1,Small,10.0,Referral,Nairobi
+2026-11-25,Software,4400.0,Open,Accepted,No reminder,,0,Medium,2.181818181818182,Community,Nairobi
+2026-11-25,Design,7150.0,Open,Created,No reminder,,0,Medium,1.902097902097902,Referral,Mombasa
+2026-11-25,Writing,13150.0,Open,Accepted,No reminder,,0,Large,1.8174904942965782,Referral,Eldoret
+2026-11-25,Video,10850.0,Open,Accepted,Reminder,,0,Large,1.8986175115207373,Community,Nakuru
+2026-11-25,Marketing,3350.0,Open,Accepted,No reminder,,0,Medium,2.656716417910448,Referral,Nakuru
+2026-11-25,Software,1250.0,Open,Delivered,No reminder,,0,Small,6.5600000000000005,Referral,Nairobi
+2026-11-25,Design,2750.0,Released,Approved,No reminder,66.97277777777778,0,Medium,3.0545454545454547,Partner,Kisii
+2026-11-25,Design,16250.0,Open,Delivered,No reminder,,0,Large,1.76,Partner,Nairobi
+2026-11-25,Software,29150.0,Open,Accepted,No reminder,,0,Large,1.6295025728987993,Community,Eldoret
+2026-11-25,Marketing,2700.0,Open,Accepted,Reminder,,0,Medium,3.4444444444444446,Referral,Nairobi
+2026-11-25,Marketing,4000.0,Open,Created,Reminder,,0,Medium,2.225,Referral,Nairobi
+2026-11-25,Marketing,850.0,Open,Accepted,No reminder,,0,Small,9.647058823529411,Referral,Nairobi
+2026-11-25,Writing,7000.0,Open,Accepted,Reminder,,0,Medium,2.057142857142857,Community,Machakos
+2026-11-25,Video,19600.0,Open,Funded,No reminder,,0,Large,1.6683673469387754,Partner,Eldoret
+2026-11-25,Video,9000.0,Released,Approved,Reminder,8.71,1,Medium,1.9,Social,Nairobi
+2026-11-26,Marketing,1150.0,Open,Accepted,Reminder,,0,Small,8.26086956521739,Referral,Mombasa
+2026-11-26,Marketing,12100.0,Open,Accepted,No reminder,,0,Large,1.8925619834710743,Referral,Nairobi
+2026-11-26,Writing,8950.0,Open,Delivered,No reminder,,0,Medium,1.9217877094972067,Referral,Nairobi
+2026-11-26,Other,10600.0,Open,Accepted,Reminder,,0,Large,1.867924528301887,Community,Nairobi
+2026-11-26,Design,8250.0,Open,Accepted,Reminder,,0,Medium,1.781818181818182,Referral,Machakos
+2026-11-26,Software,16250.0,Open,Created,Reminder,,0,Large,1.7723076923076926,Social,Nyeri
+2026-11-26,Writing,800.0,Open,Accepted,Reminder,,0,Small,9.75,Referral,Nairobi
+2026-11-26,Design,5650.0,Open,Created,Reminder,,0,Medium,2.4601769911504423,Community,Nairobi
+2026-11-26,Software,21000.0,Open,Created,No reminder,,0,Large,1.661904761904762,Community,Mombasa
+2026-11-26,Software,1550.0,Open,Accepted,Reminder,,0,Small,5.225806451612904,Referral,Nairobi
+2026-11-26,Writing,2400.0,Open,Accepted,No reminder,,0,Medium,3.4166666666666665,Community,Nairobi
+2026-11-26,Video,9600.0,Open,Created,No reminder,,0,Medium,1.9791666666666665,Referral,Nairobi
+2026-11-26,Translation,6600.0,Open,Funded,Reminder,,0,Medium,1.924242424242424,Partner,Nairobi
+2026-11-26,Software,5000.0,Released,Approved,No reminder,44.967777777777776,1,Medium,2.2800000000000002,Referral,Nakuru
+2026-11-27,Other,13000.0,Open,Accepted,No reminder,,0,Large,1.6692307692307693,Referral,Nairobi
+2026-11-27,Design,2050.0,Open,Accepted,Reminder,,0,Medium,4.048780487804878,Referral,Kisumu
+2026-11-27,Design,8700.0,Open,Created,Reminder,,0,Medium,1.6666666666666667,Referral,Nairobi
+2026-11-27,Software,9700.0,Open,Funded,No reminder,,0,Medium,1.824742268041237,Referral,Unknown
+2026-11-27,Software,3000.0,Open,Funded,No reminder,,0,Medium,2.933333333333333,Referral,Nairobi
+2026-11-27,Software,7100.0,Open,Funded,Reminder,,0,Medium,1.915492957746479,Search,Nakuru
+2026-11-27,Writing,2200.0,Open,Delivered,Reminder,,0,Medium,3.4090909090909087,Partner,Machakos
+2026-11-27,Marketing,1850.0,Open,Accepted,No reminder,,0,Small,5.081081081081082,Referral,Nairobi
+2026-11-27,Other,25600.0,Open,Created,Reminder,,0,Large,1.58984375,Social,Mombasa
+2026-11-27,Design,2500.0,Open,Accepted,No reminder,,0,Medium,3.6799999999999997,Partner,Machakos
+2026-11-27,Software,5900.0,Open,Accepted,Reminder,,0,Medium,2.0508474576271185,Community,Kisumu
+2026-11-27,Software,27500.0,Open,Accepted,Reminder,,0,Large,1.5781818181818181,Partner,Nakuru
+2026-11-27,Video,9350.0,Released,Approved,Reminder,16.4475,1,Medium,1.7754010695187166,Community,Nairobi
+2026-11-27,Translation,14950.0,Open,Delivered,Reminder,,0,Large,1.745819397993311,Partner,Nairobi
+2026-11-27,Design,2150.0,Open,Accepted,No reminder,,0,Medium,3.813953488372093,Referral,Mombasa
+2026-11-27,Other,2200.0,Open,Delivered,Reminder,,0,Medium,3.8181818181818183,Search,Kisii
+2026-11-27,Software,4250.0,Open,Delivered,No reminder,,0,Medium,2.611764705882353,Search,Nairobi
+2026-11-27,Design,4850.0,Open,Accepted,No reminder,,0,Medium,2.1030927835051547,Community,Machakos
+2026-11-27,Design,9500.0,Open,Accepted,Reminder,,0,Medium,1.936842105263158,Partner,Nyeri
+2026-11-28,Design,15850.0,Open,Accepted,Reminder,,0,Large,1.7160883280757095,Referral,Nairobi
+2026-11-28,Software,2400.0,Open,Accepted,No reminder,,0,Medium,3.5833333333333335,Referral,Nairobi
+2026-11-28,Writing,19500.0,Open,Created,Reminder,,0,Large,1.6307692307692307,Partner,Nairobi
+2026-11-28,Translation,5500.0,Open,Approved,Reminder,,0,Medium,2.1636363636363636,Referral,Nairobi
+2026-11-28,Other,15900.0,Open,Accepted,Reminder,,0,Large,1.729559748427673,Referral,Nairobi
+2026-11-28,Marketing,2800.0,Open,Funded,No reminder,,0,Medium,3.0,Referral,Nairobi
+2026-11-28,Marketing,7500.0,Open,Created,Reminder,,0,Medium,1.96,Referral,Kisii
+2026-11-28,Writing,3500.0,Open,Accepted,No reminder,,0,Medium,2.3714285714285714,Referral,Mombasa
+2026-11-28,Marketing,24700.0,Open,Accepted,Reminder,,0,Large,1.6558704453441295,Partner,Nairobi
+2026-11-28,Software,8000.0,Open,Accepted,Reminder,,0,Medium,2.0500000000000003,Partner,Nairobi
+2026-11-28,Video,9950.0,Open,Accepted,No reminder,,0,Medium,1.949748743718593,Search,Nakuru
+2026-11-28,Software,15850.0,Open,Delivered,No reminder,,0,Large,1.7854889589905363,Referral,Nairobi
+2026-11-28,Software,6500.0,Open,Accepted,No reminder,,0,Medium,2.1076923076923078,Partner,Nairobi
+2026-11-28,Design,1300.0,Open,Created,Reminder,,0,Small,6.076923076923077,Community,Machakos
+2026-11-28,Design,26850.0,Open,Created,Reminder,,0,Large,1.6126629422718808,Referral,Nairobi
+2026-11-28,Translation,4650.0,Open,Accepted,No reminder,,0,Medium,2.043010752688172,Referral,Nairobi
+2026-11-28,Marketing,3750.0,Open,Accepted,No reminder,,0,Medium,2.16,Social,Nairobi
+2026-11-28,Translation,9050.0,Open,Accepted,No reminder,,0,Medium,1.8784530386740332,Social,Machakos
+2026-11-28,Translation,3500.0,Open,Accepted,Reminder,,0,Medium,2.257142857142857,Referral,Eldoret
+2026-11-28,Translation,3350.0,Open,Created,No reminder,,0,Medium,2.0895522388059704,Referral,Nairobi
+2026-11-29,Writing,13200.0,Open,Accepted,Reminder,,0,Large,1.6969696969696972,Community,Nakuru
+2026-11-29,Software,4150.0,Open,Created,No reminder,,0,Medium,1.9036144578313252,Referral,Nairobi
+2026-11-29,Design,2600.0,Open,Created,Reminder,,0,Medium,2.6153846153846154,Community,Mombasa
+2026-11-29,Design,750.0,Open,Created,Reminder,,0,Small,10.0,Community,Eldoret
+2026-11-29,Writing,5750.0,Open,Created,No reminder,,0,Medium,2.226086956521739,Referral,Kisii
+2026-11-29,Writing,1000.0,Open,Created,Reminder,,0,Small,7.5,Community,Mombasa
+2026-11-29,Design,14450.0,Open,Created,Reminder,,0,Large,1.6885813148788928,Partner,Nairobi
+2026-11-29,Software,6200.0,Open,Funded,No reminder,,0,Medium,2.3064516129032255,Partner,Nairobi
+2026-11-29,Marketing,1750.0,Open,Accepted,No reminder,,0,Small,5.257142857142857,Partner,Nairobi
+2026-11-29,Software,850.0,Open,Created,Reminder,,0,Small,10.0,Social,Nairobi
+2026-11-29,Other,2450.0,Open,Funded,Reminder,,0,Medium,3.959183673469388,Community,Nairobi
+2026-11-29,Software,1200.0,Open,Funded,No reminder,,0,Small,8.083333333333332,Community,Nairobi
+2026-11-29,Translation,850.0,Open,Accepted,No reminder,,0,Small,9.88235294117647,Social,Nairobi
+2026-11-29,Software,1600.0,Open,Accepted,Reminder,,0,Small,5.5,Referral,Machakos
+2026-11-29,Translation,10900.0,Open,Accepted,Reminder,,0,Large,1.9174311926605503,Referral,Kisumu
+2026-11-29,Video,1400.0,Open,Accepted,Reminder,,0,Small,5.357142857142857,,
+2026-11-30,Writing,4500.0,Open,Funded,No reminder,,0,Medium,2.0666666666666664,Social,Kisumu
+2026-11-30,Other,3100.0,Open,Accepted,No reminder,,0,Medium,3.064516129032258,Community,Mombasa
+2026-11-30,Writing,77200.0,Open,Delivered,Reminder,,0,Large,1.5466321243523315,Referral,Nakuru
+2026-11-30,Translation,950.0,Open,Created,No reminder,,0,Small,9.473684210526317,Partner,Nakuru
+2026-11-30,Software,5000.0,Open,Accepted,No reminder,,0,Medium,2.12,,
+2026-11-30,Software,500.0,Open,Created,No reminder,,0,Small,16.2,Partner,Nairobi
+2026-11-30,Video,3800.0,Open,Funded,No reminder,,0,Medium,2.394736842105263,Partner,Nairobi
+2026-11-30,Design,700.0,Open,Created,Reminder,,0,Small,12.428571428571429,Search,Mombasa
+2026-11-30,Design,2650.0,Open,Funded,No reminder,,0,Medium,3.2452830188679247,Partner,Kisii
+2026-11-30,Video,3050.0,Open,Created,No reminder,,0,Medium,2.7868852459016393,Partner,Eldoret
+2026-11-30,Design,12150.0,Open,Created,Reminder,,0,Large,1.8024691358024691,Partner,Nairobi
+2026-11-30,Video,7150.0,Open,Created,No reminder,,0,Medium,2.027972027972028,Community,Eldoret
+2026-11-30,Marketing,2400.0,Open,Created,No reminder,,0,Medium,3.833333333333333,Community,Mombasa
+2026-11-30,Marketing,1650.0,Open,Funded,No reminder,,0,Small,5.151515151515151,Community,Kisii
+2026-11-30,Design,500.0,Open,Created,No reminder,,0,Small,18.0,Referral,Nairobi
+2026-11-30,Software,74350.0,Open,Created,No reminder,,0,Large,1.5400134498991258,Community,Machakos
